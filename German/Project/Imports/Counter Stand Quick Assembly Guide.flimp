@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  LastImport="2021-01-25T16:31:58.2575148+02:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Element)/Element 1/Source/Counter Stand Quick Assembly Guide.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Element)/Element 1/Source/Counter Stand Quick Assembly Guide.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide.png"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide_1.png"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide.jpg"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide_1.jpg"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide_2.jpg"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide_3.jpg"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide_4.jpg"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Counter Stand Quick Assembly Guide.htm"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide_1_1.jpg"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide_1_2.jpg"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide_1_3.jpg"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide_1_1.png"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide_1_4.jpg"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide_1_5.jpg"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Images/Counter Stand Quick Assembly Guide/Counter Stand Quick Assembly Guide_1_2.png"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Counter Stand Quick Assembly Guide_1.htm"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../TOCs/Counter Stand Quick Assembly Guide.fltoc"
+      TimeStamp="25-Jan-21 16:31:45" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Counter Stand Quick Assembly Guide.css"
+      TimeStamp="25-Jan-21 16:31:45" />
+  </GeneratedFiles>
+  <ParagraphStyles>
+    <Map
+      From="Body Text"
+      To="p.BodyText"
+      Style="Word" />
+    <Map
+      From="Heading 1"
+      To="h1.Heading1"
+      Style="Word" />
+    <Map
+      From="Title"
+      To="p.Title"
+      Style="Word" />
+  </ParagraphStyles>
+  <CharacterStyles />
+  <NewTopicStyles>
+    <StyleName
+      Name="Heading 1" />
+  </NewTopicStyles>
+</MsWordImport>

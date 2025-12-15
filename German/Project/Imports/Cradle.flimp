@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2022-08-28T20:51:08.4487961+03:00">
+  <Files>
+    <Url
+      Source="../../../Cradle.docx"
+      AbsoluteSource="file:///C:/Flare/Cradle.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Cradle/Cradle.png"
+      TimeStamp="28-Aug-22 20:50:43" />
+    <Url
+      Source="../../Content/Resources/Images/Cradle/Cradle_1.png"
+      TimeStamp="28-Aug-22 20:50:43" />
+    <Url
+      Source="../../Content/Resources/Images/Cradle/Cradle_2.png"
+      TimeStamp="28-Aug-22 20:50:43" />
+    <Url
+      Source="../../Content/Resources/Images/Cradle/Cradle_3.png"
+      TimeStamp="28-Aug-22 20:50:43" />
+    <Url
+      Source="../../Content/Resources/Images/Cradle/Cradle_4.png"
+      TimeStamp="28-Aug-22 20:50:43" />
+    <Url
+      Source="../../Content/Resources/Images/Cradle/Cradle_5.png"
+      TimeStamp="28-Aug-22 20:50:43" />
+    <Url
+      Source="../../Content/Resources/Images/Cradle/Cradle_6.png"
+      TimeStamp="28-Aug-22 20:50:43" />
+    <Url
+      Source="../../Content/Resources/Images/Cradle/Cradle_7.png"
+      TimeStamp="28-Aug-22 20:50:43" />
+    <Url
+      Source="../../Content/Resources/Images/Cradle/Cradle_8.png"
+      TimeStamp="28-Aug-22 20:50:43" />
+    <Url
+      Source="../../Content/Cradle.htm"
+      TimeStamp="28-Aug-22 20:50:44" />
+    <Url
+      Source="../TOCs/Cradle.fltoc"
+      TimeStamp="28-Aug-22 20:50:44" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Cradle.css"
+      TimeStamp="28-Aug-22 20:50:44" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

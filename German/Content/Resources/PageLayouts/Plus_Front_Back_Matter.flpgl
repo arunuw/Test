@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PageStyles>
+    <Page Name="Front Cover" Width="800" Height="800" Padding="1in" PageSize="Letter" PaddingLeft="1.27cm" PaddingRight="1.27cm" PaddingTop="3.17cm" PaddingBottom="2.54cm" BackgroundRepeat="stretch" PageType="title" BackgroundImage="Images/Plus_Cover_Background.jpg">
+        <Frame X="246px" Y="86px" Width="498px" Height="850px" Flow="body" Right="-24px" Bottom="-96px" Anchors="" BackgroundImage="none" BackgroundRepeat="stretch" />
+        <Frame X="0px" Y="0px" Width="744px" Height="486px" Flow="header" Right="-24px" Bottom="354px" VerticalAlign="top" Anchors="" FlowIndex="1">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:body>
+                        <xhtml:p xhtml:class="CoverHeadLinePlus" xhtml:style="font-family: NeueHaasGroteskDisp;font-size: 45pt;font-weight: bold;"><MadCap:variable xhtml:name="Variables.CoverLineOne" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                        <xhtml:p xhtml:class="CoverHeadLinePlus" xhtml:style="font-family: NeueHaasGroteskDisp;font-size: 45pt;font-weight: bold;"><MadCap:variable xhtml:name="Variables.CoverHeadline" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                        <xhtml:p xhtml:class="CoverHeadLinePlus" xhtml:style="font-family: NeueHaasGroteskDisp;font-size: 20pt;font-weight: normal;margin-top: 0;line-height: 0;"><MadCap:variable xhtml:name="Variables.CoverConfig" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                        <xhtml:p xhtml:class="CoverHeadLinePlus" xhtml:style="font-family: NeueHaasGroteskDisp;font-size: 20pt;font-weight: normal;margin-top: 0;"><MadCap:variable xhtml:name="Variables.DocType" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+        <Frame X="172px" Y="847px" Width="141px" Height="72px" Flow="decoration0" Right="407px" Bottom="-79px">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:body>
+                        <xhtml:p>
+                            <xhtml:img xhtml:src="Images/itero_logo.png" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+        <Frame X="-2px" Y="856px" Width="237px" Height="108px" Flow="footer" Right="485px" Bottom="-124px">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:body>
+                        <xhtml:p xhtml:style="font-family: NeueHaasGroteskDisp;color: #ffffff;"><xhtml:b xhtml:style="font-size: 21pt;">it starts with</xhtml:b>
+                        </xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+    </Page>
+    <Page Name="Back Page" Width="800" Height="800" Padding="1in" PageSize="Letter" PaddingLeft="1.27cm" PaddingRight="1.27cm" PaddingTop="3.17cm" PaddingBottom="2.54cm" BackgroundRepeat="stretch" BackgroundType="Solid" PageType="first" BackgroundColor="#2b1054">
+        <Frame X="-68px" Y="-108px" Width="816px" Height="1056px" Flow="body" Right="-28px" Bottom="-108px" BackgroundRepeat="stretch" Anchors="" />
+        <Frame X="-9px" Y="754px" Width="681px" Height="171px" Flow="header" Right="48px" Bottom="-85px">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:body>
+                        <xhtml:p xhtml:class="smallPrint" xhtml:style="font-size: 8pt;"><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> </xhtml:p>
+                        <xhtml:p xhtml:class="smallPrint" xhtml:style="font-size: 8pt;"><MadCap:variable xhtml:name="Variables.Address Line 1" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                        <xhtml:p xhtml:class="smallPrint" xhtml:style="font-size: 8pt;"><MadCap:variable xhtml:name="Variables.Address Line 2" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                        <xhtml:p xhtml:class="smallPrint" xhtml:style="font-size: 8pt;"><MadCap:variable xhtml:name="Variables.Address Line 3" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                        <xhtml:p xhtml:class="smallPrint" xhtml:style="font-size: 8pt;"><MadCap:variable xhtml:name="Variables.Country" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                        <xhtml:p xhtml:style="font-size: 8pt;"> </xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+        <Frame X="-9px" Y="851px" Width="455px" Height="74px" Flow="decoration0" Right="274px" Bottom="-85px">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:body>
+                        <xhtml:p xhtml:class="smallPrint">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten.Align, Invisalign und iTero Element sind unter anderem Marken und / oder Dienstleistungsmarken von  oder einer ihrer Tochtergesellschaften oder verbundenen Unternehmen und können in den USA und / oder anderen Ländern eingetragen sein.   Align, Invisalign und iTero Element sind unter anderem Marken und / oder Dienstleistungsmarken von <MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> oder einer ihrer Tochtergesellschaften oder verbundenen Unternehmen und können in den USA und / oder anderen Ländern eingetragen sein. <MadCap:variable xhtml:name="Variables.MKT" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Revision" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /></xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+        <Frame Flow="decoration1" Right="643px" Bottom="118px" BackgroundImage="Images/align_logo.png" BackgroundRepeat="stretch" Y="684px" X="-9px" Width="86px" Height="38px" Anchors="" />
+    </Page>
+</PageStyles>

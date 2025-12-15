@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HtmlImport
+  ImportResourcesLocation="NoImport"
+  KeepSourceLinks="true"
+  SourceFolders=""
+  ImportTopics="specific"
+  LastImport="2023-02-18T22:42:04.7129954+02:00"
+  ImportTopicsLocation="Content/0. Front regulatory pages/">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/OneDrive - Align Technology, Inc/Desktop/Lumina-FM_Combined/Content/0. Front regulatory pages/FM_Combined_French.htm"
+      AbsoluteSource="file:///C:/Users/jsamuels/OneDrive - Align Technology, Inc/Desktop/Lumina-FM_Combined/Content/0. Front regulatory pages/FM_Combined_French.htm" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/0. Front regulatory pages/FM_Combined_French.htm"
+      TimeStamp="18-Feb-23 22:41:59" />
+    <Url
+      Source="../TOCs/FM_Combined_French.fltoc"
+      TimeStamp="18-Feb-23 22:42:04" />
+  </GeneratedFiles>
+</HtmlImport>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2021-11-29T11:31:25.6076177+02:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/aNGie/Illustrations/Lumina_Sleeves_v02.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/aNGie/Illustrations/Lumina_Sleeves_v02.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Lumina_Sleeves_v02/Lumina_Sleeves_v02.png"
+      TimeStamp="29-Nov-21 11:31:18" />
+    <Url
+      Source="../../Content/Resources/Images/Lumina_Sleeves_v02/Lumina_Sleeves_v02_1.png"
+      TimeStamp="29-Nov-21 11:31:18" />
+    <Url
+      Source="../../Content/Lumina_Sleeves_v02.htm"
+      TimeStamp="29-Nov-21 11:31:18" />
+    <Url
+      Source="../TOCs/Lumina_Sleeves_v02.fltoc"
+      TimeStamp="29-Nov-21 11:31:18" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Lumina_Sleeves_v02.css"
+      TimeStamp="29-Nov-21 11:31:18" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CatapultVariableSet>
+    <Variable Comment="Used on page header before header text" Name="DocTitle" EvaluatedDefinition="title">Titel</Variable>
+    <Variable Name="HeaderText" Comment="Used on page header after doc title" EvaluatedDefinition="lorem ipsum">Lorem ipsum</Variable>
+    <Variable Name="CoverHeadline" Comment="Used on front cover page" EvaluatedDefinition="iTero Element 5D User Manual">iTero Element 5D Benutzerhandbuch</Variable>
+    <Variable Name="Company Name" Comment="Used on back cover page" EvaluatedDefinition="Align Technology, Inc.">Align Technology Inc.</Variable>
+    <Variable Name="Year" Comment="Current year, used on back cover page and footers" Type="DateTime" LastUpdated="2020-07-05T19:30:05.0003311+03:00" EvaluatedDefinition="yyyy">yyyy</Variable>
+    <Variable Name="Address Line 1" Comment="Used on back cover page" EvaluatedDefinition="410 North Scottsdale Road,">410 North Scottsdale Road,</Variable>
+    <Variable Name="Address Line 2" Comment="Used on back cover page" EvaluatedDefinition="Suite 1300, Tempe,">Suite 1300, Tempe,</Variable>
+    <Variable Name="Country" Comment="Used on back cover page" EvaluatedDefinition="USA">USA</Variable>
+    <Variable Name="MKT" Comment="Used on first page and back cover page" EvaluatedDefinition="MKT-999999999">MKT-999999999</Variable>
+    <Variable Name="Revision" Comment="Used on first page and back cover page" EvaluatedDefinition="Rev X">Rev. X</Variable>
+    <Variable Name="DocType" Comment="Used on front cover page" EvaluatedDefinition="User manual">Benutzerhandbuch</Variable>
+    <Variable Name="CoverLineOne" Comment="User on front cover page before headline" EvaluatedDefinition="iTero">iTero</Variable>
+    <Variable Name="YearCustom" Comment="Custom year, used on back cover page and footers instead of &quot;Year&quot;" EvaluatedDefinition="2020">2020</Variable>
+    <Variable Name="Address Line 3" Comment="Used on back cover page" EvaluatedDefinition="Arizona 85281">Arizona 85281</Variable>
+    <Variable Name="CoverConfig" Comment="Used on Plus covers" EvaluatedDefinition="">
+    </Variable>
+    <Variable Name="CoverHeadline2" Comment="Used on Combined front cover page after CoverHeadline" EvaluatedDefinition="" />
+    <Variable Name="CoverModifier" Comment="Used as modifier on cover" EvaluatedDefinition="Imaging systems">Bildgebungssysteme</Variable>
+</CatapultVariableSet>

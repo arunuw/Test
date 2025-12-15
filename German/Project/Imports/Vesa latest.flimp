@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2020-12-22T11:19:25.8024895+02:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Plus Series)/Getting started - MINI/Illustrations/Vesa latest.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Plus Series)/Getting started - MINI/Illustrations/Vesa latest.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Vesa latest/Vesa latest.png"
+      TimeStamp="22-Dec-20 11:19:10" />
+    <Url
+      Source="../../Content/Resources/Images/Vesa latest/Vesa latest_1.png"
+      TimeStamp="22-Dec-20 11:19:10" />
+    <Url
+      Source="../../Content/Resources/Images/Vesa latest/Vesa latest_2.png"
+      TimeStamp="22-Dec-20 11:19:10" />
+    <Url
+      Source="../../Content/Vesa latest.htm"
+      TimeStamp="22-Dec-20 11:19:10" />
+    <Url
+      Source="../TOCs/Vesa latest.fltoc"
+      TimeStamp="22-Dec-20 11:19:10" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Vesa latest.css"
+      TimeStamp="22-Dec-20 11:19:10" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

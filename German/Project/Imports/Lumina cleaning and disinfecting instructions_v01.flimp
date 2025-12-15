@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2021-12-11T15:23:55.8470624+02:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/aNGie/Illustrations/Lumina cleaning and disinfecting instructions_v01.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/aNGie/Illustrations/Lumina cleaning and disinfecting instructions_v01.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Lumina cleaning and disinfecting instructions_v01/Lumina cleaning and disinfecting instructions_v01.png"
+      TimeStamp="11-Dec-21 15:23:47" />
+    <Url
+      Source="../../Content/Resources/Images/Lumina cleaning and disinfecting instructions_v01/Lumina cleaning and disinfecting instructions_v01_1.png"
+      TimeStamp="11-Dec-21 15:23:47" />
+    <Url
+      Source="../../Content/Resources/Images/Lumina cleaning and disinfecting instructions_v01/Lumina cleaning and disinfecting instructions_v01_2.png"
+      TimeStamp="11-Dec-21 15:23:47" />
+    <Url
+      Source="../../Content/Resources/Images/Lumina cleaning and disinfecting instructions_v01/Lumina cleaning and disinfecting instructions_v01_3.png"
+      TimeStamp="11-Dec-21 15:23:47" />
+    <Url
+      Source="../../Content/Resources/Images/Lumina cleaning and disinfecting instructions_v01/Lumina cleaning and disinfecting instructions_v01_4.png"
+      TimeStamp="11-Dec-21 15:23:47" />
+    <Url
+      Source="../../Content/Resources/Images/Lumina cleaning and disinfecting instructions_v01/Lumina cleaning and disinfecting instructions_v01_5.png"
+      TimeStamp="11-Dec-21 15:23:47" />
+    <Url
+      Source="../../Content/Resources/Images/Lumina cleaning and disinfecting instructions_v01/Lumina cleaning and disinfecting instructions_v01_6.png"
+      TimeStamp="11-Dec-21 15:23:47" />
+    <Url
+      Source="../../Content/Lumina cleaning and disinfecting instructions_v01.htm"
+      TimeStamp="11-Dec-21 15:23:47" />
+    <Url
+      Source="../TOCs/Lumina cleaning and disinfecting instructions_v01.fltoc"
+      TimeStamp="11-Dec-21 15:23:47" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Lumina cleaning and disinfecting instructions_v01.css"
+      TimeStamp="11-Dec-21 15:23:47" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

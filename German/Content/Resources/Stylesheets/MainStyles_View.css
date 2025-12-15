@@ -1,0 +1,54 @@
+/*<meta />*/
+
+/*<meta sourceDocument="C:\Users\jsamuels\Align Technology, Inc\Global Technical Training - Technical Writing\aNGie\Getting started guide\NGC_v06.docx" />*/
+
+@import url('MainStyles.css');
+
+@media print
+{
+	MadCap|xref,
+	MadCap|xref.appendix
+	{
+		text-decoration: underline;
+		color: blue;
+		mc-format: '{paratext}';
+	}
+}
+
+img.img_1
+{
+	visibility: visible;
+	width: 318px;
+	height: 437px;
+}
+
+img.img_2
+{
+	visibility: visible;
+	width: 248px;
+	height: 197px;
+}
+
+/*<meta sourceDocument="C:\Users\jsamuels\Align Technology, Inc\Global Technical Training - Technical Writing\aNGie\Getting started guide\NGM_v09.docx" />*/
+
+img.img_3
+{
+	visibility: visible;
+	width: 594px;
+	height: 841px;
+}
+
+img.img_4
+{
+	visibility: visible;
+	width: 248px;
+	height: 326px;
+}
+
+img.img_5
+{
+	visibility: visible;
+	width: 248px;
+	height: 268px;
+}
+

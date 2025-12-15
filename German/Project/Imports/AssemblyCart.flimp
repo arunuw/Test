@@ -1,0 +1,358 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2022-08-02T23:00:00.1609791+03:00">
+  <Files>
+    <Url
+      Source="../../../AssemblyCart.docx"
+      AbsoluteSource="file:///C:/Flare/AssemblyCart.docx" />
+    <Url
+      Source="../../../AssemblyMobile.docx"
+      AbsoluteSource="file:///C:/Flare/AssemblyMobile.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_1.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_2.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_3.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_4.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_5.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_6.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_7.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_8.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_9.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_10.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_11.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_12.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_13.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_14.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_15.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_16.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_17.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_18.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_19.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_20.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_21.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_22.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_23.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_24.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_25.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_26.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_27.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_28.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_29.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyCart/AssemblyCart_30.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/AssemblyCart.htm"
+      TimeStamp="02-Aug-22 22:59:49" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_1.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_2.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_3.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_4.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_5.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_6.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_7.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_8.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_9.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_10.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_11.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_12.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_13.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_14.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_15.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_16.png"
+      TimeStamp="02-Aug-22 22:59:47" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_17.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_18.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_19.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_20.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_21.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_22.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_23.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_24.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_25.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_26.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_27.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_28.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_29.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_30.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_31.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_32.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_33.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_34.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_35.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_36.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_37.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_38.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_39.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_40.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_41.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_42.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_43.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_44.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_45.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_46.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_47.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_48.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_49.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_50.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_51.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_52.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_53.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_54.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_55.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_56.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_57.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_58.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_59.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_60.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_61.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_62.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_63.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_64.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_65.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_66.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_67.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_68.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_69.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_70.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_71.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_72.png"
+      TimeStamp="02-Aug-22 22:59:48" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_73.png"
+      TimeStamp="02-Aug-22 22:59:49" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_74.png"
+      TimeStamp="02-Aug-22 22:59:49" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_75.png"
+      TimeStamp="02-Aug-22 22:59:49" />
+    <Url
+      Source="../../Content/Resources/Images/AssemblyMobile/AssemblyMobile_76.png"
+      TimeStamp="02-Aug-22 22:59:49" />
+    <Url
+      Source="../../Content/AssemblyMobile.htm"
+      TimeStamp="02-Aug-22 22:59:49" />
+    <Url
+      Source="../TOCs/AssemblyCart.fltoc"
+      TimeStamp="02-Aug-22 22:59:49" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/AssemblyCart.css"
+      TimeStamp="02-Aug-22 22:59:49" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

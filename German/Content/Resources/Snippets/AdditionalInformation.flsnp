@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xml:lang="de-de">
+    <body>
+        <ul>
+            <li>
+                <p><span class="strong">Vorbereitungsdesign (bukkal und lingual):</span> Die Form des Präparationsrandes (Marginline), die der Benutzer während der Vorbereitung erstellt hat. Sie können dies sowohl für die bukkale als auch für die linguale Fläche auswählen.</p>
+            </li>
+            <li>
+                <p><span class="strong">Randdesign (bukkal und lingual):</span> Die Art des Keramik-Metall-Randverhältnisses, das für die ausgewählte Krone auf Metallbasis erforderlich ist. Sie müssen dies sowohl für die bukkale als auch für die linguale Fläche auswählen. Dies gilt nur für zahnärztliche Metallarbeiten.</p>
+            </li>
+            <li>
+                <p><span class="strong">Inzisal:</span> Der Farbton für den Inzisalbereich der Restauration.</p>
+            </li>
+            <li>
+                <p><span class="strong">Zahnfleisch:</span> Der Farbton für den Zahnfleischbereich der Restauration.</p>
+            </li>
+            <li>
+                <p><span class="strong">Stumpf-Farbton:</span> Der Farbton des präparierten Zahns.</p>
+            </li>
+        </ul>
+    </body>
+</html>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2021-11-15T20:09:23.6249608+02:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Combined)/iTero Element 5D and 5D Plus/Illustrations/Laptop_all parts_v01.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Combined)/iTero Element 5D and 5D Plus/Illustrations/Laptop_all parts_v01.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Laptop_all parts_v01/Laptop_all parts_v01.png"
+      TimeStamp="15-Nov-21 20:09:09" />
+    <Url
+      Source="../../Content/Laptop_all parts_v01.htm"
+      TimeStamp="15-Nov-21 20:09:09" />
+    <Url
+      Source="../TOCs/Laptop_all parts_v01.fltoc"
+      TimeStamp="15-Nov-21 20:09:09" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Laptop_all parts_v01.css"
+      TimeStamp="15-Nov-21 20:09:09" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

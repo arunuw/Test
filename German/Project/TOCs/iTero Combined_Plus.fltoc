@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CatapultToc Version="1" conditions="">
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/Resources/Front_Back_Matter/Lumina Covers/Combined_Cover_Lumina.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="chapter" PageType="title" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Combined_Lumina_Front_Back_Matter.flpgl" conditions="iTero.Lumina" />
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/Resources/Front_Back_Matter/Plus_Covers/Plus_Inner_Cover_Front.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="chapter" PageType="title" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" AutoEndOnLeftPage="disabled" conditions="iTero.B_Plus_ONLY,iTero.A_Element 1 Only" />
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/0. Front regulatory pages/FM_Combined.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" conditions="iTero.Combined_5D" BreakType="chapter" PageNumberReset="reset" PageNumberFormat="lower-roman" StartSection="false" PageNumber="1" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" PageType="right" AutoEndOnLeftPage="enabled" SectionNumberReset="continue" VolumeNumberReset="same" ChapterNumberReset="continue" />
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/0. Front regulatory pages/FM_Combined_French.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageType="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" />
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/Resources/Front_Back_Matter/Contents.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageType="right" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" />
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/1. Introduction/Introduction.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="chapter" PageType="right" PageNumberReset="reset" StartSection="false" PageNumber="1" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" ChapterNumberReset="reset" ChapterNumber="1" SectionNumberReset="continue" VolumeNumberReset="same" PageNumberFormat="decimal" ReplaceMergeNode="false">
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/1. Introduction/Intended use_CombinedandNG.htm#_Toc45443498" StartSection="false" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/1. Introduction/iTero Element 5D hardware_Combined_Intro.htm">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/1. Introduction/Wheel-stand configuration_Plus.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/1. Introduction/Mobile configuration_combined_Plus.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/1. Introduction/iTero Element 5D wand.htm" />
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/1. Introduction/iTero Element 5D software_Combined.htm" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/1. Introduction/Working with near infra red.htm#_Toc45443505" conditions="iTero.A_5D">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/1. Introduction/Limitations.htm" conditions="iTero.A_5D" />
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/1. Introduction/About this document.htm" />
+    </TocEntry>
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/2. Getting Started/Assembly instructions_combined_Intro.htm" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" PageType="continue" AutoEndOnLeftPage="disabled">
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/2. Getting Started/Assembly instructions_Plus Cart.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/2. Getting Started/Assembly instructions_Plus Mobile.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+    </TocEntry>
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/2. Getting Started/Getting started_Combined.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="chapter" PageType="continue" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" AutoEndOnLeftPage="disabled">
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/2. Getting Started/Logging in to the iTero Element.htm#_Toc45443512" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/2. Getting Started/Registering the scanner Make.htm#_Toc45443513" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/2. Getting Started/Working in Demo Mode.htm#_Toc45443514">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/2. Getting Started/Exiting Demo Mode.htm#_Toc45443515" />
+        </TocEntry>
+    </TocEntry>
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/Working with the scanner.htm#_Toc45443516" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" SectionNumberReset="continue" VolumeNumberReset="same" ChapterNumberReset="continue" PageType="continue" AutoEndOnLeftPage="disabled">
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/Working with the scanner.htm#_Toc45443517">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/Resetting your password.htm#_Toc45443518" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/21B_Installing Windows security.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/Logging out of the scanner.htm#_Toc45443520" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/Shutting down the scanner_combined.htm#_Toc45443521" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/Moving the scanner within_Combined.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/User interface.htm#_Toc45443523">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/Scanner toolbar.htm#_Toc45443524" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/Touch screen gestures.htm#_Toc45443525" />
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/Defining the scanner settings.htm#_Toc45443526">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/Defining the Computer settings.htm#_Toc45443527" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/Defining the User settings.htm#_Toc45443528" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/3. Working with the scanner/Defining the System settings_Combined.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        </TocEntry>
+    </TocEntry>
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Starting a new scan.htm#_Toc45443530" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" PageType="continue" AutoEndOnLeftPage="disabled">
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Applying a wand barrier sleeve.htm" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/21A_Starting the scan.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Rx/22A_Filling in the Rx.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Rx/22A_Filling in the Rx for Study Model procedures.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Rx/22A_Filling in the Rx for Invisalign procedures.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Rx/22A_Filling in the Rx for Fixed Restorative procedures.htm">
+                <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Rx/Crown restorations.htm" />
+                <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Rx/Implant Based restorations.htm" />
+                <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Rx/Bridge restorations.htm" />
+            </TocEntry>
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Rx/22A_Filling in the Rx for Implant Planning procedures.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Rx/22A_Filling in the Rx for Denture Removable procedures.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Rx/22A_Filling in the Rx for Appliance procedures.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/21A_Disabling NIRI capture.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/21A_Confirming a new wand sleeve.htm" />
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Patient management/Patient management.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Patient management/Adding new patients.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Patient management/Searching for existing patients.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Patient management/Editing the patient details.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Patient management/Clearing the patient details.htm" />
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Scanning the patient.htm#_Toc45443540">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Scanning guidance.htm#_Toc45443541" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Scanning best practices.htm#_Toc45443542" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Scan options.htm#_Toc45443543" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Toggling the 3D and viewfinder.htm#_Toc45443544" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Toggling between color mode.htm#_Toc45443545" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Editing a scan.htm#_Toc45443546" />
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Viewing the scan.htm#_Toc45443547">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Missing scan segment notifications.htm#_Toc45443548" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Using the scan timer.htm#_Toc45443555" />
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Sending the scan.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Working with the Viewer.htm#_Toc45443559">
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/4. Starting a new scan/Removing the wand barrier.htm" />
+    </TocEntry>
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/5. Working with patients/Working with patients.htm#_Toc45443561" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" PageType="continue" AutoEndOnLeftPage="disabled">
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/5. Working with patients/Searching for patients.htm#_Toc45443562" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/5. Working with patients/Viewing the patient details.htm#_Toc45443563" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/5. Working with patients/Creating a new scan for a.htm#_Toc45443564" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/5. Working with patients/Viewing the Rx.htm#_Toc45443565" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/5. Working with patients/Viewing previous scans in.htm#_Toc45443566">
+        </TocEntry>
+    </TocEntry>
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/6. Working with orders/Working with orders.htm#_Toc45443568" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" PageType="continue" AutoEndOnLeftPage="disabled">
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/6. Working with orders/Working with returned orders.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+    </TocEntry>
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/7. Viewing messages/Viewing messages.htm#_Toc45443569" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" PageType="continue" AutoEndOnLeftPage="disabled">
+    </TocEntry>
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/8. Working with MyiTero/Working with MyiTero.htm#_Toc45443570" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" PageType="continue" AutoEndOnLeftPage="disabled" />
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/iTero scanner features and tools.htm#_Toc45443571" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" SectionNumberReset="continue" VolumeNumberReset="same" ChapterNumberReset="continue" ComputeToc="false" ReplaceMergeNode="false" PageType="continue" AutoEndOnLeftPage="disabled">
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Comparing previous scans using.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="none" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" PageType="normal" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Invisalign Outcome Simulator Pro.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Invisalign Outcome Simulator.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Invisalign Progress Assessment.htm#_Toc45443573" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Invisalign Go system.htm#_Toc45443574" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Editing tools.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Deleting a segment.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Deleting a selection.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Filling in the missing anatomy.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Disabling AI cleanup.htm" />
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Working with the Eraser tool.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Working with the Occlusal.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Working with the Edge Trimming.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Working with the Die Separation.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Working with the Margin Line tool.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Working with the Review tool (iTero Element 5D Plus Lite).htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/9. iTero scanner features and tools/Working with the Snapshot.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+    </TocEntry>
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A0_Care and maintenance_1.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" ReplaceMergeNode="false" PageType="continue" AutoEndOnLeftPage="disabled">
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A1_Handling the wand and cable_combined.htm" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A2.0_Wand_Cleaning and disinfecting_1.htm">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A2.1_Wand_Preparation before cleaning.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A2.2_Wand cleaning and disinfection.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A2.3_Drying wand body.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A2.4_Storage and maintenance.htm" />
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A3.0_Cradle_Cleaning and disinfecting_2.htm">
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A3.1_Cradle_Preparation before cleaning_1.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A3.2_Cradle cleaning and disinfection.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A3.3_Drying cradle.htm" />
+            <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A3.4_Storage and maintenance_1.htm" />
+        </TocEntry>
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A4_Screen_Cleaning and disinfecting_3.htm" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A5_General cleaning.htm" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/10. Care and maintenance/A6_Approved cleaning and disinfecting.htm" />
+    </TocEntry>
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/A. Clinic LAN network guidelines/Clinic LAN network guidelines.htm#_Toc45443580" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" ChapterNumberReset="reset" ChapterNumberFormat="upper-alpha" ChapterNumber="1" SectionNumberReset="continue" VolumeNumberReset="same" PageType="continue" AutoEndOnLeftPage="disabled">
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/A. Clinic LAN network guidelines/Clinic LAN network guidelines.htm#_Toc45443581" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/A. Clinic LAN network guidelines/Preparations.htm#_Toc45443582" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/A. Clinic LAN network guidelines/Router guidelines.htm#_Toc45443583" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/A. Clinic LAN network guidelines/Internet connection guidelines.htm#_Toc45443584" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/A. Clinic LAN network guidelines/Firewall.htm#_Toc45443585" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/A. Clinic LAN network guidelines/Wi Fi tips.htm#_Toc45443586" />
+        <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/A. Clinic LAN network guidelines/Align hostname recommendations.htm#_Toc45443587" />
+    </TocEntry>
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/B. EMC declaration/EMC declaration_Plus Combined.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="chapter" PageType="continue" AutoEndOnLeftPage="disabled" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" />
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/C. FCC compliance information/FCC compliance information.htm" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" PageType="continue" AutoEndOnLeftPage="disabled" />
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/D. Whitepaper/iTero Element product security.htm#_Toc45443589" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" PageType="continue" AutoEndOnLeftPage="disabled" />
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/E. System specifications/System specifations_CombinedPlusCM.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="chapter" PageType="continue" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" />
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/Resources/Front_Back_Matter/Index.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="chapter" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Front_Back_Matter.flpgl" PageType="continue" ReplaceMergeNode="false" conditions="iTero.Print only" SectionNumberReset="continue" VolumeNumberReset="same" ChapterNumberReset="continue" />
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/Resources/Front_Back_Matter/Plus_Covers/Plus_Inner_Cover_Back.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="chapter" PageType="title" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Default.flpgl" conditions="iTero.B_Plus_ONLY,iTero.A_Element 1 Only" AutoEndOnLeftPage="disabled" />
+    <TocEntry Title="[%=System.LinkedTitle%]" Link="/Content/Resources/Front_Back_Matter/Plus_Covers/Plus_Back.htm" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" BreakType="chapter" PageType="first" StartSection="false" PageNumberReset="continue" PageLayout="/Content/Resources/PageLayouts/Plus_Front_Back_Matter.flpgl" conditions="iTero.B_Plus_ONLY,iTero.A_Element 1 Only" />
+</CatapultToc>

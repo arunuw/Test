@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport PreserveMappedStyles="false" CreateNewStylesheet="True" InlineFormatting="Convert" UseFirstHeadingAsTopicTitle="True" UseMaxCharLimit="False" MaxCharLimit="10000" UseMinCharLimit="True" MinCharLimit="50" AddContinuedLinks="False" ContinuedLinkFormat="(continued in {title})" AddContinuedFromLinks="False" ContinuedFromLinkFormat="(continued from {title})" FilenameLength="24" AutoFitTables="False" UseHeaderRows="False" TableStyles="ProjectStyleSheet" UseListBullets="True" ConvertEquations="True" GeneratePageLayouts="False" PageBreaks="Convert" KeepSourceLinks="False" AutoSync="False" conditions="iTero.B_2+_ONLY" ImportFolder="2. Getting Started" Stylesheet="../../Content/Resources/Stylesheets/MainStyles.css" LastImport="2020-07-27T10:55:04.8587487+03:00">
+    <Files>
+        <Url Source="../../../../../../Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Plus Series)/Getting Started guide/iTero Element 2+Getting Started_DRAFT_11.docx" AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Plus Series)/Getting Started guide/iTero Element 2+Getting Started_DRAFT_11.docx" />
+    </Files>
+    <ExcludedFiles />
+    <CollectedSourceFiles />
+    <SkippedSourceFiles />
+    <GeneratedFiles>
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_1.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_2.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_3.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_4.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_5.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_6.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_7.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_8.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_9.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_10.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_11.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_12.png" TimeStamp="27-Jul-20 10:54:52" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_13.png" TimeStamp="27-Jul-20 10:54:53" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_14.png" TimeStamp="27-Jul-20 10:54:53" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_15.png" TimeStamp="27-Jul-20 10:54:53" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_16.png" TimeStamp="27-Jul-20 10:54:53" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_17.png" TimeStamp="27-Jul-20 10:54:53" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_18.png" TimeStamp="27-Jul-20 10:54:53" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_19.png" TimeStamp="27-Jul-20 10:54:53" />
+        <Url Source="../../Content/Resources/Images/iTero Element 2+Getting Started_DRAFT_11/Getting started_1_20.png" TimeStamp="27-Jul-20 10:54:53" />
+        <Url Source="../../Content/2. Getting Started/Getting started_1.htm" TimeStamp="27-Jul-20 10:54:53" />
+        <Url Source="../TOCs/Assembling the iTero Element 2+ wheelstand configuration scanner.fltoc" TimeStamp="27-Jul-20 10:54:53" />
+        <Url Source="../../Content/Resources/Stylesheets/MainStyles.css" TimeStamp="27-Jul-20 10:54:53" />
+    </GeneratedFiles>
+    <ParagraphStyles>
+        <Map From="Body copy" To="p.bodyText" Style="Flare" />
+        <Map From="Bullet level 1" To="p" Style="Flare" />
+        <Map From="Heading 1" To="h1" Style="Flare" />
+        <Map From="Heading 2" To="h2" Style="Flare" />
+        <Map From="List Paragraph" To="p" Style="Flare" />
+        <Map From="Style Table text + Before:  0&quot;" To="p" Style="Flare" />
+        <Map From="Table text" To="p" Style="Flare" />
+        <Map From="TableText" To="p" Style="Flare" />
+    </ParagraphStyles>
+    <CharacterStyles>
+        <Map From="Hyperlink" To="a" Style="Flare" />
+    </CharacterStyles>
+    <NewTopicStyles>
+        <StyleName Name="Heading 1" />
+    </NewTopicStyles>
+</MsWordImport>

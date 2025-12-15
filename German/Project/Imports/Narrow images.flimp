@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2020-10-27T00:27:52.7218143+02:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Plus Series)/Getting Started Guide - PPC/Illustrations/Narrow images.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Plus Series)/Getting Started Guide - PPC/Illustrations/Narrow images.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Narrow images/Narrow images.png"
+      TimeStamp="27-Oct-20 00:27:40" />
+    <Url
+      Source="../../Content/Resources/Images/Narrow images/Narrow images_1.png"
+      TimeStamp="27-Oct-20 00:27:40" />
+    <Url
+      Source="../../Content/Narrow images.htm"
+      TimeStamp="27-Oct-20 00:27:40" />
+    <Url
+      Source="../TOCs/Narrow images.fltoc"
+      TimeStamp="27-Oct-20 00:27:40" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Narrow images.css"
+      TimeStamp="27-Oct-20 00:27:40" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

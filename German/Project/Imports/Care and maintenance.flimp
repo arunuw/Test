@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport PreserveMappedStyles="false" CreateNewStylesheet="True" InlineFormatting="Convert" UseFirstHeadingAsTopicTitle="True" UseMaxCharLimit="False" MaxCharLimit="10000" UseMinCharLimit="True" MinCharLimit="50" AddContinuedLinks="False" ContinuedLinkFormat="(continued in {title})" AddContinuedFromLinks="False" ContinuedFromLinkFormat="(continued from {title})" FilenameLength="24" AutoFitTables="False" UseHeaderRows="true" TableStyles="ProjectStyleSheet" UseListBullets="True" ConvertEquations="True" GeneratePageLayouts="False" PageBreaks="Convert" KeepSourceLinks="False" AutoSync="False" ImportFolder="10. Care and maintenance" Stylesheet="../../Content/Resources/Stylesheets/MainStyles.css" LastImport="2020-07-28T19:18:19.9036797+03:00">
+    <Files>
+        <Url Source="../../../Cleaning and disinfection protocol.docx" AbsoluteSource="file:///C:/Users/jsamuels/OneDrive - Align Technology, Inc/Documents/Flare/Cleaning and disinfection protocol.docx" />
+    </Files>
+    <ExcludedFiles />
+    <CollectedSourceFiles />
+    <SkippedSourceFiles />
+    <GeneratedFiles>
+        <Url Source="../../Content/10. Care and maintenance/Care and maintenance_1.htm" TimeStamp="28-Jul-20 19:17:47" />
+        <Url Source="../../Content/10. Care and maintenance/Handling the wand and cable.htm" TimeStamp="28-Jul-20 19:17:47" />
+        <Url Source="../../Content/Resources/Images/Cleaning and disinfection protocol/Cleaning and disinfecting_1.png" TimeStamp="28-Jul-20 19:17:46" />
+        <Url Source="../../Content/10. Care and maintenance/Cleaning and disinfecting_1.htm" TimeStamp="28-Jul-20 19:17:48" />
+        <Url Source="../../Content/Resources/Images/Cleaning and disinfection protocol/Preparation before cleaning.png" TimeStamp="28-Jul-20 19:17:46" />
+        <Url Source="../../Content/10. Care and maintenance/Preparation before cleaning.htm" TimeStamp="28-Jul-20 19:17:48" />
+        <Url Source="../../Content/Resources/Images/Cleaning and disinfection protocol/Wand cleaning and disinfection.png" TimeStamp="28-Jul-20 19:17:46" />
+        <Url Source="../../Content/Resources/Images/Cleaning and disinfection protocol/Wand cleaning and disinfection_1.png" TimeStamp="28-Jul-20 19:17:46" />
+        <Url Source="../../Content/Resources/Images/Cleaning and disinfection protocol/Wand cleaning and disinfection_2.png" TimeStamp="28-Jul-20 19:17:46" />
+        <Url Source="../../Content/10. Care and maintenance/Wand cleaning and disinfection.htm" TimeStamp="28-Jul-20 19:17:48" />
+        <Url Source="../../Content/10. Care and maintenance/Drying wand body.htm" TimeStamp="28-Jul-20 19:17:49" />
+        <Url Source="../../Content/Resources/Images/Cleaning and disinfection protocol/Storage and maintenance.png" TimeStamp="28-Jul-20 19:17:46" />
+        <Url Source="../../Content/10. Care and maintenance/Storage and maintenance.htm" TimeStamp="28-Jul-20 19:17:49" />
+        <Url Source="../../Content/10. Care and maintenance/Cleaning and disinfecting_2.htm" TimeStamp="28-Jul-20 19:17:49" />
+        <Url Source="../../Content/10. Care and maintenance/Preparation before cleaning_1.htm" TimeStamp="28-Jul-20 19:17:49" />
+        <Url Source="../../Content/Resources/Images/Cleaning and disinfection protocol/Cradle cleaning and disinfection.png" TimeStamp="28-Jul-20 19:17:47" />
+        <Url Source="../../Content/Resources/Images/Cleaning and disinfection protocol/Cradle cleaning and disinfection_1.png" TimeStamp="28-Jul-20 19:17:47" />
+        <Url Source="../../Content/10. Care and maintenance/Cradle cleaning and disinfection.htm" TimeStamp="28-Jul-20 19:17:50" />
+        <Url Source="../../Content/10. Care and maintenance/Drying cradle.htm" TimeStamp="28-Jul-20 19:17:50" />
+        <Url Source="../../Content/10. Care and maintenance/Storage and maintenance_1.htm" TimeStamp="28-Jul-20 19:17:51" />
+        <Url Source="../../Content/10. Care and maintenance/Cleaning and disinfecting_3.htm" TimeStamp="28-Jul-20 19:17:51" />
+        <Url Source="../../Content/10. Care and maintenance/General cleaning.htm" TimeStamp="28-Jul-20 19:17:52" />
+        <Url Source="../../Content/10. Care and maintenance/Approved cleaning and disinfecting.htm" TimeStamp="28-Jul-20 19:17:52" />
+        <Url Source="../TOCs/Care and maintenance.fltoc" TimeStamp="28-Jul-20 19:17:47" />
+        <Url Source="../../Content/Resources/Stylesheets/MainStyles.css" TimeStamp="28-Jul-20 19:17:47" />
+    </GeneratedFiles>
+    <ParagraphStyles>
+        <Map From="Body copy" To="p.bodyText" Style="Flare" />
+        <Map From="Body copy + icon" To="p" Style="Flare" />
+        <Map From="Body copy + indented 1 level" To="p" Style="Flare" />
+        <Map From="Bullet level 1" To="p" Style="Flare" />
+        <Map From="Bullet level 2" To="p" Style="Flare" />
+        <Map From="Bullet level 3" To="p" Style="Flare" />
+        <Map From="CapNum" To="p.figureCaption" Style="Flare" />
+        <Map From="Comment Text" To="p" Style="Flare" />
+        <Map From="FigNum" To="p" Style="Flare" />
+        <Map From="Heading 1" To="h1" Style="Flare" />
+        <Map From="Heading 2" To="h2" Style="Flare" />
+        <Map From="Heading 3" To="h3" Style="Flare" />
+        <Map From="list - numbers" To="p" Style="Flare" />
+        <Map From="Table heading" To="p.tableHeading" Style="Flare" />
+        <Map From="Table text" To="p.tableText" Style="Flare" />
+    </ParagraphStyles>
+    <CharacterStyles />
+    <NewTopicStyles>
+        <StyleName Name="Heading 1" />
+        <StyleName Name="Heading 2" />
+        <StyleName Name="Heading 3" />
+    </NewTopicStyles>
+</MsWordImport>

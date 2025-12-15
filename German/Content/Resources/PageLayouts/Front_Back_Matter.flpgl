@@ -1,0 +1,237 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PageStyles>
+    <Page Name="Front Cover" Width="800" Height="800" Padding="1in" PageSize="Letter" PaddingLeft="1.27cm" PaddingRight="1.27cm" PaddingTop="3.17cm" PaddingBottom="2.54cm" BackgroundRepeat="stretch" PageType="title" BackgroundImage="Images/Background.jpg">
+        <Frame X="-48px" Y="-120px" Width="816px" Height="1056px" Flow="body" Right="-48px" Bottom="-96px" />
+        <Frame X="28px" Y="73px" Width="469px" Height="447px" Flow="header" Right="223px" Bottom="320px" VerticalAlign="top" Anchors="">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:p xhtml:class="coverHeadline"><MadCap:variable xhtml:name="Variables.CoverHeadline" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                    </xhtml:p>
+                </xhtml:html>
+            </Content>
+        </Frame>
+    </Page>
+    <Page Name="Back Page" Width="800" Height="800" Padding="1in" PageSize="Letter" PaddingLeft="1.27cm" PaddingRight="1.27cm" PaddingTop="3.17cm" PaddingBottom="2.54cm" BackgroundRepeat="stretch" BackgroundType="Solid" BackgroundColor="#422859" PageType="first">
+        <Frame X="-48px" Y="-120px" Width="816px" Height="1056px" Flow="body" Right="-48px" Bottom="-96px" />
+        <Frame X="55px" Y="673px" Width="377px" Height="188px" Flow="header" Right="288px" Bottom="-21px">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:body>
+                        <xhtml:p xhtml:class="smallPrint"><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> </xhtml:p>
+                        <xhtml:p xhtml:class="smallPrint"><MadCap:variable xhtml:name="Variables.Address Line 1" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                        <xhtml:p xhtml:class="smallPrint"><MadCap:variable xhtml:name="Variables.Address Line 2" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                        <xhtml:p xhtml:class="smallPrint"><MadCap:variable xhtml:name="Variables.Address Line 3" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                        <xhtml:p xhtml:class="smallPrint"><MadCap:variable xhtml:name="Variables.Country" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                        </xhtml:p>
+                        <xhtml:p> </xhtml:p>
+                        <xhtml:p xhtml:class="smallPrint">Align, Invisalign und iTero Element sind unter anderem Marken und / oder Dienstleistungsmarken von <MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> oder einer ihrer Tochtergesellschaften oder verbundenen Unternehmen und können in den USA und / oder anderen Ländern eingetragen sein.</xhtml:p>
+                        <xhtml:p xhtml:class="smallPrint">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten. <MadCap:variable xhtml:name="Variables.MKT" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Revision" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /></xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+    </Page>
+    <Page Name="Front Matter, Index" Width="800" Height="800" Padding="1in" PageSize="Letter" PaddingLeft="1.27cm" PaddingRight="1.27cm" PaddingTop="3.17cm" PaddingBottom="2.54cm" BackgroundRepeat="stretch" BackgroundType="Solid" BackgroundColor="transparent" PageType="normal">
+        <Frame X="0px" Y="0px" Width="720px" Height="840px" Flow="body" Right="0px" Bottom="0px" ColumnCount="2" Anchors="" />
+        <Frame X="-21px" Y="-95px" Width="20.32cm" Height="1.772708cm" Flow="header" Right="-27px" Bottom="868px" Anchors="" BackgroundType="Solid" BackgroundColor="#422859">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:p xhtml:class="headerLeft"><MadCap:variable xhtml:name="Variables.DocTitle" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                    </xhtml:p>
+                    <xhtml:body>
+                        <xhtml:p> </xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+        <Frame X="667px" Y="-73px" Width="1.402292cm" Height="0.6085417cm" Flow="decoration0" Right="0px" Bottom="890px" BackgroundImage="Images/itero_logo.png" BackgroundRepeat="stretch" Anchors="" />
+        <Frame X="-8px" Y="845px" Width="731px" Height="84px" Flow="footer" Right="-3px" Bottom="-89px" TextAlign="left" PaddingLeft="0px" PaddingRight="0px" Anchors="" FlowIndex="1">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:head>
+                    </xhtml:head>
+                    <xhtml:body>
+                        <xhtml:table xhtml:style="width: 100%;margin-left: 0;margin-right: auto;">
+                            <xhtml:col />
+                            <xhtml:col />
+                            <xhtml:tbody>
+                                <xhtml:tr>
+                                    <xhtml:td>
+                                        <xhtml:p xhtml:class="footerLeft">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten.</xhtml:p>
+                                    </xhtml:td>
+                                    <xhtml:td>
+                                        <xhtml:p xhtml:class="footerRight"><MadCap:variable xhtml:name="System.PageNumber" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                                        </xhtml:p>
+                                    </xhtml:td>
+                                </xhtml:tr>
+                            </xhtml:tbody>
+                        </xhtml:table>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+    </Page>
+    <Page Name="Copy (1) of Front Matter, Index" Width="800" Height="800" Padding="1in" PageSize="Letter" PaddingLeft="1.27cm" PaddingRight="1.27cm" PaddingTop="3.17cm" PaddingBottom="2.54cm" BackgroundRepeat="stretch" BackgroundType="Solid" BackgroundColor="transparent" PageType="right">
+        <Frame X="0px" Y="0px" Width="720px" Height="840px" Flow="body" Right="0px" Bottom="0px" ColumnCount="2" Anchors="" />
+        <Frame X="-21px" Y="-95px" Width="20.32cm" Height="1.772708cm" Flow="header" Right="-27px" Bottom="868px" Anchors="" BackgroundType="Solid" BackgroundColor="#422859">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:p xhtml:class="headerLeft"><MadCap:variable xhtml:name="Variables.DocTitle" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                    </xhtml:p>
+                    <xhtml:body>
+                        <xhtml:p> </xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+        <Frame X="667px" Y="-73px" Width="1.402292cm" Height="0.6085417cm" Flow="decoration0" Right="0px" Bottom="890px" BackgroundImage="Images/itero_logo.png" BackgroundRepeat="stretch" Anchors="" />
+        <Frame X="-8px" Y="845px" Width="731px" Height="84px" Flow="footer" Right="-3px" Bottom="-89px" TextAlign="left" PaddingLeft="0px" PaddingRight="0px" Anchors="" FlowIndex="1">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:head>
+                    </xhtml:head>
+                    <xhtml:body>
+                        <xhtml:table xhtml:style="width: 100%;margin-left: 0;margin-right: auto;">
+                            <xhtml:col />
+                            <xhtml:col />
+                            <xhtml:tbody>
+                                <xhtml:tr>
+                                    <xhtml:td>
+                                        <xhtml:p xhtml:class="footerLeft">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten.</xhtml:p>
+                                    </xhtml:td>
+                                    <xhtml:td>
+                                        <xhtml:p xhtml:class="footerRight"><MadCap:variable xhtml:name="System.PageNumber" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                                        </xhtml:p>
+                                    </xhtml:td>
+                                </xhtml:tr>
+                            </xhtml:tbody>
+                        </xhtml:table>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+    </Page>
+    <Page Name="Empty Right" Width="800" Height="800" Padding="1in" PageSize="Letter" PaddingLeft="1.27cm" PaddingRight="1.27cm" PaddingTop="3.17cm" PaddingBottom="2.54cm" BackgroundRepeat="stretch" BackgroundType="Solid" BackgroundColor="transparent" PageType="emptyright">
+        <Frame X="0px" Y="0px" Width="720px" Height="840px" Flow="body" Right="0px" Bottom="0px" ColumnCount="2" Anchors="" />
+        <Frame X="-21px" Y="-95px" Width="20.32cm" Height="1.772708cm" Flow="header" Right="-27px" Bottom="868px" Anchors="" BackgroundType="Solid" BackgroundColor="#422859">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:p xhtml:class="headerLeft"><MadCap:variable xhtml:name="Variables.DocTitle" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                    </xhtml:p>
+                    <xhtml:body>
+                        <xhtml:p> </xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+        <Frame X="667px" Y="-73px" Width="1.402292cm" Height="0.6085417cm" Flow="decoration0" Right="0px" Bottom="890px" BackgroundImage="Images/itero_logo.png" BackgroundRepeat="stretch" Anchors="" />
+        <Frame X="-8px" Y="845px" Width="731px" Height="84px" Flow="footer" Right="-3px" Bottom="-89px" TextAlign="left" PaddingLeft="0px" PaddingRight="0px" Anchors="" FlowIndex="1">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:head>
+                    </xhtml:head>
+                    <xhtml:body>
+                        <xhtml:table xhtml:style="width: 100%;margin-left: 0;margin-right: auto;">
+                            <xhtml:col />
+                            <xhtml:col />
+                            <xhtml:tbody>
+                                <xhtml:tr>
+                                    <xhtml:td>
+                                        <xhtml:p xhtml:class="footerLeft">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten.</xhtml:p>
+                                    </xhtml:td>
+                                    <xhtml:td>
+                                        <xhtml:p xhtml:class="footerRight"><MadCap:variable xhtml:name="System.PageNumber" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                                        </xhtml:p>
+                                    </xhtml:td>
+                                </xhtml:tr>
+                            </xhtml:tbody>
+                        </xhtml:table>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+    </Page>
+    <Page Name="Copy of Front Matter, Index" Width="800" Height="800" Padding="1in" PageSize="Letter" PaddingLeft="1.27cm" PaddingRight="1.27cm" PaddingTop="3.17cm" PaddingBottom="2.54cm" BackgroundRepeat="stretch" BackgroundType="Solid" BackgroundColor="transparent" PageType="left" BleedRight="0.5in" BleedLeft="0.5in">
+        <Frame X="0px" Y="0px" Width="720px" Height="840px" Flow="body" Right="0px" Bottom="0px" ColumnCount="2" Anchors="" PaddingLeft="0px" PaddingRight="0px" />
+        <Frame X="-27px" Y="-95px" Width="20.32cm" Height="1.772708cm" Flow="header" Right="-21px" Bottom="868px" Anchors="" BackgroundType="Solid" BackgroundColor="#422859" TextAlign="right" PaddingLeft="0px" PaddingRight="0px">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:p xhtml:class="headerRight"><MadCap:variable xhtml:name="Variables.DocTitle" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                    </xhtml:p>
+                    <xhtml:body>
+                        <xhtml:p> </xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+        <Frame X="0px" Y="-73px" Width="1.402292cm" Height="0.6085417cm" Flow="decoration0" Right="667px" Bottom="890px" BackgroundImage="Images/itero_logo.png" BackgroundRepeat="stretch" Anchors="" TextAlign="right" PaddingLeft="0px" PaddingRight="0px" />
+        <Frame X="-7px" Y="845px" Width="731px" Height="84px" Flow="footer" Right="-4px" Bottom="-89px" TextAlign="right" PaddingLeft="0px" PaddingRight="0px" Anchors="" FlowIndex="1">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:head>
+                    </xhtml:head>
+                    <xhtml:body>
+                        <xhtml:table xhtml:style="width: 100%;margin-left: 0;margin-right: auto;">
+                            <xhtml:col />
+                            <xhtml:col />
+                            <xhtml:tbody>
+                                <xhtml:tr>
+                                    <xhtml:td>
+                                        <xhtml:p xhtml:style="font-size: 8pt;"><MadCap:variable xhtml:name="System.PageNumber" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                                        </xhtml:p>
+                                    </xhtml:td>
+                                    <xhtml:td>
+                                        <xhtml:p xhtml:class="footerRight">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten.</xhtml:p>
+                                    </xhtml:td>
+                                </xhtml:tr>
+                            </xhtml:tbody>
+                        </xhtml:table>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+    </Page>
+    <Page Name="Empty Left" Width="800" Height="800" Padding="1in" PageSize="Letter" PaddingLeft="1.27cm" PaddingRight="1.27cm" PaddingTop="3.17cm" PaddingBottom="2.54cm" BackgroundRepeat="stretch" BackgroundType="Solid" BackgroundColor="transparent" PageType="emptyleft" BleedRight="0.5in" BleedLeft="0.5in">
+        <Frame X="0px" Y="0px" Width="720px" Height="840px" Flow="body" Right="0px" Bottom="0px" ColumnCount="2" Anchors="" PaddingLeft="0px" PaddingRight="0px" />
+        <Frame X="-27px" Y="-95px" Width="20.32cm" Height="1.772708cm" Flow="header" Right="-21px" Bottom="868px" Anchors="" BackgroundType="Solid" BackgroundColor="#422859" TextAlign="right" PaddingLeft="0px" PaddingRight="0px">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:p xhtml:class="headerRight"><MadCap:variable xhtml:name="Variables.DocTitle" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                    </xhtml:p>
+                    <xhtml:body>
+                        <xhtml:p> </xhtml:p>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+        <Frame X="0px" Y="-73px" Width="1.402292cm" Height="0.6085417cm" Flow="decoration0" Right="667px" Bottom="890px" BackgroundImage="Images/itero_logo.png" BackgroundRepeat="stretch" Anchors="" TextAlign="right" PaddingLeft="0px" PaddingRight="0px" />
+        <Frame X="-7px" Y="845px" Width="731px" Height="84px" Flow="footer" Right="-4px" Bottom="-89px" TextAlign="right" PaddingLeft="0px" PaddingRight="0px" Anchors="" FlowIndex="1">
+            <Content>
+                <xhtml:html xmlns:xhtml="http://www.w3.org/1999/xhtml">
+                    <xhtml:head>
+                    </xhtml:head>
+                    <xhtml:body>
+                        <xhtml:table xhtml:style="width: 100%;margin-left: 0;margin-right: auto;">
+                            <xhtml:col />
+                            <xhtml:col />
+                            <xhtml:tbody>
+                                <xhtml:tr>
+                                    <xhtml:td>
+                                        <xhtml:p xhtml:style="font-size: 8pt;"><MadCap:variable xhtml:name="System.PageNumber" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
+                                        </xhtml:p>
+                                    </xhtml:td>
+                                    <xhtml:td>
+                                        <xhtml:p xhtml:class="footerRight">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten.</xhtml:p>
+                                    </xhtml:td>
+                                </xhtml:tr>
+                            </xhtml:tbody>
+                        </xhtml:table>
+                    </xhtml:body>
+                </xhtml:html>
+            </Content>
+        </Frame>
+    </Page>
+</PageStyles>

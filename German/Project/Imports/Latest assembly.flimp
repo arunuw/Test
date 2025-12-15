@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2020-12-21T10:32:58.6409296+02:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Plus Series)/Getting started - MINI/Illustrations/Latest assembly.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Plus Series)/Getting started - MINI/Illustrations/Latest assembly.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Latest assembly/Latest assembly.png"
+      TimeStamp="21-Dec-20 10:32:47" />
+    <Url
+      Source="../../Content/Resources/Images/Latest assembly/Latest assembly_1.png"
+      TimeStamp="21-Dec-20 10:32:47" />
+    <Url
+      Source="../../Content/Resources/Images/Latest assembly/Latest assembly_2.png"
+      TimeStamp="21-Dec-20 10:32:47" />
+    <Url
+      Source="../../Content/Resources/Images/Latest assembly/Latest assembly_3.png"
+      TimeStamp="21-Dec-20 10:32:47" />
+    <Url
+      Source="../../Content/Resources/Images/Latest assembly/Latest assembly_4.png"
+      TimeStamp="21-Dec-20 10:32:47" />
+    <Url
+      Source="../../Content/Latest assembly.htm"
+      TimeStamp="21-Dec-20 10:32:47" />
+    <Url
+      Source="../TOCs/Latest assembly.fltoc"
+      TimeStamp="21-Dec-20 10:32:47" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Latest assembly.css"
+      TimeStamp="21-Dec-20 10:32:47" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

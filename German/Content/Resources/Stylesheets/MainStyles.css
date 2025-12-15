@@ -1,0 +1,1100 @@
+/*<meta />*/
+
+/* Web Styles */
+
+body
+{
+	font-family: Arial;
+	mc-hyphenate: never;
+}
+
+h1
+{
+	color: #2ad2c9;
+	font-weight: normal;
+	font-size: 16.0pt;
+	margin-bottom: 24pt;
+	margin-left: 1.52cm;
+	margin-top: 22pt;
+	page-break-after: avoid;
+}
+
+h1.appendix
+{
+	
+}
+
+h1.section
+{
+	mc-heading-level: 0;
+	margin-bottom: 0pt;
+	margin-top: 12pt;
+	page-break-before: auto;
+}
+
+h1.section2
+{
+	color: #402a55;
+	font-size: 11pt;
+	font-weight: bold;
+	mc-heading-level: 0;
+	margin-bottom: 0pt;
+	margin-top: 12pt;
+	page-break-before: auto;
+}
+
+h2
+{
+	color: #402a55;
+	font-weight: bold;
+	font-size: 11.0pt;
+	margin-bottom: 6pt;
+	margin-top: 24pt;
+	page-break-after: avoid;
+}
+
+h3
+{
+	color: #402a55;
+	font-weight: bold;
+	font-size: 11.0pt;
+	margin-bottom: 6pt;
+	margin-left: 1.52cm;
+	margin-top: 18pt;
+	page-break-after: avoid;
+}
+
+h4
+{
+	color: #402a55;
+	font-weight: bold;
+	font-size: 11.0pt;
+	margin-bottom: 6pt;
+	margin-left: 1.52cm;
+	margin-top: 18pt;
+	page-break-after: avoid;
+}
+
+h5
+{
+	color: #402a55;
+	font-weight: bold;
+	font-size: 11.0pt;
+	margin-bottom: 6pt;
+	margin-left: 1.52cm;
+	margin-top: 18pt;
+	page-break-after: avoid;
+}
+
+p
+{
+	color: #3d3935;
+	font-family: Arial;
+	font-size: 10.0pt;
+	margin-top: 0pt;
+	margin-bottom: 0pt;
+	widows: 3;
+	orphans: 3;
+}
+
+p.bodyText
+{
+	color: #3d3935;
+	margin-left: 1.52cm;
+}
+
+p.figureCaption
+{
+	color: #3D3935;
+	margin-left: 1.52cm;
+	font-size: 8pt;
+	font-weight: bold;
+	padding-bottom: 6pt;
+	padding-top: 0pt;
+	page-break-before: avoid;
+}
+
+p.procedureHeading
+{
+	color: #3D3935;
+	margin-left: 1.52cm;
+	font-weight: bold;
+	page-break-after: avoid;
+}
+
+p.tableFineprint
+{
+	color: #402a55;
+	font-size: 8pt;
+	margin-left: 1.52cm;
+	page-break-before: avoid;
+}
+
+p.tableText
+{
+	margin-left: 0.25cm;
+	padding-bottom: 6pt;
+	padding-top: 6pt;
+}
+
+p.tableTextNarrow
+{
+	padding-bottom: 3pt;
+	padding-top: 3pt;
+}
+
+p.tableHeadingNarrow
+{
+	color: white;
+	font-weight: bold;
+	margin-left: 0.25cm;
+	padding-bottom: 3pt;
+	padding-top: 3pt;
+}
+
+p.tableHeading
+{
+	color: white;
+	font-weight: bold;
+	margin-left: 0.25cm;
+	padding-bottom: 6pt;
+	padding-top: 6pt;
+}
+
+li table,
+li table.TableStyle-Borderless,
+li table.TableStyle-Green_Table,
+li table.TableStyle-Borderless_AllowBreaks,
+li table.TableStyle-Green_Table_AllowBreaks
+{
+	margin-left: 0cm !important;
+}
+
+table
+{
+	margin-left: 1.52cm;
+}
+
+table p.figureCaption,
+table p.procedureHeading,
+table p.bodyText,
+table p.kwn,
+table p.whitepaper,
+table p.keepWithFigure,
+table p.kwp
+{
+	margin-left: 0.25cm;
+}
+
+.TableStyle-Borderless,
+.TableStyle-Borderless_AllowBreaks
+{
+	margin-left: 1.27cm;
+}
+
+ul table,
+ol table
+{
+	margin-left: 0;
+}
+
+/* List Styles */
+
+ol,
+ul
+{
+	font-size: 10pt;
+	margin-top: 0px;
+	margin-bottom: 0px;
+	padding-bottom: 0;
+	padding-top: 0;
+}
+
+ul
+{
+	list-style-type: disc;
+	margin-left: 1.92cm;
+}
+
+ol
+{
+	margin-left: 2.04cm;
+}
+
+li
+{
+	color: #3D3935;
+	margin-bottom: 0pt;
+	margin-top: 0pt;
+}
+
+ol > li
+{
+	padding-bottom: 5pt;
+	padding-top: 5pt;
+}
+
+ul > li
+{
+	padding-bottom: 4pt;
+	padding-top: 4pt;
+}
+
+ol > li.narrow
+{
+	padding-bottom: 3pt;
+	padding-top: 3pt;
+}
+
+ul > li.narrow
+{
+	padding-bottom: 2pt;
+	padding-top: 2pt;
+}
+
+li > p
+{
+	padding-bottom: 6pt;
+	padding-top: 0pt;
+}
+
+li > p.tableTextNarrow,
+li > p.tableText
+{
+	padding-bottom: 6pt;
+	padding-top: 0pt;
+	margin-left: 0pt;
+}
+
+ul > li > p + p
+{
+	padding-top: 8pt;
+}
+
+ol > li > p + p
+{
+	padding-top: 10pt;
+}
+
+li.preventBreak
+{
+	page-break-inside: avoid;
+}
+
+li.allowBreak
+{
+	page-break-inside: auto;
+}
+
+ul > li
+{
+	page-break-inside: avoid;
+}
+
+li p.bodyText,
+li p.kwn,
+li p.whitepaper,
+li p.keepWithFigure,
+li p.kwp
+{
+	margin-left: 0;
+}
+
+li p.figureCaption
+{
+	margin-left: 0pt;
+	page-break-before: avoid;
+}
+
+/* 2nd Level Bullet Lists */
+
+li ul
+{
+	margin-left: 0.45cm;
+	list-style-type: circle;
+}
+
+li li ul
+{
+	list-style-type: disc;
+	margin-left: 0.55cm;
+}
+
+li table ul
+{
+	list-style-type: disc;
+}
+
+li table li ul
+{
+	list-style-type: circle;
+}
+
+li table li li ul
+{
+	list-style-type: disc;
+}
+
+/* 2nd Level Number Lists */
+
+li ol
+{
+	margin-left: 0.58cm;
+}
+
+li ol
+{
+	list-style-type: lower-alpha;
+}
+
+li li ol
+{
+	list-style-type: lower-roman;
+}
+
+li table ol
+{
+	list-style-type: decimal;
+}
+
+li table li ol
+{
+	list-style-type: lower-alpha;
+}
+
+li table li li ol
+{
+	list-style-type: lower-roman;
+}
+
+table ul
+{
+	margin-left: 0.65cm;
+}
+
+table ol
+{
+	margin-left: 0.8cm;
+}
+
+table li ul
+{
+	margin-left: 0.45cm;
+}
+
+table li ol
+{
+	margin-left: 0.6cm;
+	font-size: 10pt;
+}
+
+/* table tr {
+	page-break-inside: avoid;
+} */
+
+table tr.breakAfter
+{
+	page-break-after: always;
+}
+
+/* Glyph lists */
+
+ol.glyphNumbers
+{
+	margin-left: 1.52cm;
+	list-style: none;
+	padding-left: 0px;
+	counter-reset: li;
+}
+
+ol.glyphNumbers > li:before
+{
+	color: #3D3935;
+	counter-increment: li;
+	content: counter(li, decimal-leading-zero) "   ";
+	font-weight: bold;
+	position: absolute;
+}
+
+ol.glyphLetters
+{
+	list-style: none;
+	padding-left: 0px;
+	margin-left: 1.52cm;
+	counter-reset: li;
+}
+
+ol.glyphLetters > li:before
+{
+	color: #3D3935;
+	counter-increment: li;
+	content: counter(li, upper-alpha) "    ";
+	font-weight: bold;
+	position: absolute;
+}
+
+table ol.glyphLetters,
+table ol.glyphNumbers
+{
+	margin-left: 0.25cm;
+}
+
+/* Image styles */
+
+img
+{
+	max-width: 100%;
+	padding: 0;
+	margin: 0;
+}
+
+img.border
+{
+	border: solid #808080 1pt;
+}
+
+img.inline
+{
+	max-height: 20pt;
+	width: auto;
+}
+
+img.toolbar
+{
+	width: 31px;
+}
+
+img.homeScreen
+{
+	width: 55px;
+}
+
+/* Character Styles */
+
+span.strong
+{
+	font-weight: bold;
+}
+
+span.emphasis
+{
+	font-style: italic;
+}
+
+span.highlight
+{
+	background-color: yellow;
+}
+
+.indent
+{
+	margin-left: 1.52cm;
+}
+
+/* Keep with next styles */
+
+.pageBreakBefore
+{
+	page-break-before: always;
+}
+
+.kwn,
+p.keepWithFigure
+{
+	page-break-after: avoid;
+}
+
+.kwp
+{
+	page-break-before: avoid;
+}
+
+p.kwn,
+p.keepWithFigure,
+p.kwp
+{
+	margin-left: 1.52cm;
+}
+
+p.whitepaper
+{
+	font-family: Verdana, sans-serif;
+	font-size: 7pt;
+	font-style: italic;
+	margin-left: 1.52cm;
+	padding-bottom: 2pt;
+	padding-top: 2pt;
+}
+
+div.keepTogether
+{
+	page-break-inside: avoid;
+}
+
+/* MadCap Styles */
+
+MadCap|xref
+{
+	mc-format: '{paratext}';
+}
+
+MadCap|listOfProxy,
+MadCap|tocProxy
+{
+	border-top: none;
+	margin-bottom: 0pt;
+	padding-bottom: 0;
+	margin-top: 0;
+	padding-top: 0;
+	padding-left: 0;
+	margin-left: 1.52cm;
+}
+
+p.TOC1,
+p.TOC2,
+p.TOC3,
+p.TOC4
+{
+	padding-bottom: 3pt;
+	padding-top: 3pt;
+}
+
+p.listOf
+{
+	padding-bottom: 3pt;
+	padding-top: 3pt;
+}
+
+MadCap|expandingHead
+{
+	font-style: italic;
+	font-weight: normal;
+	cursor: hand;
+	text-decoration: none;
+	color: #006600;
+}
+
+MadCap|expandingBody
+{
+	color: #777777;
+	font-style: italic;
+}
+
+MadCap|dropDownHotspot
+{
+	cursor: hand;
+	font-style: italic;
+	text-decoration: none;
+	color: #006600;
+}
+
+/* Page Layout Styles */
+
+h1.TOC
+{
+	color: #2ad2c9;
+	margin-bottom: 18pt;
+	margin-top: 0pt;
+	margin-left: 1.52cm;
+	mc-heading-level: 0;
+	mc-auto-number-format: '';
+	page-break-before: auto;
+}
+
+p.coverImage
+{
+	padding: 0;
+}
+
+p.coverImage > img
+{
+	max-width: 150%;
+}
+
+p.coverHeadline
+{
+	color: white;
+	font-family: Arial, sans-serif;
+	font-size: 45pt;
+	font-weight: bold;
+}
+
+/* Aug 5 Added for New Cover */
+
+p.CoverHeadLinePlus
+{
+	color: white;
+	font-size: 45pt;
+	font-weight: normal;
+	line-height: 40pt;
+	padding-bottom: 0;
+	margin-bottom: 0;
+}
+
+p.headerLeft
+{
+	color: white;
+	font-family: Arial, sans-serif;
+	font-size: 10pt;
+	font-weight: bold;
+	padding: 19pt 0 0 18pt;
+}
+
+p.headerRight
+{
+	color: white;
+	font-family: Arial, sans-serif;
+	font-size: 10pt;
+	font-weight: bold;
+	padding: 19pt 18pt 0 0pt;
+	text-align: right;
+}
+
+p.footerLeft
+{
+	text-align: left;
+	font-size: 8pt;
+}
+
+p.footerRight
+{
+	text-align: right;
+	font-size: 8pt;
+}
+
+p.smallPrint
+{
+	color: white;
+	font-size: 8pt;
+	padding-bottom: 2pt;
+	padding-top: 2pt;
+}
+
+/* Index styles */
+
+MadCap|IndexProxy
+{
+	border-top: none;
+	margin-left: 0;
+	margin-right: 0;
+	padding-left: 0;
+	padding-right: 0;
+}
+
+p.IndexHeading
+{
+	font-size: 13pt;
+	font-weight: bold;
+}
+
+p.Index1
+{
+	margin-left: 1.52cm;
+}
+
+p.Index2
+{
+	margin-left: 1.72cm;
+}
+
+p.Index3
+{
+	margin-left: 1.92cm;
+}
+
+table td > p
+{
+	page-break-inside: avoid;
+}
+
+/* Print Styles */
+
+@media print
+{
+	body
+	{
+		font-family: Arial;
+	}
+
+	h1
+	{
+		color: #2ad2c9;
+		font-weight: normal;
+		font-size: 16.0pt;
+		margin-bottom: 24pt;
+		margin-left: 1.52cm;
+		margin-top: 22pt;
+		mc-auto-number-position: outside-head;
+		mc-auto-number-offset: 0.92cm;
+		mc-auto-number-format: 'CH:{chapnum}     ';
+	}
+
+	h1.appendix
+	{
+		margin-left: 3.85cm;
+		mc-auto-number-offset: 3.22cm;
+		mc-auto-number-position: outside-head;
+		mc-auto-number-format: 'CH:Anhang{chapnum}:     ';
+	}
+
+	h1.section
+	{
+		mc-heading-level: 0;
+		mc-auto-number-format: "";
+		margin-bottom: 0pt;
+		margin-top: 12pt;
+		page-break-before: auto;
+	}
+
+	h1.section2
+	{
+		color: #402a55;
+		font-size: 11pt;
+		font-weight: bold;
+		mc-heading-level: 0;
+		mc-auto-number-format: "";
+		margin-bottom: 0pt;
+		margin-top: 12pt;
+		page-break-before: auto;
+	}
+
+	h2
+	{
+		color: #402a55;
+		font-weight: bold;
+		font-size: 11.0pt;
+		margin-bottom: 6pt;
+		margin-left: 1.52cm;
+		margin-top: 24pt;
+		mc-auto-number-position: outside-head;
+		mc-auto-number-offset: 1.12cm;
+		mc-auto-number-format: 'CH:{chapnum}.{n+}     ';
+	}
+
+	h3
+	{
+		color: #402a55;
+		font-weight: bold;
+		font-size: 11.0pt;
+		margin-bottom: 6pt;
+		margin-left: 1.52cm;
+		margin-top: 18pt;
+		mc-auto-number-position: outside-head;
+		mc-auto-number-offset: 1.32cm;
+		mc-auto-number-format: 'CH:{chapnum}.{n}.{n+}     ';
+	}
+
+	h4
+	{
+		color: #402a55;
+		font-weight: bold;
+		font-size: 11.0pt;
+		margin-bottom: 6pt;
+		margin-left: 1.52cm;
+		margin-top: 18pt;
+		mc-auto-number-position: outside-head;
+		mc-auto-number-offset: 1.62cm;
+		mc-heading-level: 0;
+		mc-auto-number-format: 'CH:{chapnum}.{n}.{n}.{n+}     ';
+	}
+
+	h5
+	{
+		color: #402a55;
+		font-weight: bold;
+		font-size: 11.0pt;
+		margin-bottom: 6pt;
+		margin-left: 1.52cm;
+		margin-top: 18pt;
+		mc-auto-number-position: outside-head;
+		mc-auto-number-offset: 2cm;
+		mc-heading-level: 0;
+		mc-auto-number-format: 'CH:{chapnum}.{n}.{n}.{n}.{n+}     ';
+	}
+
+	p
+	{
+		color: #3D3935;
+		font-family: Arial;
+		font-size: 10.0pt;
+		margin-top: 0pt;
+		margin-bottom: 0pt;
+		padding-bottom: 4pt;
+		padding-top: 4pt;
+	}
+
+	p.bodyText
+	{
+		color: #3d3935;
+		margin-left: 1.52cm;
+	}
+
+	p.figureCaption
+	{
+		color: #3D3935;
+		margin-left: 1.52cm;
+		font-size: 8pt;
+		font-weight: bold;
+		padding-bottom: 6pt;
+		padding-top: 0pt;
+		mc-auto-number-format: 'GF:Abbildung {n+}: ';
+	}
+
+	p.procedureHeading
+	{
+		color: #3D3935;
+		margin-left: 1.52cm;
+		font-weight: bold;
+		page-break-after: avoid;
+	}
+
+	p.tableFineprint
+	{
+		color: #402a55;
+		font-size: 8pt;
+		margin-left: 1.52cm;
+	}
+
+	p.tableText,
+	table td > p
+	{
+		margin-left: 0.25cm;
+		padding-bottom: 6pt;
+		padding-top: 6pt;
+	}
+
+	p.tableHeading
+	{
+		color: white;
+		font-weight: bold;
+		margin-left: 0.25cm;
+		padding-bottom: 6pt;
+		padding-top: 6pt;
+	}
+
+	table
+	{
+		margin-left: 1.52cm;
+	}
+
+	ul table,
+	ol table
+	{
+		margin-left: 0;
+	}
+
+	table h1.section2
+	{
+		margin-left: 0.25cm;
+	}
+
+	/* List Styles */
+
+	ol,
+	ul
+	{
+		margin-top: 0px;
+		margin-bottom: 0px;
+		padding-bottom: 0;
+		padding-top: 0;
+	}
+
+	ul
+	{
+		list-style-type: disc;
+		margin-left: 1.92cm;
+	}
+
+	ol
+	{
+		margin-left: 2.04cm;
+	}
+
+	li
+	{
+		color: #3D3935;
+		font-size: 10pt;
+		margin-bottom: 0;
+		margin-top: 0;
+	}
+
+	ol > li
+	{
+		padding-bottom: 5pt;
+		padding-top: 5pt;
+	}
+
+	ul > li
+	{
+		padding-bottom: 4pt;
+		padding-top: 4pt;
+	}
+
+	li > p
+	{
+		padding-bottom: 0pt;
+		padding-top: 0pt;
+	}
+
+	li > p.tableTextNarrow,
+	li > p.tableText
+	{
+		padding-bottom: 0pt;
+		padding-top: 0pt;
+		margin-left: 0pt;
+	}
+
+	ul > li > p + p
+	{
+		padding-top: 6pt;
+	}
+
+	ol > li > p + p
+	{
+		padding-top: 6pt;
+	}
+
+	li p.bodyText,
+	li p.kwn,
+	li p.whitepaper,
+	li p.keepWithFigure,
+	li p.kwp
+	{
+		margin-left: 0;
+	}
+
+	li p.figureCaption
+	{
+		margin-left: 0pt;
+		page-break-before: avoid;
+	}
+
+	/* 2nd Level Bullet Lists */
+
+	li ul
+	{
+		margin-left: 0.45cm;
+		list-style-type: circle;
+	}
+
+	li li ul
+	{
+		list-style-type: disc;
+		margin-left: 0.4cm;
+	}
+
+	li table ul
+	{
+		list-style-type: disc;
+	}
+
+	li table li ul
+	{
+		list-style-type: circle;
+	}
+
+	li table li li ul
+	{
+		list-style-type: disc;
+	}
+
+	/* 2nd Level Number Lists */
+
+	li ol
+	{
+		margin-left: 0.58cm;
+		list-style-type: lower-alpha;
+	}
+
+	li li ol
+	{
+		list-style-type: lower-roman;
+	}
+
+	table ul
+	{
+		margin-left: 0.65cm;
+	}
+
+	table ol
+	{
+		margin-left: 0.8cm;
+	}
+
+	table li ul
+	{
+		margin-left: 0.45cm;
+	}
+
+	table li ol
+	{
+		margin-left: 0.6cm;
+	}
+
+	/* Glyph lists */
+
+	ol.glyphNumbers
+	{
+		margin-left: 1.52cm;
+		list-style: none;
+		padding-left: 0px;
+		counter-reset: li;
+	}
+
+	ol.glyphNumbers > li:before
+	{
+		color: #3D3935;
+		counter-increment: li;
+		content: counter(li, decimal-leading-zero) "   ";
+		font-weight: bold;
+		position: absolute;
+	}
+
+	ol.glyphLetters
+	{
+		list-style: none;
+		padding-left: 0px;
+		margin-left: 1.52cm;
+		counter-reset: li;
+	}
+
+	ol.glyphLetters > li:before
+	{
+		color: #3D3935;
+		counter-increment: li;
+		content: counter(li, upper-alpha) "    ";
+		font-weight: bold;
+		position: absolute;
+	}
+
+	.glyphNumbers p,
+	.glyphLetters p
+	{
+		margin-left: 0.75cm;
+	}
+
+	/* Image styles */
+
+	img
+	{
+		max-width: calc(100% - 1.52cm);
+	}
+
+	table img
+	{
+		max-width: 100%;
+	}
+
+	/* MadCap Print Styles */
+
+	MadCap|xref
+	{
+		mc-format: 'Abschnitt {paranumonly}, Seite {page}';
+	}
+}
+
+MadCap|xref.appendix
+{
+	mc-format: 'Anhang {paranumonly}, Seite {page}';
+}
+

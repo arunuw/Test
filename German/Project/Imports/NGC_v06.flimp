@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  Stylesheet="file:///C:/Flare/2022/Content/Resources/Stylesheets/MainStyles_View.css"
+  PreserveMappedStyles="false"
+  LastImport="2022-07-04T20:41:07.6588699+03:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/aNGie/Getting started guide/NGC_v06.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/aNGie/Getting started guide/NGC_v06.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_1.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_2.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_3.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_4.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_5.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_6.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_7.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_8.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_9.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_10.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_11.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_12.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_13.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_14.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_15.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_16.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_17.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Images/NGC_v06/NGC_v06_18.png"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/NGC_v06.htm"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../TOCs/NGC_v06.fltoc"
+      TimeStamp="04-Jul-22 20:41:03" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/MainStyles_View.css"
+      TimeStamp="04-Jul-22 20:41:03" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

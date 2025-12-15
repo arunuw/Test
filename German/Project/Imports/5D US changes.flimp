@@ -1,0 +1,343 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder="5D US changes"
+  Stylesheet="file:///C:/Users/jsamuels/OneDrive - Align Technology, Inc/Documents/Flare/New iTero Element User Manuals/Content/Resources/Stylesheets/MainStyles.css"
+  CreateNewStylesheet="false"
+  InlineFormatting="Remove"
+  AutoFitTables="true"
+  UseHeaderRows="true"
+  TableStyles="ExistingTableStyleSheet"
+  TableStyleSheet="file:///C:/Users/jsamuels/OneDrive - Align Technology, Inc/Documents/Flare/New iTero Element User Manuals/Content/Resources/TableStyles/Green_Table.css"
+  PageBreaks="Ignore"
+  LastImport="2020-07-30T22:13:28.1195144+03:00">
+  <Files>
+    <Url
+      Source="../../../Comparisons/5D US changes.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/OneDrive - Align Technology, Inc/Documents/Flare/Comparisons/5D US changes.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/TableStyles/Green_Table.css"
+      TimeStamp="30-Jul-20 22:13:12" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/5D US changes.png"
+      TimeStamp="30-Jul-20 22:13:13" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Safety instructions.png"
+      TimeStamp="30-Jul-20 22:13:13" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Safety instructions.jpg"
+      TimeStamp="30-Jul-20 22:13:13" />
+    <Url
+      Source="../../Content/5D US changes/Safety instructions.htm"
+      TimeStamp="30-Jul-20 22:13:16" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/iTero Element 5D laptop configuration.jpg"
+      TimeStamp="30-Jul-20 22:13:13" />
+    <Url
+      Source="../../Content/5D US changes/iTero Element 5D laptop configuration.htm"
+      TimeStamp="30-Jul-20 22:13:16" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/5D US changes.jpg"
+      TimeStamp="30-Jul-20 22:13:13" />
+    <Url
+      Source="../../Content/5D US changes/5D US changes.htm"
+      TimeStamp="30-Jul-20 22:13:16" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/iTero Element 5D protective.png"
+      TimeStamp="30-Jul-20 22:13:13" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/iTero Element 5D protective.jpg"
+      TimeStamp="30-Jul-20 22:13:13" />
+    <Url
+      Source="../../Content/5D US changes/iTero Element 5D protective.htm"
+      TimeStamp="30-Jul-20 22:13:16" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Working with near infra red.png"
+      TimeStamp="30-Jul-20 22:13:13" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Working with near infra red_1.png"
+      TimeStamp="30-Jul-20 22:13:13" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Working with near infra red_2.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/5D US changes/Working with near infra red.htm"
+      TimeStamp="30-Jul-20 22:13:16" />
+    <Url
+      Source="../../Content/5D US changes/Limitations.htm"
+      TimeStamp="30-Jul-20 22:13:17" />
+    <Url
+      Source="../../Content/5D US changes/Starting a new scan.htm"
+      TimeStamp="30-Jul-20 22:13:17" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Applying a wand barrier sleeve.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Applying a wand barrier sleeve_1.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Applying a wand barrier sleeve_2.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Applying a wand barrier sleeve_3.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/5D US changes/Applying a wand barrier sleeve.htm"
+      TimeStamp="30-Jul-20 22:13:17" />
+    <Url
+      Source="../../Content/5D US changes/Starting the scan.htm"
+      TimeStamp="30-Jul-20 22:13:17" />
+    <Url
+      Source="../../Content/5D US changes/Scanning best practices.htm"
+      TimeStamp="30-Jul-20 22:13:17" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Removing the wand barrier.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Removing the wand barrier_1.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Removing the wand barrier_2.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Removing the wand barrier_3.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Removing the wand barrier_4.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/5D US changes/Removing the wand barrier.htm"
+      TimeStamp="30-Jul-20 22:13:17" />
+    <Url
+      Source="../../Content/5D US changes/Care and maintenance.htm"
+      TimeStamp="30-Jul-20 22:13:17" />
+    <Url
+      Source="../../Content/5D US changes/Cleaning and disinfecting.htm"
+      TimeStamp="30-Jul-20 22:13:17" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Handling.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/5D US changes/Handling.htm"
+      TimeStamp="30-Jul-20 22:13:18" />
+    <Url
+      Source="../../Content/5D US changes/Preparation before cleaning.htm"
+      TimeStamp="30-Jul-20 22:13:18" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Cleaning and disinfection.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Cleaning and disinfection_1.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Cleaning and disinfection_2.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/5D US changes/Cleaning and disinfection.htm"
+      TimeStamp="30-Jul-20 22:13:18" />
+    <Url
+      Source="../../Content/5D US changes/Drying wand body.htm"
+      TimeStamp="30-Jul-20 22:13:18" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Storage.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Storage_1.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Storage_2.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Storage_3.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Storage_4.png"
+      TimeStamp="30-Jul-20 22:13:14" />
+    <Url
+      Source="../../Content/5D US changes/Storage.htm"
+      TimeStamp="30-Jul-20 22:13:18" />
+    <Url
+      Source="../../Content/5D US changes/Cleaning and disinfecting_1.htm"
+      TimeStamp="30-Jul-20 22:13:18" />
+    <Url
+      Source="../../Content/5D US changes/Handling_1.htm"
+      TimeStamp="30-Jul-20 22:13:18" />
+    <Url
+      Source="../../Content/5D US changes/Preparation before cleaning_1.htm"
+      TimeStamp="30-Jul-20 22:13:19" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Cleaning and disinfection_1_1.png"
+      TimeStamp="30-Jul-20 22:13:15" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/Cleaning and disinfection_1_2.png"
+      TimeStamp="30-Jul-20 22:13:15" />
+    <Url
+      Source="../../Content/5D US changes/Cleaning and disinfection_1.htm"
+      TimeStamp="30-Jul-20 22:13:19" />
+    <Url
+      Source="../../Content/5D US changes/Drying cradle.htm"
+      TimeStamp="30-Jul-20 22:13:19" />
+    <Url
+      Source="../../Content/5D US changes/Storage_1.htm"
+      TimeStamp="30-Jul-20 22:13:19" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/FCC compliance information.png"
+      TimeStamp="30-Jul-20 22:13:15" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/FCC compliance information_1.png"
+      TimeStamp="30-Jul-20 22:13:15" />
+    <Url
+      Source="../../Content/Resources/Images/5D US changes/FCC compliance information_2.png"
+      TimeStamp="30-Jul-20 22:13:15" />
+    <Url
+      Source="../../Content/5D US changes/FCC compliance information.htm"
+      TimeStamp="30-Jul-20 22:13:19" />
+    <Url
+      Source="../../Content/5D US changes/Laptop requirements.htm"
+      TimeStamp="30-Jul-20 22:13:19" />
+    <Url
+      Source="../../Content/5D US changes/System specifications.htm"
+      TimeStamp="30-Jul-20 22:13:19" />
+    <Url
+      Source="../TOCs/5D US changes.fltoc"
+      TimeStamp="30-Jul-20 22:13:16" />
+    <Url
+      Source="../../Content/Resources/MasterPages/5D US changes.flmsp"
+      TimeStamp="30-Jul-20 22:13:16" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/MainStyles.css"
+      TimeStamp="30-Jul-20 22:13:16" />
+  </GeneratedFiles>
+  <ParagraphStyles>
+    <Map
+      From="Body copy"
+      To="p.bodyText"
+      Style="Flare" />
+    <Map
+      From="Body copy + icon"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="Body copy + indented 1 level"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="Body copy + indented 2 levels"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="Bullet level 1"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="Bullet level 2"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="Bullet level 3"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="CapBod"
+      To="p.figureCaption"
+      Style="Flare" />
+    <Map
+      From="CapNum"
+      To="p.figureCaption"
+      Style="Flare" />
+    <Map
+      From="FigBod"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="FigNum"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="Heading 1"
+      To="h1"
+      Style="Flare" />
+    <Map
+      From="Heading 2"
+      To="h2"
+      Style="Flare" />
+    <Map
+      From="Heading 3"
+      To="h3"
+      Style="Flare" />
+    <Map
+      From="Heading 4"
+      To="h4"
+      Style="Flare" />
+    <Map
+      From="Legal"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="Lettered list for callouts"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="list - numbers"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="Table bullets"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="Table heading"
+      To="p.tableHeading"
+      Style="Flare" />
+    <Map
+      From="Table text"
+      To="p.tableText"
+      Style="Flare" />
+    <Map
+      From="TableBullet 2"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="TableSpacer"
+      To="p"
+      Style="Flare" />
+    <Map
+      From="TableText"
+      To="p.TableText"
+      Style="Word" />
+    <Map
+      From="to statement"
+      To="p.procedureHeading"
+      Style="Flare" />
+    <Map
+      From="TOC Heading1"
+      To="p"
+      Style="Flare" />
+  </ParagraphStyles>
+  <CharacterStyles>
+    <Map
+      From="Emphasis"
+      To="span.emphasis"
+      Style="Flare" />
+    <Map
+      From="Hyperlink"
+      To="a"
+      Style="Flare" />
+    <Map
+      From="Strong"
+      To="span.strong"
+      Style="Flare" />
+  </CharacterStyles>
+  <NewTopicStyles>
+    <StyleName
+      Name="Heading 1" />
+    <StyleName
+      Name="Heading 2" />
+    <StyleName
+      Name="Heading 3" />
+  </NewTopicStyles>
+</MsWordImport>

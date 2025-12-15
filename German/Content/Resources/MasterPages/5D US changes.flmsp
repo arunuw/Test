@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xml:lang="de-de">
+    <head><title></title>
+        <link href="../Stylesheets/MainStyles.css" rel="stylesheet" />
+    </head>
+    <body>
+        <div>
+            <p>iTero Element 2 and iTero Element Flex User Manual <img src="../Images/5D US changes/5D US changes.png" /></p>
+            <p> </p>
+        </div>
+        <MadCap:bodyProxy />
+        <div>
+            <p>24</p>
+            <p>© 2019 Align Technology, Inc. All rights reserved.</p>
+        </div>
+    </body>
+</html>

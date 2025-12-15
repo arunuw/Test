@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2021-12-14T14:46:26.6991154+02:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/aNGie/Illustrations/Lumina Mobile Carrying mode v02.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/aNGie/Illustrations/Lumina Mobile Carrying mode v02.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Lumina Mobile Carrying mode v02/Lumina Mobile Carrying mode v02_1_1.png"
+      TimeStamp="14-Dec-21 14:46:22" />
+    <Url
+      Source="../../Content/Resources/Images/Lumina Mobile Carrying mode v02/Lumina Mobile Carrying mode v02_1_2.png"
+      TimeStamp="14-Dec-21 14:46:22" />
+    <Url
+      Source="../../Content/Resources/Images/Lumina Mobile Carrying mode v02/Lumina Mobile Carrying mode v02_1_3.png"
+      TimeStamp="14-Dec-21 14:46:22" />
+    <Url
+      Source="../../Content/Lumina Mobile Carrying mode v02_1.htm"
+      TimeStamp="14-Dec-21 14:46:22" />
+    <Url
+      Source="../TOCs/Lumina Mobile Carrying mode v02.fltoc"
+      TimeStamp="14-Dec-21 14:46:22" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Lumina Mobile Carrying mode v02.css"
+      TimeStamp="14-Dec-21 14:46:22" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

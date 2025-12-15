@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2021-01-10T11:16:41.5107693+02:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Plus Series)/Getting started - MINI/Illustrations/Trolley protective cover_v05.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Plus Series)/Getting started - MINI/Illustrations/Trolley protective cover_v05.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Trolley protective cover_v05/Trolley protective cover_v05.png"
+      TimeStamp="10-Jan-21 11:16:28" />
+    <Url
+      Source="../../Content/Resources/Images/Trolley protective cover_v05/Trolley protective cover_v05_1.png"
+      TimeStamp="10-Jan-21 11:16:28" />
+    <Url
+      Source="../../Content/Trolley protective cover_v05.htm"
+      TimeStamp="10-Jan-21 11:16:28" />
+    <Url
+      Source="../TOCs/Trolley protective cover_v05.fltoc"
+      TimeStamp="10-Jan-21 11:16:28" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Trolley protective cover_v05.css"
+      TimeStamp="10-Jan-21 11:16:28" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

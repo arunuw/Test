@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  LastImport="2021-01-21T11:20:22.2352425+02:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Element)/Element 1/Assembly.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Element)/Element 1/Assembly.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Assembly/Getting started.png"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Resources/Images/Assembly/Getting started_1.png"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Resources/Images/Assembly/Getting started_2.png"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Resources/Images/Assembly/Getting started_3.png"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Resources/Images/Assembly/Getting started_4.png"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Resources/Images/Assembly/Getting started_5.png"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Resources/Images/Assembly/Getting started_6.png"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Resources/Images/Assembly/Getting started_7.png"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Resources/Images/Assembly/Getting started_8.png"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Resources/Images/Assembly/Getting started_9.png"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Resources/Images/Assembly/Getting started_10.png"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Getting started.htm"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../TOCs/Assembly1.fltoc"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Resources/MasterPages/Assembly1.flmsp"
+      TimeStamp="21-Jan-21 11:20:05" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Assembly1.css"
+      TimeStamp="21-Jan-21 11:20:05" />
+  </GeneratedFiles>
+  <ParagraphStyles>
+    <Map
+      From="Body copy"
+      To="p.Bodycopy"
+      Style="Word" />
+    <Map
+      From="Heading 1"
+      To="h1.Heading1"
+      Style="Word" />
+    <Map
+      From="Heading 2"
+      To="h2.Heading2"
+      Style="Word" />
+    <Map
+      From="Heading 3"
+      To="h3.Heading3"
+      Style="Word" />
+    <Map
+      From="Legal"
+      To="p.Legal"
+      Style="Word" />
+    <Map
+      From="list - numbers"
+      To="p.list-numbers"
+      Style="Word" />
+    <Map
+      From="Table text"
+      To="p.Tabletext"
+      Style="Word" />
+  </ParagraphStyles>
+  <CharacterStyles>
+    <Map
+      From="Page Number"
+      To="span.PageNumber"
+      Style="Word" />
+  </CharacterStyles>
+  <NewTopicStyles>
+    <StyleName
+      Name="Heading 1" />
+  </NewTopicStyles>
+</MsWordImport>

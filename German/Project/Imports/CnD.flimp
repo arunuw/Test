@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2022-08-29T14:08:13.0499523+03:00">
+  <Files>
+    <Url
+      Source="../../../CnD.docx"
+      AbsoluteSource="file:///C:/Flare/CnD.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/CnD/CnD.png"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/Resources/Images/CnD/CnD_1.png"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/Resources/Images/CnD/CnD_2.png"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/Resources/Images/CnD/CnD_3.png"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/Resources/Images/CnD/CnD_4.png"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/Resources/Images/CnD/CnD_5.png"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/Resources/Images/CnD/CnD_6.png"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/Resources/Images/CnD/CnD_7.png"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/Resources/Images/CnD/CnD_8.png"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/Resources/Images/CnD/CnD_9.png"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/Resources/Images/CnD/CnD_10.png"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/Resources/Images/CnD/CnD_11.png"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/CnD.htm"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../TOCs/CnD.fltoc"
+      TimeStamp="29-Aug-22 14:08:06" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/CnD.css"
+      TimeStamp="29-Aug-22 14:08:06" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

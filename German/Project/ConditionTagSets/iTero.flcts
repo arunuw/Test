@@ -1,0 +1,399 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultConditionTagSet>
+  <ConditionTag
+    Comment="Not 5D"
+    Name="A_E2"
+    BackgroundColor="Blue"
+    OriginalName="A_E2" />
+  <ConditionTag
+    Comment="Not E2"
+    Name="A_5D"
+    BackgroundColor="Red"
+    OriginalName="A_5D" />
+  <ConditionTag
+    BackgroundColor="#008000"
+    Name="B_5D+_RoWLite_Only"
+    Comment="Not for 5D+US"
+    OriginalName="B_5D+_RoWLite_Only" />
+  <ConditionTag
+    BackgroundColor="#ffa500"
+    Name="A_5D_USA_ONLY"
+    Comment="Not for 5D RoW"
+    OriginalName="5D_USA_ONLY" />
+  <ConditionTag
+    BackgroundColor="#8b008b"
+    Name="A_5D_RoWLite_ONLY"
+    Comment="Not for 5D US"
+    OriginalName="A_5D_RoWLite_ONLY" />
+  <ConditionTag
+    BackgroundColor="#00bfff"
+    Name="A_Flex"
+    Comment="Flex only - to be removed from BVE and E1" />
+  <ConditionTag
+    Name="C_Help"
+    Comment="Flare stuff for Rivka"
+    BackgroundColor="#ffff00"
+    OriginalName="AB_Help" />
+  <ConditionTag
+    BackgroundColor="#00ffff"
+    Name="A_E2_ONLY"
+    Comment="Not for 2Plus"
+    OriginalName="E2_ONLY" />
+  <ConditionTag
+    BackgroundColor="#ff00ff"
+    Name="B_2+_ONLY"
+    Comment="Not for E2"
+    OriginalName="2+_ONLY" />
+  <ConditionTag
+    BackgroundColor="#2f4f4f"
+    Name="B_5D+_ONLY"
+    Comment="Not for 5D"
+    OriginalName="5D+_ONLY" />
+  <ConditionTag
+    BackgroundColor="#00ff00"
+    Name="B_Plus_ONLY"
+    Comment="Not for Element"
+    OriginalName="Plus_ONLY" />
+  <ConditionTag
+    BackgroundColor="#8b8913"
+    Name="A_Element_ONLY"
+    Comment="Not Plus"
+    OriginalName="Element_ONLY" />
+  <ConditionTag
+    BackgroundColor="#ffa07a"
+    Name="B_5D+_US_ONLY"
+    Comment="Not for 5D+ RoW"
+    OriginalName="5D+_US_ONLY" />
+  <ConditionTag
+    BackgroundColor="#9acd32"
+    Name="A_5D_ONLY"
+    Comment="Not 5D Plus" />
+  <ConditionTag
+    BackgroundColor="#fa8072"
+    Name="C_Questions"
+    Comment=""
+    OriginalName="AB_Questions" />
+  <ConditionTag
+    BackgroundColor="#a9a9a9"
+    Name="French"
+    Comment="Not for US or BVE"
+    OriginalName="French" />
+  <ConditionTag
+    BackgroundColor="#7fffd4"
+    Name="C_US Only"
+    Comment="barrier sleeve, FDA warning icons"
+    OriginalName="US Only" />
+  <ConditionTag
+    BackgroundColor="#ff0000"
+    Name="C_All but US"
+    Comment="Everything except US - Sleeves, text instead of Warning icon, Front regulatory stuff"
+    OriginalName="All but US" />
+  <ConditionTag
+    BackgroundColor="#708090"
+    Name="DO NOT USE"
+    Comment="Material that has been hidden (future) or replaced, Ignore"
+    OriginalName="Z_DO NOT USE" />
+  <ConditionTag
+    BackgroundColor="#7a0080"
+    Name="C_Fix_Check"
+    Comment="" />
+  <ConditionTag
+    BackgroundColor="#008000"
+    Name="Old Regulatory"
+    Comment="Old regulations, not following 5D US - E2 and 5D RoW" />
+  <ConditionTag
+    BackgroundColor="#faebd7"
+    Name="New Regulatory"
+    Comment="New regulations, according to 5D US - 5D US and ALL Plus and E1 CPO" />
+  <ConditionTag
+    BackgroundColor="#8b008b"
+    Name="5D+US NOT 5D US"
+    Comment="Not 5D US"
+    OriginalName="5D+US" />
+  <ConditionTag
+    BackgroundColor="#5f9ea0"
+    Name="5D US NOT PLUS"
+    Comment="Not 5D+ US"
+    OriginalName="5D US" />
+  <ConditionTag
+    BackgroundColor="#00bfff"
+    Name="Lite"
+    Comment="Lite user manual only" />
+  <ConditionTag
+    BackgroundColor="#00ff00"
+    Name="B_E2+_NOT_Lite"
+    Comment="E2+ but not Lite, e.g. wand (includes E2)"
+    OriginalName="B_E2+_NOT_Lite" />
+  <ConditionTag
+    BackgroundColor="#8b4513"
+    Name="B_NOT_RegUS+Lite+E1"
+    Comment="For all except US and Lite and E1- Regulatory stuff, like CE REP etc."
+    OriginalName="B_RegUS+Lite" />
+  <ConditionTag
+    BackgroundColor="#ffa500"
+    Name="5DeLite"
+    Comment="5D and Lite, for example Review tool"
+    OriginalName="5DeLite" />
+  <ConditionTag
+    BackgroundColor="#ff00ff"
+    Comment="Lite in 5D+ RoW only"
+    Name="B_5D_LiteRoW" />
+  <ConditionTag
+    BackgroundColor="#2f4f4f"
+    Name="B_Mobile Plus Only"
+    Comment="Mobile only - not Element and not Cart Plus" />
+  <ConditionTag
+    BackgroundColor="#9acd32"
+    Name="B_Cart Plus Only"
+    Comment="Cart only - not Element and not Mobile Plus" />
+  <ConditionTag
+    BackgroundColor="#fa8072"
+    Name="Everything except E5D US"
+    Comment="Used for the CnD protocol - only E5D will use this in the meantime"
+    OriginalName="Everything except E5D US" />
+  <ConditionTag
+    BackgroundColor="#ff0000"
+    Name="Cart_5D RoW only"
+    Comment="ONly RoW, used for PN"
+    OriginalName="Cart_5D RoW only" />
+  <ConditionTag
+    BackgroundColor="#0000ff"
+    Name="Cart_E2 only"
+    Comment="Used for cover and PN"
+    OriginalName="Cart_E2 only" />
+  <ConditionTag
+    BackgroundColor="#008000"
+    Name="Cart _5D US only"
+    Comment="Used for cover and PN"
+    OriginalName="Cart _5D US only" />
+  <ConditionTag
+    BackgroundColor="#ffa500"
+    Name="Mobile_E2 only"
+    Comment="Used for cover and PN"
+    OriginalName="Mobile_E2 only" />
+  <ConditionTag
+    BackgroundColor="#8b008b"
+    Name="Mobile_5D RoW only"
+    Comment="Used for cover and PN"
+    OriginalName="Mobile_5D RoW only" />
+  <ConditionTag
+    BackgroundColor="#00bfff"
+    Name="Mobile_5D US only"
+    Comment="Used for cover and PN"
+    OriginalName="Mobile_5D US only" />
+  <ConditionTag
+    BackgroundColor="#00ff00"
+    Name="Cart_Lite only"
+    Comment="Used for cover and PN" />
+  <ConditionTag
+    BackgroundColor="#8b4513"
+    Name="Mobile_Lite only"
+    Comment="Used for cover and PN" />
+  <ConditionTag
+    BackgroundColor="#ff00ff"
+    Name="Mobile_5D+RoW_Lite"
+    Comment="For 5D Plus/Lite mobile only - example assembly" />
+  <ConditionTag
+    BackgroundColor="#dee11f"
+    Name="A_Element 1 Only"
+    Comment="Only for Element 1 - not used anywhere else (new)"
+    OriginalName="A_Element 1 Only" />
+  <ConditionTag
+    BackgroundColor="#fa8072"
+    Name="A_5D Laptop config only"
+    Comment="xxx (new)"
+    OriginalName="A_5D Laptop config only" />
+  <ConditionTag
+    BackgroundColor="#0000ff"
+    Name="A_Element 5D only"
+    Comment="Only 5D - HW (new)"
+    OriginalName="A_Element 5D only" />
+  <ConditionTag
+    BackgroundColor="#008000"
+    Name="A_Element 5D US only"
+    Comment="Only 5D US - HW (new)"
+    OriginalName="A_Element 5D US only" />
+  <ConditionTag
+    BackgroundColor="#f08080"
+    Name="A_Laptop configuration"
+    Comment="For Flex and 5D and 5D US laptop configuration  - Not for Element 1 or Plus"
+    OriginalName="A_Laptop configuration" />
+  <ConditionTag
+    BackgroundColor="#ff0000"
+    Name="A_NOT Element 1"
+    Comment="Everything except E1. Eg battery"
+    OriginalName="D_NOT Element 1" />
+  <ConditionTag
+    BackgroundColor="#2f4f4f"
+    Name="A_E2_Screenshot_NOT_E1"
+    Comment="E2 screenshots with a battery - for E2 and E2+ but not for E1"
+    OriginalName="A_E2_Screenshot_NOT_E1" />
+  <ConditionTag
+    BackgroundColor="#9acd32"
+    Name="C_All but US and E1 US"
+    Comment="Everything except E1 and US - warnings" />
+  <ConditionTag
+    BackgroundColor="#ffa500"
+    Name="A_ E1 CPO_2"
+    Comment="E1 only - phase 2 (assembly)" />
+  <ConditionTag
+    BackgroundColor="#8b008b"
+    Name="A_2Flex_CPO only"
+    Comment="Only for 2/Flex CPO - Cover and PN and maybe name"
+    OriginalName="A_2Flex_CPO only" />
+  <ConditionTag
+    BackgroundColor="#00bfff"
+    Name="A_E2Flex_notCPO_only"
+    Comment="Used for cover and PN"
+    OriginalName="A_E2Flex_notCPO" />
+  <ConditionTag
+    BackgroundColor="#00ff00"
+    Name="21A"
+    Comment="21A stuff that should be hidden" />
+  <ConditionTag
+    BackgroundColor="#7fffd4"
+    Name="Combined"
+    Comment="Combined UMs only"
+    OriginalName="Combined_5D" />
+  <ConditionTag
+    BackgroundColor="#6495ed"
+    Name="Lumina"
+    Comment="Lumina user manual" />
+  <ConditionTag
+    BackgroundColor="#8b1315"
+    Name="Print only"
+    Comment="Used for x-references so that the text is not displayed in e-manual" />
+  <ConditionTag
+    BackgroundColor="#8b4513"
+    Name="Combined_Plus_Element ONLY"
+    Comment="Used for Element AND Plus docs"
+    OriginalName="Combined_Plus_Element ONLY" />
+  <ConditionTag
+    BackgroundColor="#483d8b"
+    Name="Combined_NG"
+    Comment="Used for NG cart and mobile (no Element)"
+    OriginalName="Combined_NG" />
+  <ConditionTag
+    BackgroundColor="#bc8f8f"
+    Name="Restorative only"
+    Comment="Not in NG - first stage is Orthodontic"
+    OriginalName="Restorative only" />
+  <ConditionTag
+    BackgroundColor="#f5f5dc"
+    Name="Not NG"
+    Comment="Everything except NG (logos etc.)" />
+  <ConditionTag
+    BackgroundColor="#ff00ff"
+    Name="A_5D_RoWLite ONly not NG"
+    Comment="5DRoWLite but not NG e.g. wand"
+    OriginalName="B_5D_RoWLite ONly not NG" />
+  <ConditionTag
+    BackgroundColor="#b8860b"
+    Name="D_E2 not NG"
+    Comment="NG screenshots instead of E2 eg sleeve confirmation"
+    OriginalName="D_E2 not NG not 1" />
+  <ConditionTag
+    BackgroundColor="#ff7f50"
+    Name="A_E2 screenshot not E1 not NG"
+    Comment="Used in NG when E2 screenshot is different eg sleeve confirmation in NG not E1"
+    OriginalName="A_E2 screenshot not E1 not NG" />
+  <ConditionTag
+    BackgroundColor="#2f4f4f"
+    Name="5DeLite_NOT_NG"
+    Comment="5D and Lite, but not NG e.g editing tools" />
+  <ConditionTag
+    BackgroundColor="#9acd32"
+    Name="Combined Plus ONLY"
+    Comment="Combined Plus only without Element"
+    OriginalName="Combined Plus ONLY" />
+  <ConditionTag
+    BackgroundColor="#8b135d"
+    Name="aNGie"
+    Comment="aNGie only - PN and trial sentence" />
+  <ConditionTag
+    BackgroundColor="#7fffd4"
+    Name="22A RX"
+    Comment="RX Procedures" />
+  <ConditionTag
+    BackgroundColor="#9932cc"
+    Name="Not E1 Not NG"
+    Comment="Used for sections with 3 screenshots - E1, all besides E1/NG, and NG"
+    OriginalName="Not E1 Not NG" />
+  <ConditionTag
+    BackgroundColor="#8b8213"
+    Name="Not NG Plus Only"
+    Comment="NG stuff in Plus eg. Cradle (stuff should not be shown in E2/Flex alone)"
+    OriginalName="Not NG Plus Only" />
+  <ConditionTag
+    BackgroundColor="#ff00cc"
+    Name="Z_techwriter"
+    Comment="Notes etc."
+    OriginalName="Z_techwriter" />
+  <ConditionTag
+    BackgroundColor="#ffff00"
+    Name="Flex Plus ONLY"
+    Comment="Only used for Flex Plus LC 5D"
+    OriginalName="Flex Plus ONLY" />
+  <ConditionTag
+    BackgroundColor="#008000"
+    Name="Not Flex Plus"
+    Comment="Used for text not 5D Flex Plus eg number of configurations" />
+  <ConditionTag
+    BackgroundColor="#0000ff"
+    Name="View only"
+    Comment="Not for the printed docs" />
+  <ConditionTag
+    BackgroundColor="#00ffff"
+    Name="Lite Not Lumina"
+    Comment="Lite images not used for Lumina" />
+  <ConditionTag
+    BackgroundColor="#7fffd4"
+    Name="Not Lite_Not NG"
+    Comment="Not in Lite or NG eg. Lite in heading of review tool" />
+  <ConditionTag
+    BackgroundColor="#13178b"
+    Name="Lumina Ortho"
+    Comment="Lumina for Ortho only, NOT Resto (not used in trial)" />
+  <ConditionTag
+    BackgroundColor="#258b13"
+    Name="Lumina Resto"
+    Comment="Lumina for Resto only (used in trial)" />
+  <ConditionTag
+    BackgroundColor="#fff8dc"
+    Name="B_NOT_RegUS+Lite+E1+aNGie_study"
+    Comment="For all except US and Lite and E1 and aNGie study - Regulatory stuff, like CE REP etc."
+    OriginalName="B_NOT_RegUS+Lite+E1+aNGie_study" />
+  <ConditionTag
+    BackgroundColor="#fa8072"
+    Name="Lumina NOT aNGie"
+    Comment="Used for aNGie UM for trial"
+    OriginalName="Lumina NOT aNGie" />
+  <ConditionTag
+    BackgroundColor="#ff0000"
+    Name="NOT aNGie Study"
+    Comment="To be hidden in the aNGie study - not necessarily NG stuff"
+    OriginalName="NOT aNGie Study" />
+  <ConditionTag
+    BackgroundColor="#0000ff"
+    Name="E2 NOT aNGie study"
+    Comment="Used for E2, Lumina, but not Study (eg CE)"
+    OriginalName="E2 NOT aNGie study" />
+  <ConditionTag
+    BackgroundColor="#8b4513"
+    Name="Z_Australia only"
+    Comment=""
+    OriginalName="Australia only" />
+  <ConditionTag
+    BackgroundColor="#ffa500"
+    Name="Z_NOT Australia"
+    Comment=""
+    OriginalName="NOT Australia" />
+  <ConditionTag
+    BackgroundColor="#8b008b"
+    Name="Lumina NOT Aus"
+    Comment="Lumina only NOT Australia" />
+  <ConditionTag
+    BackgroundColor="#00ff18"
+    Name="Lumina ONLY Aus"
+    Comment="Lumina only, ONLY Australia" />
+</CatapultConditionTagSet>

@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2021-12-12T21:32:41.2256276+02:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/aNGie/Illustrations/Lumina wand without sleeve_v01.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/aNGie/Illustrations/Lumina wand without sleeve_v01.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/Lumina wand without sleeve_v01/Lumina wand without sleeve_v01.png"
+      TimeStamp="12-Dec-21 21:32:32" />
+    <Url
+      Source="../../Content/Lumina wand without sleeve_v01.htm"
+      TimeStamp="12-Dec-21 21:32:33" />
+    <Url
+      Source="../TOCs/Lumina wand without sleeve_v01.fltoc"
+      TimeStamp="12-Dec-21 21:32:33" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/Lumina wand without sleeve_v01.css"
+      TimeStamp="12-Dec-21 21:32:33" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

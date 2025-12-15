@@ -1,0 +1,134 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  LastImport="2021-08-15T16:16:05.1397598+03:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Plus Series)/Getting Started Guide - PPC/Updated Rev B/iTero Element Plus Getting Started guide_final3.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Plus Series)/Getting Started Guide - PPC/Updated Rev B/iTero Element Plus Getting Started guide_final3.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Congratulations on your new.png"
+      TimeStamp="15-Aug-21 16:15:47" />
+    <Url
+      Source="../../Content/Congratulations on your new.htm"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_1.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_2.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_3.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_4.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_5.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_6.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_7.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_8.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_9.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_10.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_11.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_12.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_13.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_14.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_15.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_16.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_17.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Assembly Instructions_18.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Assembly Instructions.htm"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Guidance for use.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Guidance for use_1.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Images/iTero Element Plus Getting Started guide_final3/Guidance for use_2.png"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Guidance for use.htm"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../TOCs/iTero Element Plus Getting Started guide_final3.fltoc"
+      TimeStamp="15-Aug-21 16:15:48" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/iTero Element Plus Getting Started guide_final3.css"
+      TimeStamp="15-Aug-21 16:15:48" />
+  </GeneratedFiles>
+  <ParagraphStyles>
+    <Map
+      From="Body copy"
+      To="p.Bodycopy"
+      Style="Word" />
+    <Map
+      From="Body copy + indented 1 level"
+      To="p.Bodycopyindented1level"
+      Style="Word" />
+    <Map
+      From="Heading 1"
+      To="h1.Heading1"
+      Style="Word" />
+    <Map
+      From="List Paragraph"
+      To="p.ListParagraph"
+      Style="Word" />
+    <Map
+      From="Style Table text + Before:  0&quot;"
+      To="p.StyleTabletextBefore0"
+      Style="Word" />
+    <Map
+      From="Table text"
+      To="p.Tabletext"
+      Style="Word" />
+    <Map
+      From="TableText"
+      To="p.TableText"
+      Style="Word" />
+  </ParagraphStyles>
+  <CharacterStyles />
+  <NewTopicStyles>
+    <StyleName
+      Name="Heading 1" />
+  </NewTopicStyles>
+</MsWordImport>

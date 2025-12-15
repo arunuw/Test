@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CatapultVariableSet>
+    <Variable Name="ProductNameElement" Comment="Element 1" EvaluatedDefinition="iTero Element">iTero Element</Variable>
+    <Variable Name="LaptopConfiguration" Comment="iTero Element 2 Flex" EvaluatedDefinition="iTero Element 5D laptop-configuration">iTero Element 5D Laptop-Konfiguration</Variable>
+    <Variable Name="WheelstandConfiguration" Comment="iTero Element 2, 2+, IE 5D+, 5D wheel-stand configuration" EvaluatedDefinition="iTero Element 5D wheel-stand configuration">iTero Element 5D Rollenständer-Konfiguration</Variable>
+    <Variable Name="Sleeve" Comment="wand barrier sleeve" EvaluatedDefinition="sleeve">Hülle</Variable>
+    <Variable Name="wand sleeve" Comment="wand barrier sleeve" EvaluatedDefinition="wand sleeve">Handstück-Hülle</Variable>
+    <Variable Name="ProductNamePlusNG" Comment="iTero Element 5D Plus" EvaluatedDefinition="iTero Lumina">iTero Lumina</Variable>
+    <Variable Name="aNGie" Comment="Used to hide &quot;Lumina&quot;" EvaluatedDefinition="iTero &quot;aNGie&quot;">iTero "aNGie"</Variable>
+    <Variable Name="LaptopConfigNOTSYS" Comment="iTero Element 2 Flex" EvaluatedDefinition="iTero Element 5D laptop configuration">iTero Element 5D Laptop-Konfiguration</Variable>
+</CatapultVariableSet>

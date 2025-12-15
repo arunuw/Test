@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder="Resources\Images\Cleaning and disinfection protocol"
+  PreserveMappedStyles="false"
+  LastImport="2021-03-15T14:27:23.9089839+02:00">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Element)/Element 1/Images/E1 cleaning and disinfecting the cradle_v01.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/Align Technology, Inc/Global Technical Training - Technical Writing/Scanners (Element)/Element 1/Images/E1 cleaning and disinfecting the cradle_v01.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/Resources/Images/E1 cleaning and disinfecting the cradle_v01/E1 cleaning and disinfecting the cradle_v01.png"
+      TimeStamp="15-Mar-21 14:26:48" />
+    <Url
+      Source="../../Content/Resources/Images/E1 cleaning and disinfecting the cradle_v01/E1 cleaning and disinfecting the cradle_v01_1.png"
+      TimeStamp="15-Mar-21 14:26:48" />
+    <Url
+      Source="../../Content/Resources/Images/Cleaning and disinfection protocol/E1 cleaning and disinfecting the cradle_v01.htm"
+      TimeStamp="15-Mar-21 14:26:50" />
+    <Url
+      Source="../TOCs/E1 cleaning and disinfecting the cradle_v01.fltoc"
+      TimeStamp="15-Mar-21 14:26:49" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/E1 cleaning and disinfecting the cradle_v01.css"
+      TimeStamp="15-Mar-21 14:26:49" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

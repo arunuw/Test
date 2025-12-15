@@ -1,0 +1,530 @@
+/*<meta Version="9" />*/
+
+/* MadCap Table Style: */
+
+mcTableStyle
+{
+	name: Borderless_AllowBreaks;
+	border-collapse: collapse;
+	border-left-style: solid;
+	border-left-width: 0px;
+	border-left-color: #000000;
+	border-right-style: solid;
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-top-style: solid;
+	border-top-width: 0px;
+	border-top-color: #000000;
+	border-bottom-style: solid;
+	border-bottom-width: 0px;
+	border-bottom-color: #000000;
+	max-id: 5;
+	page-break-inside: auto;
+	mc-hide-bottom-ruling: true;
+}
+
+mcTableColumnStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 0px;
+	separator-color: #000000;
+	name: Column1;
+	id: 0;
+	cell-content-style-tag: p;
+	cell-content-style-class: tableText;
+}
+
+mcTableBodyStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 0px;
+	separator-color: #000000;
+	name: Body1;
+	id: 1;
+	cell-content-style-tag: p;
+	cell-content-style-class: tableText;
+	text-align: left;
+	vertical-align: top;
+}
+
+mcTableBodyStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 0px;
+	separator-color: #000000;
+	name: BreakAfter;
+	id: 5;
+	cell-content-style-tag: p;
+	cell-content-style-class: tableText;
+	text-align: left;
+	vertical-align: top;
+	type: Manual;
+	page-break-after: always;
+}
+
+/* Cell Styles: */
+
+.TableStyle-Borderless_AllowBreaks
+{
+	border-collapse: collapse;
+	mc-hide-bottom-ruling: true;
+	border-left-style: solid;
+	border-left-color: #000000;
+	border-left-width: 0px;
+	border-right-style: solid;
+	border-right-color: #000000;
+	border-right-width: 0px;
+	border-top-style: solid;
+	border-top-color: #000000;
+	border-top-width: 0px;
+	border-bottom-style: solid;
+	border-bottom-color: #000000;
+	border-bottom-width: 0px;
+	page-break-inside: auto;
+	border-spacing: 0px 0px;
+}
+
+.TableStyle-Borderless_AllowBreaks-Column-Column1
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadI-Column1-
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadI-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadE-Column1-
+{
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadE-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadF-Column1-
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadF-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadH-Column1-
+{
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadH-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadD-Column1-
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadD-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadC-Column1-
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadC-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadB-Column1-
+{
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadB-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadA-Column1-
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadA-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadG-Column1-
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-HeadG-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootI-Column1-
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootI-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootE-Column1-
+{
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-FootE-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootF-Column1-
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootF-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootH-Column1-
+{
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-FootH-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootD-Column1-
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootD-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootC-Column1-
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootC-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootB-Column1-
+{
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-FootB-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootA-Column1-
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootA-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootG-Column1-
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-FootG-Column1- p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-Body-Body1
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyI-Column1-Body1
+{
+	text-align: left;
+	vertical-align: top;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyI-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyE-Column1-Body1
+{
+	text-align: left;
+	vertical-align: top;
+	border-bottom-width: 0px;
+	border-bottom-color: #000000;
+	border-bottom-style: solid;
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyE-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyF-Column1-Body1
+{
+	text-align: left;
+	vertical-align: top;
+	border-bottom-width: 0px;
+	border-bottom-color: #000000;
+	border-bottom-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyF-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyH-Column1-Body1
+{
+	text-align: left;
+	vertical-align: top;
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyH-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyD-Column1-Body1
+{
+	text-align: left;
+	vertical-align: top;
+	border-bottom-width: 0px;
+	border-bottom-color: #000000;
+	border-bottom-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyD-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyC-Column1-Body1
+{
+	text-align: left;
+	vertical-align: top;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyC-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyB-Column1-Body1
+{
+	text-align: left;
+	vertical-align: top;
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyB-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyA-Column1-Body1
+{
+	text-align: left;
+	vertical-align: top;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyA-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyG-Column1-Body1
+{
+	text-align: left;
+	vertical-align: top;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyG-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-Body-BreakAfter
+{
+	page-break-after: always;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyI-Column1-BreakAfter
+{
+	text-align: left;
+	vertical-align: top;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyI-Column1-BreakAfter p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyE-Column1-BreakAfter
+{
+	text-align: left;
+	vertical-align: top;
+	border-bottom-width: 0px;
+	border-bottom-color: #000000;
+	border-bottom-style: solid;
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyE-Column1-BreakAfter p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyF-Column1-BreakAfter
+{
+	text-align: left;
+	vertical-align: top;
+	border-bottom-width: 0px;
+	border-bottom-color: #000000;
+	border-bottom-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyF-Column1-BreakAfter p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyH-Column1-BreakAfter
+{
+	text-align: left;
+	vertical-align: top;
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyH-Column1-BreakAfter p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyD-Column1-BreakAfter
+{
+	text-align: left;
+	vertical-align: top;
+	border-bottom-width: 0px;
+	border-bottom-color: #000000;
+	border-bottom-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyD-Column1-BreakAfter p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyC-Column1-BreakAfter
+{
+	text-align: left;
+	vertical-align: top;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyC-Column1-BreakAfter p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyB-Column1-BreakAfter
+{
+	text-align: left;
+	vertical-align: top;
+	border-right-width: 0px;
+	border-right-color: #000000;
+	border-right-style: solid;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyB-Column1-BreakAfter p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyA-Column1-BreakAfter
+{
+	text-align: left;
+	vertical-align: top;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyA-Column1-BreakAfter p
+{
+	
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyG-Column1-BreakAfter
+{
+	text-align: left;
+	vertical-align: top;
+}
+
+.TableStyle-Borderless_AllowBreaks-BodyG-Column1-BreakAfter p
+{
+	
+}
+
