@@ -7,7 +7,9 @@
 @media print
 {
 	MadCap|xref,
-	MadCap|xref.appendix
+	MadCap|xref.Appendix,
+	MadCap|xref.appendix-text,
+	MadCap|xref.warnings
 	{
 		text-decoration: underline;
 		color: blue;

@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HtmlImport
+  ImportResourcesLocation="NoImport"
+  KeepSourceLinks="true"
+  SourceFolders=""
+  ImportTopics="specific"
+  LastImport="2025-07-17T08:36:27.5659754+03:00"
+  ImportTopicsLocation="Content/0. Front regulatory pages/">
+  <Files>
+    <Url
+      Source="../../../Eitan latest PC config/FM-Combined-FR2(no target+vars+flat)/Content/0. Front regulatory pages/510K_FM_Combined_French.htm"
+      AbsoluteSource="file:///C:/Flare/Eitan latest PC config/FM-Combined-FR2(no target+vars+flat)/Content/0. Front regulatory pages/510K_FM_Combined_French.htm" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/0. Front regulatory pages/510K_FM_Combined_French.htm"
+      TimeStamp="17/07/2025 08:36:17" />
+    <Url
+      Source="../TOCs/510K_FM_Combined_French7.fltoc"
+      TimeStamp="17/07/2025 08:36:27" />
+  </GeneratedFiles>
+</HtmlImport>

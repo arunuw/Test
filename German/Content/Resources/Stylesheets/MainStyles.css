@@ -1,4 +1,4 @@
-/*<meta />*/
+﻿/*<meta />*/
 
 /* Web Styles */
 
@@ -15,7 +15,7 @@ h1
 	font-size: 16.0pt;
 	margin-bottom: 24pt;
 	margin-left: 1.52cm;
-	margin-top: 22pt;
+	margin-top: 0pt;
 	page-break-after: avoid;
 }
 
@@ -28,7 +28,7 @@ h1.section
 {
 	mc-heading-level: 0;
 	margin-bottom: 0pt;
-	margin-top: 12pt;
+	margin-top: 0pt;
 	page-break-before: auto;
 }
 
@@ -39,7 +39,7 @@ h1.section2
 	font-weight: bold;
 	mc-heading-level: 0;
 	margin-bottom: 0pt;
-	margin-top: 12pt;
+	margin-top: 0pt;
 	page-break-before: auto;
 }
 
@@ -134,6 +134,13 @@ p.tableText
 {
 	margin-left: 0.25cm;
 	padding-bottom: 6pt;
+	padding-top: 6pt;
+}
+
+p.tableTextAboveNarrow
+{
+	margin-left: 0.25cm;
+	padding-bottom: 3pt;
 	padding-top: 6pt;
 }
 
@@ -455,8 +462,15 @@ img.border
 
 img.inline
 {
-	max-height: 20pt;
-	width: auto;
+	height: 22px !important;
+	width: auto !important;
+}
+
+img.inline-in-bullet
+{
+	padding-top: -16px;
+	height: 22px !important;
+	width: auto !important;
 }
 
 img.toolbar
@@ -601,6 +615,16 @@ h1.TOC
 	page-break-before: auto;
 }
 
+h1.index
+{
+	color: #2ad2c9;
+	margin-bottom: 18pt;
+	margin-top: 0pt;
+	margin-left: 1.52cm;
+	mc-auto-number-format: '';
+	page-break-before: auto;
+}
+
 p.coverImage
 {
 	padding: 0;
@@ -707,6 +731,16 @@ table td > p
 	page-break-inside: avoid;
 }
 
+MadCap|footnote
+{
+	mc-footnote-format: '*';
+}
+
+MadCap|footnotesBlock
+{
+	font-size: 9pt;
+}
+
 /* Print Styles */
 
 @media print
@@ -723,7 +757,7 @@ table td > p
 		font-size: 16.0pt;
 		margin-bottom: 24pt;
 		margin-left: 1.52cm;
-		margin-top: 22pt;
+		margin-top: 0pt;
 		mc-auto-number-position: outside-head;
 		mc-auto-number-offset: 0.92cm;
 		mc-auto-number-format: 'CH:{chapnum}     ';
@@ -731,10 +765,10 @@ table td > p
 
 	h1.appendix
 	{
-		margin-left: 3.85cm;
+		margin-left: 3.6cm;
 		mc-auto-number-offset: 3.22cm;
 		mc-auto-number-position: outside-head;
-		mc-auto-number-format: 'CH:Anhang{chapnum}:     ';
+		mc-auto-number-format: 'CH:Anhang {chapnum}:     ';
 	}
 
 	h1.section
@@ -742,7 +776,7 @@ table td > p
 		mc-heading-level: 0;
 		mc-auto-number-format: "";
 		margin-bottom: 0pt;
-		margin-top: 12pt;
+		margin-top: 0pt;
 		page-break-before: auto;
 	}
 
@@ -754,7 +788,7 @@ table td > p
 		mc-heading-level: 0;
 		mc-auto-number-format: "";
 		margin-bottom: 0pt;
-		margin-top: 12pt;
+		margin-top: 0pt;
 		page-break-before: auto;
 	}
 
@@ -908,6 +942,11 @@ table td > p
 	ol
 	{
 		margin-left: 2.04cm;
+	}
+
+	div.whitepaper ul
+	{
+		margin-left: 0.4cm;
 	}
 
 	li
@@ -1089,12 +1128,26 @@ table td > p
 
 	MadCap|xref
 	{
-		mc-format: 'Abschnitt {paranumonly}, Seite {page}';
+		mc-format: 'Abschnitt {paranumonly}, Seite {page}';
 	}
 }
 
-MadCap|xref.appendix
+MadCap|xref.appendix-text
 {
-	mc-format: 'Anhang {paranumonly}, Seite {page}';
+	mc-format: 'Anhang {paranumonly}, Seite {page}';
 }
 
+MadCap|xref.Appendix
+{
+	mc-format: ' {paranumonly}, Seite {page}';
+}
+
+MadCap|xref.warnings
+{
+	mc-format: '{paratext}, Seite {page}';
+}
+
+p.AddendumUH
+{
+	
+}

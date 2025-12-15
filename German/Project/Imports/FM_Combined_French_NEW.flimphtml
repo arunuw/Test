@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HtmlImport
+  ImportResourcesLocation="NoImport"
+  KeepSourceLinks="true"
+  SourceFolders=""
+  ImportTopics="specific"
+  LastImport="2024-01-30T14:41:21.4211146+02:00"
+  ImportTopicsLocation="Content/0. Front regulatory pages/">
+  <Files>
+    <Url
+      Source="../../../../Eitan/New_UMs_Arun4/Content/0. Front regulatory pages/FM_Combined_French_NEW.htm"
+      AbsoluteSource="file:///C:/Eitan/New_UMs_Arun4/Content/0. Front regulatory pages/FM_Combined_French_NEW.htm" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/0. Front regulatory pages/FM_Combined_French_NEW.htm"
+      TimeStamp="30/01/2024 14:41:00" />
+    <Url
+      Source="../TOCs/FM_Combined_French_NEW.fltoc"
+      TimeStamp="30/01/2024 14:41:21" />
+  </GeneratedFiles>
+</HtmlImport>

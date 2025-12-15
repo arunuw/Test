@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MsWordImport
+  ImportFolder=""
+  PreserveMappedStyles="false"
+  LastImport="2023-06-29T18:20:33.0293757+03:00">
+  <Files>
+    <Url
+      Source="../../../../../Users/jsamuels/OneDrive - Align Technology, Inc/Scanners (aNGie)/Whitepaper/iTero Lumina Product Security whitepaper.docx"
+      AbsoluteSource="file:///C:/Users/jsamuels/OneDrive - Align Technology, Inc/Scanners (aNGie)/Whitepaper/iTero Lumina Product Security whitepaper.docx" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/iTero Lumina Product Security whitepaper.htm"
+      TimeStamp="29/06/2023 18:20:24" />
+    <Url
+      Source="../TOCs/iTero Lumina Product Security whitepaper.fltoc"
+      TimeStamp="29/06/2023 18:20:24" />
+    <Url
+      Source="../../Content/Resources/Stylesheets/iTero Lumina Product Security whitepaper.css"
+      TimeStamp="29/06/2023 18:20:24" />
+  </GeneratedFiles>
+  <ParagraphStyles />
+  <CharacterStyles />
+  <NewTopicStyles />
+</MsWordImport>

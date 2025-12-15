@@ -2,14 +2,14 @@
 <CatapultGlossary>
     <GlossaryEntry glossTerm="Glossary.Term0">
         <Terms>
-            <Term>My Term</Term>
+            <Term>Mein Begriff</Term>
         </Terms>
-        <Definition>My definition</Definition>
+        <Definition>Meine Definition</Definition>
     </GlossaryEntry>
     <GlossaryEntry glossTerm="Glossary.Term1" Stem="" IgnoreCase="false">
         <Terms>
             <Term>NIRI</Term>
         </Terms>
-        <Definition Link="">Near Infrared Imaging</Definition>
+        <Definition Link="">Nahinfrarot-Bildgebung</Definition>
     </GlossaryEntry>
 </CatapultGlossary>

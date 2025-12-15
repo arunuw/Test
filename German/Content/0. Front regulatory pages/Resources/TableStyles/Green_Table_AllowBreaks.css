@@ -1,0 +1,796 @@
+/*<meta Version="9" sourceDocument="C:\Users\jsamuels\Downloads\Arun\New_UMs\Content\Resources\TableStyles\Green_Table_AllowBreaks.css" />*/
+
+/* MadCap Table Style: */
+
+mcTableStyle
+{
+	name: Green_Table_AllowBreaks;
+	border-collapse: collapse;
+	border-left-style: solid;
+	border-left-width: 0pt;
+	border-left-color: #ffffff;
+	border-right-style: solid;
+	border-right-width: 0pt;
+	border-right-color: #ffffff;
+	border-top-style: solid;
+	border-top-width: 3pt;
+	border-top-color: #ffffff;
+	border-bottom-style: solid;
+	border-bottom-width: 3pt;
+	border-bottom-color: #ffffff;
+	max-id: 6;
+	page-break-inside: auto;
+}
+
+mcTableColumnStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 3pt;
+	separator-color: #ffffff;
+	name: Column1;
+	id: 0;
+}
+
+mcTableHeadStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 3pt;
+	separator-color: #ffffff;
+	name: Header1;
+	id: 2;
+	cell-content-style-tag: p;
+	cell-content-style-class: tableHeading;
+	background-color: #2ad2c9;
+	text-align: left;
+}
+
+mcTableBodyStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 3pt;
+	separator-color: #ffffff;
+	name: Body1;
+	id: 1;
+	cell-content-style-tag: p;
+	cell-content-style-class: tableText;
+	background-color: #eff0ef;
+	vertical-align: top;
+}
+
+mcTableBodyStyle
+{
+	span: 1;
+	separator-style: solid;
+	separator-width: 3pt;
+	separator-color: #ffffff;
+	name: Body1_BreakAfter;
+	id: 5;
+	cell-content-style-tag: p;
+	cell-content-style-class: tableText;
+	background-color: #eff0ef;
+	vertical-align: top;
+	page-break-after: always;
+	type: Manual;
+}
+
+mcTableBodyStyle
+{
+	span: 1;
+	id: 4;
+	name: Body2;
+	cell-content-style-tag: p;
+	cell-content-style-class: tableText;
+	vertical-align: top;
+}
+
+mcTableBodyStyle
+{
+	span: 1;
+	id: 6;
+	name: Body2_BreakAfter;
+	cell-content-style-tag: p;
+	cell-content-style-class: tableText;
+	vertical-align: top;
+	page-break-after: always;
+	type: Manual;
+}
+
+/* Cell Styles: */
+
+.TableStyle-Green_Table_AllowBreaks
+{
+	border-collapse: collapse;
+	border-left-style: solid;
+	border-left-color: #ffffff;
+	border-left-width: 0pt;
+	border-right-style: solid;
+	border-right-color: #ffffff;
+	border-right-width: 0pt;
+	border-top-style: solid;
+	border-top-color: #ffffff;
+	border-top-width: 3pt;
+	border-bottom-style: solid;
+	border-bottom-color: #ffffff;
+	border-bottom-width: 3pt;
+	page-break-inside: auto;
+	border-spacing: 0px 0px;
+}
+
+.TableStyle-Green_Table_AllowBreaks-Column-Column1
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-Head-Header1
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadI-Column1-Header1
+{
+	text-align: left;
+	background-color: #2ad2c9;
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadI-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadE-Column1-Header1
+{
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+	text-align: left;
+	background-color: #2ad2c9;
+	border-bottom-width: 3pt;
+	border-bottom-color: #ffffff;
+	border-bottom-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadE-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadF-Column1-Header1
+{
+	text-align: left;
+	background-color: #2ad2c9;
+	border-bottom-width: 3pt;
+	border-bottom-color: #ffffff;
+	border-bottom-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadF-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadH-Column1-Header1
+{
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+	text-align: left;
+	background-color: #2ad2c9;
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadH-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadD-Column1-Header1
+{
+	text-align: left;
+	background-color: #2ad2c9;
+	border-bottom-width: 3pt;
+	border-bottom-color: #ffffff;
+	border-bottom-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadD-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadC-Column1-Header1
+{
+	text-align: left;
+	background-color: #2ad2c9;
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadC-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadB-Column1-Header1
+{
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+	text-align: left;
+	background-color: #2ad2c9;
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadB-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadA-Column1-Header1
+{
+	text-align: left;
+	background-color: #2ad2c9;
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadA-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadG-Column1-Header1
+{
+	text-align: left;
+	background-color: #2ad2c9;
+}
+
+.TableStyle-Green_Table_AllowBreaks-HeadG-Column1-Header1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootI-Column1-
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootI-Column1- p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootE-Column1-
+{
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootE-Column1- p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootF-Column1-
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootF-Column1- p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootH-Column1-
+{
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootH-Column1- p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootD-Column1-
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootD-Column1- p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootC-Column1-
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootC-Column1- p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootB-Column1-
+{
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootB-Column1- p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootA-Column1-
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootA-Column1- p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootG-Column1-
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-FootG-Column1- p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-Body-Body1
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyI-Column1-Body1
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyI-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+	border-bottom-width: 3pt;
+	border-bottom-color: #ffffff;
+	border-bottom-style: solid;
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyF-Column1-Body1
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+	border-bottom-width: 3pt;
+	border-bottom-color: #ffffff;
+	border-bottom-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyF-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyH-Column1-Body1
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyH-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+	border-bottom-width: 3pt;
+	border-bottom-color: #ffffff;
+	border-bottom-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyC-Column1-Body1
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyC-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body1
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyA-Column1-Body1
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyA-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyG-Column1-Body1
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyG-Column1-Body1 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-Body-Body1_BreakAfter
+{
+	page-break-after: always;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyI-Column1-Body1_BreakAfter
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyI-Column1-Body1_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1_BreakAfter
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+	border-bottom-width: 3pt;
+	border-bottom-color: #ffffff;
+	border-bottom-style: solid;
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyF-Column1-Body1_BreakAfter
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+	border-bottom-width: 3pt;
+	border-bottom-color: #ffffff;
+	border-bottom-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyF-Column1-Body1_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyH-Column1-Body1_BreakAfter
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyH-Column1-Body1_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1_BreakAfter
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+	border-bottom-width: 3pt;
+	border-bottom-color: #ffffff;
+	border-bottom-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyC-Column1-Body1_BreakAfter
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyC-Column1-Body1_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body1_BreakAfter
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body1_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyA-Column1-Body1_BreakAfter
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyA-Column1-Body1_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyG-Column1-Body1_BreakAfter
+{
+	vertical-align: top;
+	background-color: #eff0ef;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyG-Column1-Body1_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-Body-Body2
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyI-Column1-Body2
+{
+	vertical-align: top;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyI-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2
+{
+	vertical-align: top;
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyF-Column1-Body2
+{
+	vertical-align: top;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyF-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyH-Column1-Body2
+{
+	vertical-align: top;
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyH-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2
+{
+	vertical-align: top;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyC-Column1-Body2
+{
+	vertical-align: top;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyC-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body2
+{
+	vertical-align: top;
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyA-Column1-Body2
+{
+	vertical-align: top;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyA-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyG-Column1-Body2
+{
+	vertical-align: top;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyG-Column1-Body2 p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-Body-Body2_BreakAfter
+{
+	page-break-after: always;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyI-Column1-Body2_BreakAfter
+{
+	vertical-align: top;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyI-Column1-Body2_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2_BreakAfter
+{
+	vertical-align: top;
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyF-Column1-Body2_BreakAfter
+{
+	vertical-align: top;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyF-Column1-Body2_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyH-Column1-Body2_BreakAfter
+{
+	vertical-align: top;
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyH-Column1-Body2_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2_BreakAfter
+{
+	vertical-align: top;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyC-Column1-Body2_BreakAfter
+{
+	vertical-align: top;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyC-Column1-Body2_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body2_BreakAfter
+{
+	vertical-align: top;
+	border-right-width: 3pt;
+	border-right-color: #ffffff;
+	border-right-style: solid;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body2_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyA-Column1-Body2_BreakAfter
+{
+	vertical-align: top;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyA-Column1-Body2_BreakAfter p
+{
+	
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyG-Column1-Body2_BreakAfter
+{
+	vertical-align: top;
+}
+
+.TableStyle-Green_Table_AllowBreaks-BodyG-Column1-Body2_BreakAfter p
+{
+	
+}
+

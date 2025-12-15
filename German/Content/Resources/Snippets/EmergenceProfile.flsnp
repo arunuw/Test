@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xml:lang="de-de">
+    <body>
+        <li MadCap:conditions="iTero.Lumina">
+            <p><span class="strong">Emergence Profile:</span> Turn on the <span class="strong">Emergence Profile</span> toggle if you would like to scan the emergence profile before attaching the scan body. In this case, the patient must be scanned twice – before and after the scan body has been attached.</p>
+        </li>
+    </body>
+</html>

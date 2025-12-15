@@ -26,9 +26,9 @@
                         </xhtml:p>
                         <xhtml:p xhtml:class="smallPrint"><MadCap:variable xhtml:name="Variables.Country" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
                         </xhtml:p>
-                        <xhtml:p> </xhtml:p>
-                        <xhtml:p xhtml:class="smallPrint">Align, Invisalign und iTero Element sind unter anderem Marken und / oder Dienstleistungsmarken von <MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> oder einer ihrer Tochtergesellschaften oder verbundenen Unternehmen und können in den USA und / oder anderen Ländern eingetragen sein.</xhtml:p>
-                        <xhtml:p xhtml:class="smallPrint">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten. <MadCap:variable xhtml:name="Variables.MKT" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Revision" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /></xhtml:p>
+                        <xhtml:p>&#160;</xhtml:p>
+                        <xhtml:p xhtml:class="smallPrint">Align, Invisalign und iTero Element sind unter anderem Marken und / oder Dienstleistungsmarken von <MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> oder einer ihrer Tochtergesellschaften oder verbundenen Unternehmen und können in den USA und / oder anderen Ländern eingetragen sein.</xhtml:p>
+                        <xhtml:p xhtml:class="smallPrint">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> Alle Rechte vorbehalten. <MadCap:variable xhtml:name="Variables.MKT" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /><MadCap:variable xhtml:name="Variables.Revision" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /></xhtml:p>
                     </xhtml:body>
                 </xhtml:html>
             </Content>
@@ -42,7 +42,7 @@
                     <xhtml:p xhtml:class="headerLeft"><MadCap:variable xhtml:name="Variables.DocTitle" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
                     </xhtml:p>
                     <xhtml:body>
-                        <xhtml:p> </xhtml:p>
+                        <xhtml:p>&#160;</xhtml:p>
                     </xhtml:body>
                 </xhtml:html>
             </Content>
@@ -60,7 +60,7 @@
                             <xhtml:tbody>
                                 <xhtml:tr>
                                     <xhtml:td>
-                                        <xhtml:p xhtml:class="footerLeft">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten.</xhtml:p>
+                                        <xhtml:p xhtml:class="footerLeft">© <MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> <MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> Alle Rechte vorbehalten.</xhtml:p>
                                     </xhtml:td>
                                     <xhtml:td>
                                         <xhtml:p xhtml:class="footerRight"><MadCap:variable xhtml:name="System.PageNumber" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
@@ -82,7 +82,7 @@
                     <xhtml:p xhtml:class="headerLeft"><MadCap:variable xhtml:name="Variables.DocTitle" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
                     </xhtml:p>
                     <xhtml:body>
-                        <xhtml:p> </xhtml:p>
+                        <xhtml:p>&#160;</xhtml:p>
                     </xhtml:body>
                 </xhtml:html>
             </Content>
@@ -100,7 +100,7 @@
                             <xhtml:tbody>
                                 <xhtml:tr>
                                     <xhtml:td>
-                                        <xhtml:p xhtml:class="footerLeft">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten.</xhtml:p>
+                                        <xhtml:p xhtml:class="footerLeft">© <MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> <MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> Alle Rechte vorbehalten.</xhtml:p>
                                     </xhtml:td>
                                     <xhtml:td>
                                         <xhtml:p xhtml:class="footerRight"><MadCap:variable xhtml:name="System.PageNumber" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
@@ -122,7 +122,7 @@
                     <xhtml:p xhtml:class="headerLeft"><MadCap:variable xhtml:name="Variables.DocTitle" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
                     </xhtml:p>
                     <xhtml:body>
-                        <xhtml:p> </xhtml:p>
+                        <xhtml:p>&#160;</xhtml:p>
                     </xhtml:body>
                 </xhtml:html>
             </Content>
@@ -140,7 +140,7 @@
                             <xhtml:tbody>
                                 <xhtml:tr>
                                     <xhtml:td>
-                                        <xhtml:p xhtml:class="footerLeft">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten.</xhtml:p>
+                                        <xhtml:p xhtml:class="footerLeft">© <MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> <MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> Alle Rechte vorbehalten.</xhtml:p>
                                     </xhtml:td>
                                     <xhtml:td>
                                         <xhtml:p xhtml:class="footerRight"><MadCap:variable xhtml:name="System.PageNumber" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
@@ -162,7 +162,7 @@
                     <xhtml:p xhtml:class="headerRight"><MadCap:variable xhtml:name="Variables.DocTitle" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
                     </xhtml:p>
                     <xhtml:body>
-                        <xhtml:p> </xhtml:p>
+                        <xhtml:p>&#160;</xhtml:p>
                     </xhtml:body>
                 </xhtml:html>
             </Content>
@@ -184,7 +184,7 @@
                                         </xhtml:p>
                                     </xhtml:td>
                                     <xhtml:td>
-                                        <xhtml:p xhtml:class="footerRight">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten.</xhtml:p>
+                                        <xhtml:p xhtml:class="footerRight">© <MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> <MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> Alle Rechte vorbehalten.</xhtml:p>
                                     </xhtml:td>
                                 </xhtml:tr>
                             </xhtml:tbody>
@@ -202,7 +202,7 @@
                     <xhtml:p xhtml:class="headerRight"><MadCap:variable xhtml:name="Variables.DocTitle" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" />
                     </xhtml:p>
                     <xhtml:body>
-                        <xhtml:p> </xhtml:p>
+                        <xhtml:p>&#160;</xhtml:p>
                     </xhtml:body>
                 </xhtml:html>
             </Content>
@@ -224,7 +224,7 @@
                                         </xhtml:p>
                                     </xhtml:td>
                                     <xhtml:td>
-                                        <xhtml:p xhtml:class="footerRight">©<MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /><MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xmlns:xhtml="http://www.w3.org/1999/xhtml" /> Alle Rechte vorbehalten.</xhtml:p>
+                                        <xhtml:p xhtml:class="footerRight">© <MadCap:variable xhtml:name="Variables.Year" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> <MadCap:variable xhtml:name="Variables.Company Name" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> Alle Rechte vorbehalten.</xhtml:p>
                                     </xhtml:td>
                                 </xhtml:tr>
                             </xhtml:tbody>

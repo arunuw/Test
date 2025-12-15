@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <RecentLinks xml:space="preserve">
-    <Dialog Name="B3.XmlMdiEditorKit.ImageGeneralDialogPage">
-        <Link Value="C:\Flare\2022\Content\Resources\Images\iTero\Working with the iTero Element_1_bat_NG.png" />
-    </Dialog>
-    <Dialog Name="B3.CatapultProjectUserInterfaceKit.InsertSnippetDialog">
-        <Link Value="C:\Flare\2022\Content\Resources\Snippets\Lite.flsnp" />
-    </Dialog>
     <Dialog Name="B3.XmlTextKit.InsertCrossReferenceDialog">
-        <Link Value="C:\Flare\2022\Content\4. Starting a new scan\Applying a wand barrier sleeve.htm" />
+        <Link Value="C:\Flare\New_UMs\Content\0. Front regulatory pages\510K_FM_Combined.htm" />
     </Dialog>
-    <Dialog Name="B3.XmlTextKit.InsertHyperlinkDialog" />
+    <Dialog Name="B3.XmlMdiEditorKit.ImageGeneralDialogPage">
+        <Link Value="C:\Flare\New_UMs\Content\Resources\Images\iTero\Close.jpg" />
+    </Dialog>
+    <Dialog Name="B3.XmlTextKit.InsertHyperlinkDialog">
+        <Link Value="C:\Flare\New_UMs\Content\10. iTero scanner features and tools\Working with the Snapshot.htm" />
+    </Dialog>
+    <Dialog Name="B3.XmlTextKit.MultimediaGeneralDialogPage" />
+    <Dialog Name="B3.CatapultProjectUserInterfaceKit.InsertSnippetDialog">
+        <Link Value="C:\Flare\New_UMs\Content\Resources\Snippets\Notes.flsnp" />
+    </Dialog>
 </RecentLinks>

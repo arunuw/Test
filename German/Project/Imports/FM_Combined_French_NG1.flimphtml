@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HtmlImport
+  ImportResourcesLocation="NoImport"
+  KeepSourceLinks="true"
+  SourceFolders=""
+  ImportTopics="content"
+  LastImport="2023-11-07T14:13:08.2345437+02:00"
+  ImportTopicsLocation="Content/">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/OneDrive - Align Technology, Inc/Desktop/Test/FM_Combined_French_NG.htm"
+      AbsoluteSource="file:///C:/Users/jsamuels/OneDrive - Align Technology, Inc/Desktop/Test/FM_Combined_French_NG.htm" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/FM_Combined_French_NG.htm"
+      TimeStamp="07/11/2023 14:13:03" />
+    <Url
+      Source="../TOCs/FM_Combined_French_NG1.fltoc"
+      TimeStamp="07/11/2023 14:13:07" />
+  </GeneratedFiles>
+</HtmlImport>

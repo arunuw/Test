@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xml:lang="de-de">
+    <body>
+        <li MadCap:conditions="iTero.Lumina Pro">
+            <p><span class="strong">NIRI Capture:</span> By default, all images are captured with NIRI data enabled. If required, you can disable NIRI data capture for the current scan by turning off the toggle.</p>
+            <p>If required, you can <a href="../../4. Working with the scanner/Defining the User settings.htm#3.6.2." MadCap:conditions="iTero.View only" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">disable NIRI data for all scans by default</a><MadCap:conditionalText MadCap:conditions="iTero.Print only" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">disable NIRI data for all scans by default, as described in <MadCap:xref href="../../4. Working with the scanner/Defining the User settings.htm#3.6.2.">section 1.0.1.2, page 1</MadCap:xref></MadCap:conditionalText>.</p>
+        </li>
+    </body>
+</html>

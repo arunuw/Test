@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HtmlImport
+  ImportResourcesLocation="NoImport"
+  KeepSourceLinks="true"
+  SourceFolders=""
+  ImportTopics="specific"
+  LastImport="2024-11-13T13:57:52.0975857+02:00"
+  ImportTopicsLocation="Content/0. Front regulatory pages/">
+  <Files>
+    <Url
+      Source="../../../DNU_Pro_translated_screenshots/Extract FM-Combined-13Nov22/Content/0. Front regulatory pages/510K_FM_Combined_French.htm"
+      AbsoluteSource="file:///C:/Flare/DNU_Pro_translated_screenshots/Extract FM-Combined-13Nov22/Content/0. Front regulatory pages/510K_FM_Combined_French.htm" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/0. Front regulatory pages/510K_FM_Combined_French.htm"
+      TimeStamp="13/11/2024 13:57:46" />
+    <Url
+      Source="../TOCs/510K_FM_Combined_French5.fltoc"
+      TimeStamp="13/11/2024 13:57:51" />
+  </GeneratedFiles>
+</HtmlImport>

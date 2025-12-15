@@ -1,125 +1,127 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <IgnoredWordsDictionary>
-    <Word>li</Word>
-    <Word>h5</Word>
-    <Word>p.tableHeading</Word>
-    <Word>p.tableText</Word>
-    <Word>p.tableFineprint</Word>
-    <Word>ul</Word>
-    <Word>ol</Word>
-    <Word>ol.glyphLetters</Word>
-    <Word>ol.glyphNumbers</Word>
-    <Word>h1.section</Word>
-    <Word>h1.section2</Word>
-    <Word>h1.appendix</Word>
-    <Word>P/N</Word>
-    <Word>www.aligntech.com/patents</Word>
-    <Word>Contre-indications</Word>
-    <Word>les</Word>
-    <Word>personnes</Word>
-    <Word>ayant</Word>
-    <Word>un</Word>
-    <Word>d’épilepsie</Word>
-    <Word>lumière</Word>
-    <Word>clignotante</Word>
-    <Word>du</Word>
-    <Word>ITero</Word>
-    <Word>peut</Word>
-    <Word>engendrer</Word>
-    <Word>de</Word>
-    <Word>épileptique</Word>
-    <Word>Ces</Word>
-    <Word>doivent</Word>
-    <Word>éviter</Word>
-    <Word>visuel</Word>
-    <Word>avec</Word>
-    <Word>inhérente</Word>
-    <Word>au</Word>
-    <Word>système</Word>
-    <Word>le</Word>
-    <Word>fonctionnement</Word>
-    <Word>Conformité</Word>
-    <Word>classe</Word>
-    <Word>Cet</Word>
-    <Word>appareil</Word>
-    <Word>conforme</Word>
-    <Word>normes</Word>
-    <Word>CFR</Word>
-    <Word>et</Word>
-    <Word>IEC</Word>
-    <Word>sécurité</Word>
-    <Word>à</Word>
-    <Word>norme</Word>
-    <Word>suivante</Word>
-    <Word>Appareils</Word>
-    <Word>électromédicaux</Word>
-    <Word>générales</Word>
-    <Word>essentielles</Word>
-    <Word>États-Unis</Word>
-    <Word>Règles</Word>
-    <Word>règlements</Word>
-    <Word>Conseil</Word>
-    <Word>UE</Word>
-    <Word>médicaux</Word>
-    <Word>CEM</Word>
-    <Word>Norme</Word>
-    <Word>collatérale</Word>
-    <Word>phénomènes</Word>
-    <Word>électromagnétiques</Word>
-    <Word>essais</Word>
-    <Word>nº</Word>
-    <Word>équipement</Word>
-    <Word>des</Word>
-    <Word>règles</Word>
-    <Word>soumis</Word>
-    <Word>deux</Word>
-    <Word>suivantes</Word>
-    <Word>ne</Word>
-    <Word>doit</Word>
-    <Word>aucune</Word>
-    <Word>interférence</Word>
-    <Word>nuisible</Word>
-    <Word>accepter</Word>
-    <Word>toute</Word>
-    <Word>reçue</Word>
-    <Word>compris</Word>
-    <Word>interférences</Word>
-    <Word>pouvant</Word>
-    <Word>provoquer</Word>
-    <Word>désiré</Word>
-    <Word>Avertissement</Word>
-    <Word>apportées</Word>
-    <Word>l'appareil</Word>
-    <Word>qui</Word>
-    <Word>sont</Word>
-    <Word>expressément</Word>
-    <Word>approuvées</Word>
-    <Word>fabricant</Word>
-    <Word>peuvent</Word>
-    <Word>révoquer</Word>
-    <Word>votre</Word>
-    <Word>droit</Word>
-    <Word>d'utiliser</Word>
-    <Word>vertu</Word>
-    <Word>WEEE</Word>
-    <Word>http://b2btool.earn-service.com/aligntech/select</Word>
-    <Word>suivants</Word>
-    <Word>apparaître</Word>
-    <Word>sur</Word>
-    <Word>composants</Word>
-    <Word>matériels</Word>
-    <Word>dans</Word>
-    <Word>ce</Word>
-    <Word>d'autres</Word>
-    <Word>Partout</Word>
-    <Word>où</Word>
-    <Word>symbole</Word>
-    <Word>apparaît</Word>
-    <Word>il</Word>
-    <Word>recommandé</Word>
-    <Word>consulter</Word>
-    <Word>obtenir</Word>
-    <Word>informations</Word>
-    <Word>sa</Word>
-    <Word>bonne</Word>
+    <Word Comment="">li</Word>
+    <Word Comment="">h5</Word>
+    <Word Comment="">p.tableHeading</Word>
+    <Word Comment="">p.tableText</Word>
+    <Word Comment="">p.tableFineprint</Word>
+    <Word Comment="">ul</Word>
+    <Word Comment="">ol</Word>
+    <Word Comment="">ol.glyphLetters</Word>
+    <Word Comment="">ol.glyphNumbers</Word>
+    <Word Comment="">h1.section</Word>
+    <Word Comment="">h1.section2</Word>
+    <Word Comment="">h1.appendix</Word>
+    <Word Comment="">P/N</Word>
+    <Word Comment="">www.aligntech.com/patents</Word>
+    <Word Comment="">Contre-indications</Word>
+    <Word Comment="">les</Word>
+    <Word Comment="">personnes</Word>
+    <Word Comment="">ayant</Word>
+    <Word Comment="">un</Word>
+    <Word Comment="">d’épilepsie</Word>
+    <Word Comment="">lumière</Word>
+    <Word Comment="">clignotante</Word>
+    <Word Comment="">du</Word>
+    <Word Comment="">ITero</Word>
+    <Word Comment="">peut</Word>
+    <Word Comment="">engendrer</Word>
+    <Word Comment="">de</Word>
+    <Word Comment="">épileptique</Word>
+    <Word Comment="">Ces</Word>
+    <Word Comment="">doivent</Word>
+    <Word Comment="">éviter</Word>
+    <Word Comment="">visuel</Word>
+    <Word Comment="">avec</Word>
+    <Word Comment="">inhérente</Word>
+    <Word Comment="">au</Word>
+    <Word Comment="">système</Word>
+    <Word Comment="">le</Word>
+    <Word Comment="">fonctionnement</Word>
+    <Word Comment="">Conformité</Word>
+    <Word Comment="">classe</Word>
+    <Word Comment="">Cet</Word>
+    <Word Comment="">appareil</Word>
+    <Word Comment="">conforme</Word>
+    <Word Comment="">normes</Word>
+    <Word Comment="">CFR</Word>
+    <Word Comment="">et</Word>
+    <Word Comment="">IEC</Word>
+    <Word Comment="">sécurité</Word>
+    <Word Comment="">à</Word>
+    <Word Comment="">norme</Word>
+    <Word Comment="">suivante</Word>
+    <Word Comment="">Appareils</Word>
+    <Word Comment="">électromédicaux</Word>
+    <Word Comment="">générales</Word>
+    <Word Comment="">essentielles</Word>
+    <Word Comment="">États-Unis</Word>
+    <Word Comment="">Règles</Word>
+    <Word Comment="">règlements</Word>
+    <Word Comment="">Conseil</Word>
+    <Word Comment="">UE</Word>
+    <Word Comment="">médicaux</Word>
+    <Word Comment="">CEM</Word>
+    <Word Comment="">Norme</Word>
+    <Word Comment="">collatérale</Word>
+    <Word Comment="">phénomènes</Word>
+    <Word Comment="">électromagnétiques</Word>
+    <Word Comment="">essais</Word>
+    <Word Comment="">nº</Word>
+    <Word Comment="">équipement</Word>
+    <Word Comment="">des</Word>
+    <Word Comment="">règles</Word>
+    <Word Comment="">soumis</Word>
+    <Word Comment="">deux</Word>
+    <Word Comment="">suivantes</Word>
+    <Word Comment="">ne</Word>
+    <Word Comment="">doit</Word>
+    <Word Comment="">aucune</Word>
+    <Word Comment="">interférence</Word>
+    <Word Comment="">nuisible</Word>
+    <Word Comment="">accepter</Word>
+    <Word Comment="">toute</Word>
+    <Word Comment="">reçue</Word>
+    <Word Comment="">compris</Word>
+    <Word Comment="">interférences</Word>
+    <Word Comment="">pouvant</Word>
+    <Word Comment="">provoquer</Word>
+    <Word Comment="">désiré</Word>
+    <Word Comment="">Avertissement</Word>
+    <Word Comment="">apportées</Word>
+    <Word Comment="">l'appareil</Word>
+    <Word Comment="">qui</Word>
+    <Word Comment="">sont</Word>
+    <Word Comment="">expressément</Word>
+    <Word Comment="">approuvées</Word>
+    <Word Comment="">fabricant</Word>
+    <Word Comment="">peuvent</Word>
+    <Word Comment="">révoquer</Word>
+    <Word Comment="">votre</Word>
+    <Word Comment="">droit</Word>
+    <Word Comment="">d'utiliser</Word>
+    <Word Comment="">vertu</Word>
+    <Word Comment="">WEEE</Word>
+    <Word Comment="">http://b2btool.earn-service.com/aligntech/select</Word>
+    <Word Comment="">suivants</Word>
+    <Word Comment="">apparaître</Word>
+    <Word Comment="">sur</Word>
+    <Word Comment="">composants</Word>
+    <Word Comment="">matériels</Word>
+    <Word Comment="">dans</Word>
+    <Word Comment="">ce</Word>
+    <Word Comment="">d'autres</Word>
+    <Word Comment="">Partout</Word>
+    <Word Comment="">où</Word>
+    <Word Comment="">symbole</Word>
+    <Word Comment="">apparaît</Word>
+    <Word Comment="">il</Word>
+    <Word Comment="">recommandé</Word>
+    <Word Comment="">consulter</Word>
+    <Word Comment="">obtenir</Word>
+    <Word Comment="">informations</Word>
+    <Word Comment="">sa</Word>
+    <Word Comment="">bonne</Word>
+    <Word Comment="">TCP/9243</Word>
+    <Word>color/monochromeToggle</Word>
 </IgnoredWordsDictionary>

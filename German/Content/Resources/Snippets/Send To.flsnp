@@ -1,4 +1,4 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xml:lang="de-de">
-    <body>Wählen Sie ggf. in der Dropdown-Liste <span class="strong">Senden an</span> das Labor aus, an das der Scan gesendet werden soll<MadCap:conditionalText MadCap:conditions="iTero.Not NG" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">, or your own chairside software</MadCap:conditionalText>.</body>
+    <body>Wählen Sie aus der Dropdown-Liste <span class="strong">Senden an</span> das Labor, an das der Scan gesendet werden soll, die Frässoftware Ihrer Praxis oder Ihr MyiTero-Konto aus.</body>
 </html>

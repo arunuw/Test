@@ -6,14 +6,14 @@
         <link href="../Resources/TableStyles/Green_Table.css" rel="stylesheet" />
     </head>
     <body>
-        <h2 MadCap:autonum="1.1     "><MadCap:keyword term="EMV-Erklärung" /><a name="_Toc45443588"></a>EMC declaration – <MadCap:variable name="iTero.ProductNameElement" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /><MadCap:conditionalText MadCap:conditions="iTero.A_E2" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd"> and <MadCap:variable name="iTero.LaptopConfiguration" /></MadCap:conditionalText><MadCap:conditionalText MadCap:conditions="iTero.DO NOT USE" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">Combined Element</MadCap:conditionalText></h2>
+        <h2 MadCap:autonum="1.1     "><MadCap:keyword term="EMV-Erklärung" /><a name="_Toc45443588"></a>EMC declaration – <MadCap:conditionalText MadCap:conditions="iTero.A_5D" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">iTero Element 5D and iTero Element 5D laptop configuration</MadCap:conditionalText><MadCap:conditionalText MadCap:conditions="iTero.E2 NOT aNGie study" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">iTero Element 2 and iTero Element Flex</MadCap:conditionalText><MadCap:conditionalText MadCap:conditions="iTero.DO NOT USE" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">Combined Element</MadCap:conditionalText></h2>
         <table style="width: 100%;mc-table-style: url('../Resources/TableStyles/Borderless.css');" class="TableStyle-Borderless" cellspacing="0">
             <col style="width: 280px;" class="TableStyle-Borderless-Column-Column1" />
             <col style="width: 50%;" class="TableStyle-Borderless-Column-Column1" />
             <tbody>
                 <tr class="TableStyle-Borderless-Body-Body1">
                     <td class="TableStyle-Borderless-BodyE-Column1-Body1">
-                        <p class="tableText"><span class="strong">IEC 60601-1-2 Edition 4.0 (2014)</span></p>
+                        <p class="tableText"><span class="strong">IEC 60601-1-2 Edition 4.1 (2014 + A1: 2020)/EN 60601-1-2 (2015/A1: 2021)</span></p>
                     </td>
                     <td class="TableStyle-Borderless-BodyD-Column1-Body1">
                         <p>Medical electrical equipment; Part 1-2: General requirements for basic safety and essential performance - Collateral Standard: Electromagnetic disturbances - Requirements and tests.</p>
@@ -60,7 +60,7 @@
             </li>
         </ul>
         <p class="bodyText"><span class="strong">Note:</span> Due to electromagnetic disturbance, in some cases, the image may disappear and a non-communication message will appear on the touch screen. The scanner will return to operation mode after user intervention or auto-recovery.</p>
-        <p class="kwn">The following is a summary of the EMC test results for <MadCap:variable name="iTero.ProductNameElement" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> <MadCap:conditionalText MadCap:conditions="iTero.A_E2" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">and <MadCap:variable name="iTero.LaptopConfiguration" /></MadCap:conditionalText> scanners:</p>
+        <p class="kwn">The following is a summary of the EMC test results for <MadCap:variable name="iTero.ProductNameElement" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> and <MadCap:variable name="iTero.LaptopConfiguration" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" /> scanners:</p>
         <table style="border-left-style: solid;border-left-width: 0pt;border-left-color: #ffffff;border-right-style: solid;border-right-width: 0pt;border-right-color: #ffffff;border-top-style: solid;border-top-width: 3pt;border-top-color: #ffffff;border-bottom-style: solid;border-bottom-width: 3pt;border-bottom-color: #ffffff;margin-left: 0;margin-right: auto;mc-table-style: url('../Resources/TableStyles/Green_Table_AllowBreaks.css');width: 100%;" class="TableStyle-Green_Table_AllowBreaks" cellspacing="0">
             <col class="TableStyle-Green_Table_AllowBreaks-Column-Column1" style="width: 25%;" />
             <col class="TableStyle-Green_Table_AllowBreaks-Column-Column1" style="width: 25%;" />
@@ -233,6 +233,20 @@
                         <p>Complies</p>
                     </td>
                 </tr>
+                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
+                        <p class="tableText">Immunity to proximity magnetic fields in the frequency range 9kHz to 13.56MHz</p>
+                    </td>
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
+                        <p>IEC 61000-4-39</p>
+                    </td>
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
+                        <p class="tableText">8 A/m 30kHz CW <br />65 A/m @134.2kHz PM 2.1kHz 50%<br />7.5 A/m @13.56MHz PM 50kHz 50%</p>
+                    </td>
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1">
+                        <p class="tableText">Complies</p>
+                    </td>
+                </tr>
                 <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body1_BreakAfter" MadCap:pattern="5">
                     <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1_BreakAfter">
                         <p>Immunity from voltage dips, short interruptions and voltage variations</p>
@@ -247,35 +261,49 @@
                         <p>Complies</p>
                     </td>
                 </tr>
-                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body2">
-                    <td colspan="4" class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2">
+                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body1">
+                    <td colspan="4" class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1">
                         <p class="kwn"><span class="strong">Emission</span> (per ETSI EN 301 489-1, ETSI EN 301 489-17)</p>
                         <p class="kwn"><MadCap:conditionalText MadCap:conditions="iTero.A_E2_ONLY,iTero.A_Element 5D only,iTero.A_Element 5D US only" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">(relevant for <MadCap:conditionalText MadCap:conditions="iTero.A_E2_ONLY">iTero Element 2</MadCap:conditionalText><MadCap:conditionalText MadCap:conditions="iTero.A_5D">wheel-stand configurations</MadCap:conditionalText> only)</MadCap:conditionalText></p>
                     </td>
                 </tr>
-                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body1">
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
+                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body2">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
                         <p>Conducted emissions on mains terminals in freq. range 150 kHz - 30 MHz</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
                         <p class="tableText">ETSI EN 301 489-1;<br />ETSI EN 301 489-17 /<br />EN 55032</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
                         <p>Group 1 Class B<br />230 VAC mains</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2">
                         <p class="tableText">Complies</p>
                     </td>
                 </tr>
-                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body2">
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
+                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
                         <p>Radiated emissions <br />in freq. range 30 - 6000 MHz</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
                         <p class="tableText">ETSI EN 301 489-1; <br />ETSI EN 301 489-17 /<br />EN 55032</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
                         <p>Class B</p>
+                    </td>
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1">
+                        <p class="tableText">Complies</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body2">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
+                        <p class="tableText">Harmonic current test</p>
+                    </td>
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
+                        <p>ETSI EN 301 489-1; <br />ETSI EN 301 489-17 /<br />EN 61000-3-2</p>
+                    </td>
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
+                        <p>230 VAC mains</p>
                     </td>
                     <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2">
                         <p class="tableText">Complies</p>
@@ -283,10 +311,10 @@
                 </tr>
                 <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body1">
                     <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
-                        <p class="tableText">Harmonic current test</p>
+                        <p class="tableText">Flicker tests</p>
                     </td>
                     <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
-                        <p>ETSI EN 301 489-1; <br />ETSI EN 301 489-17 /<br />EN 61000-3-2</p>
+                        <p>ETSI EN 301 489-1<MadCap:conditionalText MadCap:conditions="iTero.A_E2" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">;</MadCap:conditionalText><MadCap:conditionalText MadCap:conditions="iTero.A_5D" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd"> /</MadCap:conditionalText><br />EN 61000-3-3</p>
                     </td>
                     <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
                         <p>230 VAC mains</p>
@@ -296,76 +324,48 @@
                     </td>
                 </tr>
                 <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body2">
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
-                        <p class="tableText">Flicker tests</p>
-                    </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
-                        <p>ETSI EN 301 489-1<MadCap:conditionalText MadCap:conditions="iTero.A_E2" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">;</MadCap:conditionalText><MadCap:conditionalText MadCap:conditions="iTero.A_5D" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd"> /</MadCap:conditionalText><br />EN 61000-3-3</p>
-                    </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
-                        <p>230 VAC mains</p>
-                    </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2">
-                        <p class="tableText">Complies</p>
-                    </td>
-                </tr>
-                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body1">
-                    <td colspan="4" class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1">
+                    <td colspan="4" class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2">
                         <p class="kwn"><span class="strong">Immunity </span>(per ETSI EN 301 489-1, ETSI EN 301 489-17)</p>
                         <p class="kwn"><MadCap:conditionalText MadCap:conditions="iTero.A_E2_ONLY,iTero.A_Element 5D only,iTero.A_Element 5D US only" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">(relevant for <MadCap:conditionalText MadCap:conditions="iTero.A_E2_ONLY">iTero Element 2</MadCap:conditionalText><MadCap:conditionalText MadCap:conditions="iTero.A_5D">wheel-stand configurations</MadCap:conditionalText> only) </MadCap:conditionalText></p>
                     </td>
                 </tr>
-                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body2">
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
+                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
                         <p class="tableText">Immunity from Electrostatic discharge (ESD)</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
                         <p>EN 61000-4-2</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
                         <p>4 kV contact discharge <br />8 kV air discharge</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1">
                         <p class="tableText">Complies</p>
                     </td>
                 </tr>
-                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body1">
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
+                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body2">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
                         <p>Immunity from radiated electromagnetic fields</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
                         <p>EN 61000-4-3</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
                         <p>3.0 V/m, <br />80 MHz ¸ 6.0 GHz,<br />80% AM, 1 kHz</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2">
                         <p class="tableText">Complies</p>
                     </td>
                 </tr>
-                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body2">
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
+                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
                         <p class="tableText">Immunity from Electrical Fast transient (EFT)</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
                         <p>EN 61000-4-4</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
                         <p>AC mains: ± 1.0 kV;<br />Tr/Th – 5/50 ns, 5 kHz</p>
-                    </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2">
-                        <p class="tableText">Complies</p>
-                    </td>
-                </tr>
-                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body1">
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
-                        <p class="tableText">Immunity from Surge</p>
-                    </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
-                        <p>EN 61000-4-5</p>
-                    </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
-                        <p>AC mains: ± 1.0 kV DM / ± 2.0 kV CM,<br />Tr/Th – 1.2/50 (8/20) ms</p>
                     </td>
                     <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1">
                         <p class="tableText">Complies</p>
@@ -373,29 +373,43 @@
                 </tr>
                 <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body2">
                     <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
-                        <p class="tableText">Immunity from conducted disturbances induced by radio-frequency fields</p>
+                        <p class="tableText">Immunity from Surge</p>
                     </td>
                     <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
-                        <p>EN 61000-4-6</p>
+                        <p>EN 61000-4-5</p>
                     </td>
                     <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body2">
-                        <p>AC mains: 3.0 VRMS;<br />0.15÷80 MHz, 80% AM @ 1 kHz</p>
+                        <p>AC mains: ± 1.0 kV DM / ± 2.0 kV CM,<br />Tr/Th – 1.2/50 (8/20) ms</p>
                     </td>
                     <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body2">
                         <p class="tableText">Complies</p>
                     </td>
                 </tr>
                 <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body1">
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
+                        <p class="tableText">Immunity from conducted disturbances induced by radio-frequency fields</p>
+                    </td>
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
+                        <p>EN 61000-4-6</p>
+                    </td>
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyE-Column1-Body1">
+                        <p>AC mains: 3.0 VRMS;<br />0.15÷80 MHz, 80% AM @ 1 kHz</p>
+                    </td>
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyD-Column1-Body1">
+                        <p class="tableText">Complies</p>
+                    </td>
+                </tr>
+                <tr class="TableStyle-Green_Table_AllowBreaks-Body-Body2">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body2">
                         <p class="tableText">Immunity from Voltage interruptions</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body2">
                         <p>EN 61000-4-11</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyB-Column1-Body2">
                         <p>AC mains:<br />0% - 0.5 cycle &amp; 1 cycle; <br />70% - 25 cycles; 0% - 250 cycles</p>
                     </td>
-                    <td class="TableStyle-Green_Table_AllowBreaks-BodyA-Column1-Body1">
+                    <td class="TableStyle-Green_Table_AllowBreaks-BodyA-Column1-Body2">
                         <p class="tableText">Complies</p>
                     </td>
                 </tr>

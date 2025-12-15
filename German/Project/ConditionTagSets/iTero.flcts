@@ -37,7 +37,7 @@
   <ConditionTag
     BackgroundColor="#00ffff"
     Name="A_E2_ONLY"
-    Comment="Not for 2Plus"
+    Comment="Only E2 and E2+ eg white wand"
     OriginalName="E2_ONLY" />
   <ConditionTag
     BackgroundColor="#ff00ff"
@@ -70,9 +70,9 @@
     Comment="Not 5D Plus" />
   <ConditionTag
     BackgroundColor="#fa8072"
-    Name="C_Questions"
+    Name="Z_Questions"
     Comment=""
-    OriginalName="AB_Questions" />
+    OriginalName="Z_Questions" />
   <ConditionTag
     BackgroundColor="#a9a9a9"
     Name="French"
@@ -97,24 +97,6 @@
     BackgroundColor="#7a0080"
     Name="C_Fix_Check"
     Comment="" />
-  <ConditionTag
-    BackgroundColor="#008000"
-    Name="Old Regulatory"
-    Comment="Old regulations, not following 5D US - E2 and 5D RoW" />
-  <ConditionTag
-    BackgroundColor="#faebd7"
-    Name="New Regulatory"
-    Comment="New regulations, according to 5D US - 5D US and ALL Plus and E1 CPO" />
-  <ConditionTag
-    BackgroundColor="#8b008b"
-    Name="5D+US NOT 5D US"
-    Comment="Not 5D US"
-    OriginalName="5D+US" />
-  <ConditionTag
-    BackgroundColor="#5f9ea0"
-    Name="5D US NOT PLUS"
-    Comment="Not 5D+ US"
-    OriginalName="5D US" />
   <ConditionTag
     BackgroundColor="#00bfff"
     Name="Lite"
@@ -146,11 +128,6 @@
     BackgroundColor="#9acd32"
     Name="B_Cart Plus Only"
     Comment="Cart only - not Element and not Mobile Plus" />
-  <ConditionTag
-    BackgroundColor="#fa8072"
-    Name="Everything except E5D US"
-    Comment="Used for the CnD protocol - only E5D will use this in the meantime"
-    OriginalName="Everything except E5D US" />
   <ConditionTag
     BackgroundColor="#ff0000"
     Name="Cart_5D RoW only"
@@ -186,10 +163,6 @@
     Name="Cart_Lite only"
     Comment="Used for cover and PN" />
   <ConditionTag
-    BackgroundColor="#8b4513"
-    Name="Mobile_Lite only"
-    Comment="Used for cover and PN" />
-  <ConditionTag
     BackgroundColor="#ff00ff"
     Name="Mobile_5D+RoW_Lite"
     Comment="For 5D Plus/Lite mobile only - example assembly" />
@@ -198,11 +171,6 @@
     Name="A_Element 1 Only"
     Comment="Only for Element 1 - not used anywhere else (new)"
     OriginalName="A_Element 1 Only" />
-  <ConditionTag
-    BackgroundColor="#fa8072"
-    Name="A_5D Laptop config only"
-    Comment="xxx (new)"
-    OriginalName="A_5D Laptop config only" />
   <ConditionTag
     BackgroundColor="#0000ff"
     Name="A_Element 5D only"
@@ -233,24 +201,6 @@
     Name="C_All but US and E1 US"
     Comment="Everything except E1 and US - warnings" />
   <ConditionTag
-    BackgroundColor="#ffa500"
-    Name="A_ E1 CPO_2"
-    Comment="E1 only - phase 2 (assembly)" />
-  <ConditionTag
-    BackgroundColor="#8b008b"
-    Name="A_2Flex_CPO only"
-    Comment="Only for 2/Flex CPO - Cover and PN and maybe name"
-    OriginalName="A_2Flex_CPO only" />
-  <ConditionTag
-    BackgroundColor="#00bfff"
-    Name="A_E2Flex_notCPO_only"
-    Comment="Used for cover and PN"
-    OriginalName="A_E2Flex_notCPO" />
-  <ConditionTag
-    BackgroundColor="#00ff00"
-    Name="21A"
-    Comment="21A stuff that should be hidden" />
-  <ConditionTag
     BackgroundColor="#7fffd4"
     Name="Combined"
     Comment="Combined UMs only"
@@ -260,7 +210,7 @@
     Name="Lumina"
     Comment="Lumina user manual" />
   <ConditionTag
-    BackgroundColor="#8b1315"
+    BackgroundColor="#f0ffff"
     Name="Print only"
     Comment="Used for x-references so that the text is not displayed in e-manual" />
   <ConditionTag
@@ -276,11 +226,11 @@
   <ConditionTag
     BackgroundColor="#bc8f8f"
     Name="Restorative only"
-    Comment="Not in NG - first stage is Orthodontic"
+    Comment="Not in NG Ortho or 510K - first stage is Orthodontic only"
     OriginalName="Restorative only" />
   <ConditionTag
     BackgroundColor="#f5f5dc"
-    Name="Not NG"
+    Name="Not Lumina"
     Comment="Everything except NG (logos etc.)" />
   <ConditionTag
     BackgroundColor="#ff00ff"
@@ -311,19 +261,10 @@
     Name="aNGie"
     Comment="aNGie only - PN and trial sentence" />
   <ConditionTag
-    BackgroundColor="#7fffd4"
-    Name="22A RX"
-    Comment="RX Procedures" />
-  <ConditionTag
     BackgroundColor="#9932cc"
     Name="Not E1 Not NG"
     Comment="Used for sections with 3 screenshots - E1, all besides E1/NG, and NG"
     OriginalName="Not E1 Not NG" />
-  <ConditionTag
-    BackgroundColor="#8b8213"
-    Name="Not NG Plus Only"
-    Comment="NG stuff in Plus eg. Cradle (stuff should not be shown in E2/Flex alone)"
-    OriginalName="Not NG Plus Only" />
   <ConditionTag
     BackgroundColor="#ff00cc"
     Name="Z_techwriter"
@@ -339,7 +280,7 @@
     Name="Not Flex Plus"
     Comment="Used for text not 5D Flex Plus eg number of configurations" />
   <ConditionTag
-    BackgroundColor="#0000ff"
+    BackgroundColor="#ee82ee"
     Name="View only"
     Comment="Not for the printed docs" />
   <ConditionTag
@@ -348,7 +289,7 @@
     Comment="Lite images not used for Lumina" />
   <ConditionTag
     BackgroundColor="#7fffd4"
-    Name="Not Lite_Not NG"
+    Name="Not Lite_Not Lumina"
     Comment="Not in Lite or NG eg. Lite in heading of review tool" />
   <ConditionTag
     BackgroundColor="#13178b"
@@ -356,8 +297,9 @@
     Comment="Lumina for Ortho only, NOT Resto (not used in trial)" />
   <ConditionTag
     BackgroundColor="#258b13"
-    Name="Lumina Resto"
-    Comment="Lumina for Resto only (used in trial)" />
+    Name="Lumina Pro"
+    Comment="Lumina with NIRI"
+    OriginalName="Lumina Pro" />
   <ConditionTag
     BackgroundColor="#fff8dc"
     Name="B_NOT_RegUS+Lite+E1+aNGie_study"
@@ -369,11 +311,6 @@
     Comment="Used for aNGie UM for trial"
     OriginalName="Lumina NOT aNGie" />
   <ConditionTag
-    BackgroundColor="#ff0000"
-    Name="NOT aNGie Study"
-    Comment="To be hidden in the aNGie study - not necessarily NG stuff"
-    OriginalName="NOT aNGie Study" />
-  <ConditionTag
     BackgroundColor="#0000ff"
     Name="E2 NOT aNGie study"
     Comment="Used for E2, Lumina, but not Study (eg CE)"
@@ -381,12 +318,12 @@
   <ConditionTag
     BackgroundColor="#8b4513"
     Name="Z_Australia only"
-    Comment=""
+    Comment="Lumina Australia only"
     OriginalName="Australia only" />
   <ConditionTag
     BackgroundColor="#ffa500"
     Name="Z_NOT Australia"
-    Comment=""
+    Comment="Lumina not Australia"
     OriginalName="NOT Australia" />
   <ConditionTag
     BackgroundColor="#8b008b"
@@ -396,4 +333,144 @@
     BackgroundColor="#00ff18"
     Name="Lumina ONLY Aus"
     Comment="Lumina only, ONLY Australia" />
+  <ConditionTag
+    BackgroundColor="#00bfff"
+    Name="NOT Lumina NOT US"
+    Comment="Not to be used in NG, 5D US, 5D Lite (everything except NG, 5D US, Lite)" />
+  <ConditionTag
+    BackgroundColor="#00ff00"
+    Name="NOT 5D US NOT NG study"
+    Comment="Used to remove sleeves that are not for NG study or 5D US (wand barrier sleeves)" />
+  <ConditionTag
+    BackgroundColor="#00ff00"
+    Name="Z_ B_E2+_NOT_Lite_NOT AU"
+    Comment="E2+ but not Lite, e.g. wand (includes E2) (CnD - not Australia)"
+    OriginalName="Z_ B_E2+_NOT_Lite_NOT AU" />
+  <ConditionTag
+    BackgroundColor="#8b4513"
+    Name="Not Lumina Not 5D RoW"
+    Comment="MDR - not for 5D RoW" />
+  <ConditionTag
+    BackgroundColor="#7fffd4"
+    Name="B_NOT_RegUS+Lite+E1+NG_NIRI+aNGie_study"
+    Comment="For all except US and Lite and E1 and NGNIRI and aNGie study - Regulatory stuff, like CE REP etc."
+    OriginalName="B_NOT_RegUS+Lite+E1+NG_NIRI+aNGie_study" />
+  <ConditionTag
+    BackgroundColor="#8a2be2"
+    Name="C_All but US and NG Resto"
+    Comment="Everything except US and NG Resto - Sleeves, text instead of Warning icon, Front regulatory stuff"
+    OriginalName="All but US" />
+  <ConditionTag
+    BackgroundColor="#ff00ff"
+    Name="A_5D_RoWLite ONly not NG Not Lite"
+    Comment="5DRoWLite but not NG e.g. wand"
+    OriginalName="B_5D_RoWLite ONly not NG" />
+  <ConditionTag
+    BackgroundColor="#fa8072"
+    Name="Lumina Ortho NOT aNGie"
+    Comment="Used for aNGie UM for trial  - only for Ortho"
+    OriginalName="Lumina NOT aNGie" />
+  <ConditionTag
+    BackgroundColor="#8b008b"
+    Name="Lumina US"
+    Comment="Used for FB sleeve, Warnings, Not_AU, etc."
+    OriginalName="Lumina US" />
+  <ConditionTag
+    BackgroundColor="#fa8072"
+    Name="Lumina RoW"
+    Comment="Used for AU, warnings, sleeves, etc."
+    OriginalName="Lumina RoW" />
+  <ConditionTag
+    BackgroundColor="#ff0000"
+    Name="Z_CnD AU"
+    Comment="CnD AU - ROW only" />
+  <ConditionTag
+    BackgroundColor="#0000ff"
+    Name="Lumina Pro US"
+    Comment="Not for Row, eg FB sleeves"
+    OriginalName="Lumina Pro Not RoW" />
+  <ConditionTag
+    BackgroundColor="#008000"
+    Name="Lumina Pro RoW"
+    Comment="Used for sleeves for  Pro RoW"
+    OriginalName="Lumina Pro RoW" />
+  <ConditionTag
+    BackgroundColor="#ffa500"
+    Name="C_US only NOT Pro RoW"
+    Comment="for NG Pro RoW" />
+  <ConditionTag
+    BackgroundColor="#8b008b"
+    Name="Lumina Pro NOT aNGie"
+    Comment="Lumina Pro but not for aNGie study"
+    OriginalName="Lumina Pro NOT aNGie" />
+  <ConditionTag
+    BackgroundColor="#00bfff"
+    Name="Lumina 510K only"
+    Comment="Only for Lumina 510K eg symbols table" />
+  <ConditionTag
+    BackgroundColor="#7fffd4"
+    Name="B_NOT_RegUS+Lite+E1+NG_NIRI"
+    Comment="For all except US and Lite and E1 and NGNIRI - Regulatory stuff, like CE REP etc."
+    OriginalName="B_NOT_RegUS+Lite+E1+NG_NIRI+aNGie_study" />
+  <ConditionTag
+    BackgroundColor="#8b4513"
+    Name="Lumina NOT Comprehensive"
+    Comment="For old &quot;Ortho&quot; docs - before comprehensive"
+    OriginalName="Lumina_NOT Comprehensive" />
+  <ConditionTag
+    BackgroundColor="#ee82ee"
+    Name="A_E2_NGcore"
+    Comment="Element 2, Lite, and NG core, not NG Pro"
+    OriginalName="A_E2_NGcore" />
+  <ConditionTag
+    BackgroundColor="#2f4f4f"
+    Name="Lumina NOT 510K"
+    Comment="Not Comprehensive but not 510K - eg links to FM (Not comprensive AND Not 510K)" />
+  <ConditionTag
+    BackgroundColor="#9acd32"
+    Name="Lumina Core"
+    Comment="NG comprehensive without NIRI - not Pro" />
+  <ConditionTag
+    BackgroundColor="#8a2be2"
+    Name="Lumina RoW EU only"
+    Comment="Lumina RoW but only for Europe" />
+  <ConditionTag
+    BackgroundColor="#f1ff7f"
+    Name="Lumina Pro Row EU only"
+    Comment="Lumina Pro for EU only eg CE number mark"
+    OriginalName="Lumina Pro Row EU only" />
+  <ConditionTag
+    BackgroundColor="#f1ff7f"
+    Name="Z_Backlog"
+    Comment="For future use" />
+  <ConditionTag
+    BackgroundColor="#fa8072"
+    Name="Lumina 24B2 SHOW"
+    Comment="Include after 24B change" />
+  <ConditionTag
+    BackgroundColor="#ff0000"
+    Name="Lumina 24B2 HIDE"
+    Comment="Exclude after 24B2 change" />
+  <ConditionTag
+    BackgroundColor="#d416d4"
+    Name="Lumina PC config"
+    Comment="PC config for future NG Core" />
+  <ConditionTag
+    BackgroundColor="#008000"
+    Name="Lumina NOT PC config"
+    Comment="All Lumina without PC config" />
+  <ConditionTag
+    BackgroundColor="#0000ff"
+    Name="Lumina PC Config Combo"
+    Comment="Used only for combined Lumina and PC Config" />
+  <ConditionTag
+    BackgroundColor="#ffa500"
+    Name="Lumina Core NOT PC config"
+    Comment="Lumina Core but not PC config"
+    OriginalName="Lumina Core NOT PC config" />
+  <ConditionTag
+    BackgroundColor="#15008b"
+    Name="ALL not PC config"
+    Comment="Everything (untagged) except PC config"
+    OriginalName="ALL not PC config" />
 </CatapultConditionTagSet>

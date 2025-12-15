@@ -2,8 +2,8 @@
 <html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xml:lang="de-de">
     <body>
         <li MadCap:conditions="iTero.A_5D">
-            <p><span class="strong">NIRI Capture:</span> By default, all images are captured with NIRI data enabled. If required, you can disable NIRI data capture for the current scan by turning off the toggle.</p>
-            <p>If required, you can disable NIRI data for all scans by default, as described in <MadCap:xref href="../../3. Working with the scanner/Defining the User settings.htm#_Ref45393159" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">section 1.0.1.3</MadCap:xref>.</p>
+            <p MadCap:conditions="iTero.A_5D"><span class="strong">NIRI Capture:</span> By default, all images are captured with NIRI data enabled. If required, you can disable NIRI data capture for the current scan by turning off the toggle.</p>
+            <p MadCap:conditions="iTero.A_5D">If required, you can disable NIRI data for all scans by default, as described in <MadCap:xref href="../../4. Working with the scanner/Defining the User settings.htm#_Ref45393159" xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd">section 1.0.1.3, page 1</MadCap:xref>.</p>
             <p MadCap:conditions="iTero.Mobile_5D+RoW_Lite"><span class="strong">Note:</span> NIRI Capture is not relevant for iTero Element 5D Plus Lite systems.</p>
         </li>
     </body>

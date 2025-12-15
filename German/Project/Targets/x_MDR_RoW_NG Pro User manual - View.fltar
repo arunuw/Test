@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CatapultTarget Version="2" Comment="New Target" Type="PDF" Destinations="" ShowMadCapBacklink="true" GlossaryTermConversion="marked" conditions="" MasterToc="/Project/TOCs/iTero Combined_Lumina.fltoc" MasterStylesheet="/Content/Resources/Stylesheets/MainStyles_View.css" PatchHeadingLevels="true" InjectEmptyPages="true" ConditionTagExpression="include[iTero.B_5D+_RoWLite_Only or iTero.Combined or iTero.French or &quot;iTero.Lumina Pro&quot; or &quot;iTero.Lumina Pro NOT aNGie&quot; or &quot;iTero.C_All but US and E1 US&quot; or &quot;iTero.Lumina Pro RoW&quot; or &quot;iTero.Lumina Pro Row EU only&quot; or &quot;iTero.Lumina RoW&quot; or &quot;iTero.Lumina RoW EU only&quot; or iTero.Lite or &quot;iTero.A_NOT Element 1&quot; or &quot;iTero.Lumina NOT Comprehensive&quot; or iTero.Mobile_5D+RoW_Lite or &quot;iTero.Lumina NOT Aus&quot; or iTero.B_NOT_RegUS+Lite+E1+NG_NIRI or &quot;iTero.C_All but US and NG Resto&quot; or &quot;iTero.Not Flex Plus&quot; or &quot;iTero.Lumina 510K only&quot; or iTero.B_Plus_ONLY or &quot;iTero.C_All but US&quot; or &quot;iTero.B_Mobile Plus Only&quot; or iTero.Lumina or &quot;iTero.B_Cart Plus Only&quot; or &quot;iTero.View only&quot; or iTero.A_5D_RoWLite_ONLY or &quot;iTero.Lumina NOT aNGie&quot; or iTero.5DeLite or &quot;iTero.Z_CnD AU&quot; or &quot;iTero.Z_NOT Australia&quot; or iTero.B_NOT_RegUS+Lite+E1], exclude[iTero.Z_Backlog or iTero.A_5D_ONLY or &quot;iTero.A_5D_RoWLite ONly not NG&quot; or &quot;iTero.A_5D_RoWLite ONly not NG Not Lite&quot; or iTero.5DeLite_NOT_NG or iTero.A_5D_USA_ONLY or iTero.A_E2 or iTero.A_5D or iTero.A_E2_NGcore or iTero.A_E2_ONLY or iTero.A_E2_Screenshot_NOT_E1 or &quot;iTero.A_Element 1 Only&quot; or &quot;iTero.A_Element 5D only&quot; or &quot;iTero.A_Element 5D US only&quot; or iTero.A_Element_ONLY or iTero.A_Flex or &quot;iTero.A_Laptop configuration&quot; or &quot;iTero.A_E2 screenshot not E1 not NG&quot; or iTero.aNGie or iTero.B_2+_ONLY or iTero.B_5D_LiteRoW or iTero.B_5D+_ONLY or &quot;iTero.Cart_E2 only&quot; or iTero.B_5D+_US_ONLY or &quot;iTero.Lumina Core&quot; or iTero.B_E2+_NOT_Lite or &quot;iTero.Lumina NOT 510K&quot; or iTero.Z_techwriter or iTero.B_NOT_RegUS+Lite+E1+aNGie_study or &quot;iTero.Print only&quot; or iTero.B_NOT_RegUS+Lite+E1+NG_NIRI+aNGie_study or &quot;iTero.Restorative only&quot; or &quot;iTero.Not Lumina&quot; or &quot;iTero.Not Lite_Not Lumina&quot; or &quot;iTero.NOT Lumina NOT US&quot; or iTero.C_Fix_Check or iTero.C_Help or iTero.Z_Questions or &quot;iTero.C_US Only&quot; or &quot;iTero.C_US only NOT Pro RoW&quot; or &quot;iTero.Cart _5D US only&quot; or &quot;iTero.Cart_5D RoW only&quot; or &quot;iTero.NOT 5D US NOT NG study&quot; or &quot;iTero.Cart_Lite only&quot; or &quot;iTero.Z_Australia only&quot; or &quot;iTero.Combined Plus ONLY&quot; or &quot;iTero.Mobile_E2 only&quot; or &quot;iTero.Combined_Plus_Element ONLY&quot; or &quot;iTero.D_E2 not NG&quot; or &quot;iTero.DO NOT USE&quot; or &quot;iTero.E2 NOT aNGie study&quot; or &quot;iTero.Flex Plus ONLY&quot; or &quot;iTero.Mobile_5D RoW only&quot; or &quot;iTero.Lumina Ortho&quot; or &quot;iTero.Lite Not Lumina&quot; or &quot;iTero.Lumina ONLY Aus&quot; or &quot;iTero.Lumina US&quot; or &quot;iTero.Not E1 Not NG&quot; or &quot;iTero.Not Lumina Not 5D RoW&quot; or &quot;iTero.Mobile_5D US only&quot; or &quot;iTero.Lumina Pro US&quot; or &quot;iTero.Lumina Ortho NOT aNGie&quot;]">
+    <PrintedOutput CollapseMargins="true" GenerateTOCProxy="false" GenerateIndexProxy="false" GenerateGlossaryProxy="false" OutputFormat="docx" />
+    <Variables>
+        <Variable Name="iTero/ProductName">iTero Element 2 Plus</Variable>
+        <Variable Name="iTero/WheelstandConfiguration">iTero Element 2 Plus</Variable>
+        <Variable Name="iTero/SleeveCap">Sleeve</Variable>
+        <Variable Name="iTero/sleeve">sleeve</Variable>
+        <Variable Name="Variables/DocTitle">iTero Lumina™ Pro dental imaging system User manual</Variable>
+        <Variable Name="Variables/Revision">Rev. 4_CE</Variable>
+        <Variable Name="Variables/MKT">222818</Variable>
+        <Variable Name="Variables/CoverLineOne">iTero Lumina™ Pro</Variable>
+        <Variable Name="Variables/CoverHeadline">dental imaging system</Variable>
+        <Variable Name="Variables/DocType">User manual</Variable>
+        <Variable Name="iTero/ProductNamePlusNG">iTero Lumina Pro</Variable>
+        <Variable Name="iTero/aNGie">iTero Lumina Pro</Variable>
+        <Variable Name="Variables/YearCustom">2020</Variable>
+        <Variable Name="iTero/SleevesCaps">Sleeves</Variable>
+        <Variable Name="iTero/sleeves">sleeves</Variable>
+        <Variable Name="iTero/ProductNameElement">iTero Lumina Pro</Variable>
+        <Variable Name="Variables/CoverModifier">Imaging system</Variable>
+        <Variable Name="iTero/Invisalign">Invisalign | Vivera</Variable>
+        <Variable Name="iTero/SleevesProducts">iTero Lumina sleeves</Variable>
+        <Variable Name="iTero/SleeveProduct">iTero Lumina sleeve</Variable>
+        <Variable Name="iTero/Product(TM)">iTero Lumina™ Pro</Variable>
+    </Variables>
+    <PDF ShowUsedBookmarks="false" CollapsedBookmarks="true" RestrictPermissions="false" ImageCompression="JPEG" JPEGQuality="75" />
+</CatapultTarget>

@@ -1,23 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <UrlList xml:space="preserve">
-    <Url Source="Resources/Images/iTero/Working with the iTero Element_1_bat_NG.png" />
-    <Url Source="Resources/Images/iTero/Wiping_cart_NGAus.svg" />
-    <Url Source="Resources/Images/iTero/Wiping_mobile_NGAus.svg" />
-    <Url Source="Resources/Images/iTero/Gross contaminants_NGAus.svg" />
-    <Url Source="Resources/Images/iTero/Scanner toolbar_2.png" />
-    <Url Source="Resources/Images/iTero/Starting a new scan_2.png" />
-    <Url Source="Resources/Images/iTero/Starting a new scan_1.png" />
-    <Url Source="Resources/Images/iTero/Viewing messages_1_NG.png" />
-    <Url Source="Resources/Images/iTero/Guidance Hints - Saliva Detection_NG.png" />
-    <Url Source="Resources/Images/iTero/System Info Lumina Mobile_study.jpg" />
-    <Url Source="Resources/Images/e-manual_NG_study.png" />
-    <Url Source="Resources/Images/iTero/User interface_NG_study.png" />
-    <Url Source="Resources/Images/iTero/Security updates - home_NG_study.png" />
-    <Url Source="Resources/Images/iTero/Resetting your password_NG_study.png" />
-    <Url Source="Resources/Images/iTero/Working with the iTero NG_2_study.png" />
-    <Url Source="Resources/Images/iTero/Working with the iTero NG_study.png" />
-    <Url Source="Resources/Images/iTero/Logging in to the iTero Element_NG_study.png" />
-    <Url Source="Resources/Images/iTero/Registering the scanner Make_6_NG_study.png" />
-    <Url Source="Resources/Images/iTero/Registering the scanner Make_5_NG_study.png" />
-    <Url Source="Resources/Images/iTero/Registering the scanner Make_4_NG_study.png" />
+    <Url Source="Resources/Images/iTero/Close.jpg" />
+    <Url Source="Resources/Images/iTero/Lumina shortcut.jpg" />
+    <Url Source="Resources/Images/iTero/Using the scan timer.png" />
+    <Url Source="Resources/Images/iTero/PC_Config_Desktop2.png" />
+    <Url Source="Resources/Images/iTero/Registering the scanner Make_2E.jpg" />
+    <Url Source="Resources/Images/iTero/Registering the scanner Make_1E.jpg" />
+    <Url Source="Resources/Images/iTero/Registering the scanner Make_E.jpg" />
+    <Url Source="Resources/Images/iTero/System info - Lumina Core.png" />
+    <Url Source="Resources/Images/iTero/spacer.png" />
+    <Url Source="Resources/Images/iTero/FM_NZ.png" />
+    <Url Source="Resources/Images/iTero/FM_AU.png" />
+    <Url Source="Resources/Images/iTero/Confirming a new wand sleeve_NG.png" />
 </UrlList>

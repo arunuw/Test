@@ -1,0 +1,167 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<html xmlns:MadCap="http://www.madcapsoftware.com/Schemas/MadCap.xsd" xml:lang="de-de">
+    <head><title></title>
+        <link href="../Resources/TableStyles/Green_Table.css" rel="stylesheet" />
+    </head>
+    <body>
+        <h1 MadCap:autonum="1 &#160;&#160;&#160;&#160;">
+            <MadCap:keyword term="Bestellungen">
+            </MadCap:keyword><a name="_Ref16727162"></a><a name="_Ref16768979"></a><a name="_Toc45443568"></a>Mit Bestellungen arbeiten</h1>
+        <p class="bodyText">Tippen Sie auf den Button <span class="strong">Aufträge</span>, um eine Liste aller Aufträge anzuzeigen. Der Button kann eine Plakette enthalten, welche die Anzahl der Aufträge angibt, die noch nicht übermittelt wurden.</p>
+        <p class="bodyText">
+            <img src="../Resources/Images/iTero/Orders button.png" style="width: 184px;height: 127px;" />
+        </p>
+        <p class="bodyText">Wenn ein Auftrag <a href="Working with returned orders.htm" MadCap:conditions="iTero.View only">aus dem Labor zurückgesandt</a><MadCap:conditionalText MadCap:conditions="iTero.Print only">aus dem Labor zurückgesandt</MadCap:conditionalText> wurde, wird die Schaltfläche rot mit einem Alarmsymbol angezeigt<MadCap:conditionalText MadCap:conditions="iTero.Print only">, wie beschrieben in <MadCap:xref href="Working with returned orders.htm">Working with returned orders</MadCap:xref></MadCap:conditionalText>.</p>
+        <p class="bodyText">Die Seite <span class="emphasis">Bestellungen</span> besteht aus zwei Fenstern, in denen die noch laufenden und die bereits abgegebenen Aufträge aufgelistet sind.</p>
+        <p class="bodyText">Sie können die folgenden Details für jeden Auftrag anzeigen: die Auftrags-ID, den Namen des Patienten, die Aktennummer, das Scandatum, das Verfahren<MadCap:conditionalText MadCap:conditions="iTero.A_5D"> whether NIRI data was captured,</MadCap:conditionalText> und den Status des Auftrags.</p>
+        <p class="bodyText" MadCap:conditions="iTero.B_5D_LiteRoW"><span class="strong">Note:</span> The <span class="strong">NIRI</span>&#160;column is not displayed for iTero Element 5D Plus Lite systems.</p>
+        <p class="bodyText">Der Auftrag kann je nach Verfahren einen der folgenden Status haben:</p>
+        <ul>
+            <li>
+                <p><span class="strong">Rx erstellt:</span> Das Rx wurde ausgefüllt, aber der Patient wurde noch nicht gescannt.</p>
+            </li>
+            <li>
+                <p><span class="strong">Scan:</span> Der Scanvorgang wird ausgeführt.</p>
+            </li>
+            <li>
+                <p><span class="strong">Senden:</span> Der Scan wird gerade gesendet.</p>
+            </li>
+            <li>
+                <p><span class="strong">Gesendet:</span> Der Scan wurde gesendet.</p>
+            </li>
+            <li>
+                <p><span class="strong">Senden fehlgeschlagen:</span> Der Scan wurde nicht gesendet.</p>
+            </li>
+            <li>
+                <p><span class="strong">iTero-Modellierung:</span> Die Bestellung wurde an die iTero-Modellierung gesendet</p>
+            </li>
+            <li>
+                <p><span class="strong">Ortho-Modellierung:</span> Der Scan wurde zur Modellierung gesendet.</p>
+            </li>
+            <li>
+                <p><span class="strong" MadCap:conditions="iTero.View only"><a href="Working with returned orders.htm">Zurückgesandt</a>:</span><span class="strong" MadCap:conditions="iTero.Print only">Zurückgesandt:</span> Der Scan wurde vom Labor abgelehnt und zum erneuten Scannen oder für andere Anpassungen zurückgesandt<MadCap:conditionalText MadCap:conditions="iTero.Print only">, wie beschrieben in <MadCap:xref href="Working with returned orders.htm">Working with returned orders</MadCap:xref></MadCap:conditionalText>.</p>
+            </li>
+            <li>
+                <p><span class="strong">Produktion ausrichten:</span> Der Fall durchläuft einen internen Prozess.</p>
+            </li>
+            <li>
+                <p><span class="strong">Export nach Doctor Site:</span> Der Scan ist auf dem Weg zum IDS-Portal.</p>
+            </li>
+            <li>
+                <p><span class="strong">Abgeschlossen:</span> Der Ablauf wurde abgeschlossen.</p>
+            </li>
+        </ul>
+        <p class="bodyText" MadCap:conditions="iTero.A_5D">
+            <img src="../Resources/Images/iTero/Orders window_5D.png" style="width: 557px;height: 311px;" class="border" MadCap:conditions="iTero.A_5D" /> </p>
+        <p class="bodyText" MadCap:conditions="iTero.Lumina Pro">
+            <img src="../Resources/Images/iTero/Orders window_NGP.png" style="width: 555px;height: 310px;" MadCap:conditions="iTero.Lumina Pro" class="border" /> xxx</p>
+        <p class="bodyText" MadCap:conditions="iTero.A_E2_NGcore">
+            <img src="../Resources/Images/iTero/Orders window_NGC.png" style="width: 556px;height: 312px;" MadCap:conditions="iTero.A_E2_NGcore" class="border" /> </p>
+        <p class="figureCaption" MadCap:autonum="Abbildung 1: "><a name="_Toc45443764"></a>Seite Bestellungen</p>
+        <p class="procedureHeading">So zeigen Sie Aufträge an oder überprüfen sie:</p>
+        <ol start="1">
+            <li>
+                <p>Tippen Sie auf dem Startbildschirm auf den Button <span class="strong">Bestellungen</span>.</p>
+                <p>Die Seite <span class="emphasis">Bestellungen</span> wird mit zwei Fenstern angezeigt: <span class="strong">In Bearbeitung</span> und <span class="strong">Vergangene Bestellungen</span>.</p>
+                <ul>
+                    <li>
+                        <p><span class="strong">In Bearbeitung:</span> Scans, die noch nicht übermittelt wurden.</p>
+                    </li>
+                    <li>
+                        <p><span class="strong">Vorherige Bestellungen:</span> Scans, die bereits eingereicht wurden.</p>
+                    </li>
+                </ul>
+            </li>
+        </ol>
+        <MadCap:pageBreak />
+        <ol start="2">
+            <li>
+                <p>Tippen Sie im Bereich <span class="strong">In Bearbeitung</span> auf eine Bestellung, um die folgenden Optionen anzuzeigen:</p>
+                <p MadCap:conditions="iTero.A_5D">
+                    <img src="../Resources/Images/iTero/Orders In Progress_5D.png" class="border" MadCap:conditions="iTero.A_5D" style="width: 532px;height: 298px;" />
+                </p>
+                <p class="kwn" MadCap:conditions="iTero.A_E2_NGcore">
+                    <img src="../Resources/Images/iTero/Orders In Progress_NGO.png" class="border" MadCap:conditions="iTero.A_E2_NGcore" style="width: 530px;height: 296px;" />
+                </p>
+                <p MadCap:conditions="iTero.Lumina Pro" class="kwn">
+                    <img src="../Resources/Images/iTero/Orders In Progress_NGR.png" style="width: 530px;height: 298px;" MadCap:conditions="iTero.Lumina Pro" class="border" />
+                </p>
+                <p class="figureCaption" MadCap:autonum="Abbildung 2: "><a name="_Toc45443765"></a>Bereich In Bearbeitung - Optionen</p>
+                <ul>
+                    <li>
+                        <p><span class="strong">Auftrag anzeigen:</span> Öffnet das Fenster <span class="emphasis">Rx-Details</span>, in dem Sie das Rezept für diesen Auftrag anzeigen können.</p>
+                    </li>
+                    <li>
+                        <p><span class="strong">Scan:</span> Öffnet das <span class="emphasis">Scan-Fenster</span>, in dem Sie einen neuen Scan erstellen oder den Patienten weiter scannen können.</p>
+                    </li>
+                    <li>
+                        <p><span class="strong">Scans anzeigen:</span> Öffnet das Fenster <span class="emphasis">Ansicht</span>, in dem Sie den aktuellen Scan überprüfen können.</p>
+                    </li>
+                </ul>
+            </li>
+        </ol>
+        <MadCap:pageBreak />
+        <ol start="3">
+            <li>
+                <p>Tippen Sie im Bereich <span class="strong">Vorherige Bestellungen</span> auf einen Auftrag, um abhängig vom Verfahren und Ihrem iTero-Abonnement die folgenden Optionen anzuzeigen:</p>
+                <p MadCap:conditions="iTero.A_E2 screenshot not E1 not NG">
+                    <img src="../Resources/Images/iTero/Orders Past Orders_E2.png" class="border" MadCap:conditions="iTero.A_E2 screenshot not E1 not NG" style="width: 534px;height: 300px;" /> </p>
+                <p MadCap:conditions="iTero.A_5D">
+                    <img src="../Resources/Images/iTero/Orders Past Orders_5D.png" MadCap:conditions="iTero.A_5D" class="border" style="width: 533px;height: 299px;" /> </p>
+                <p MadCap:conditions="iTero.Lumina Ortho">
+                    <img src="../Resources/Images/iTero/Orders Past Orders_NGO.png" class="border" MadCap:conditions="iTero.Lumina Ortho" style="width: 533px;height: 299px;" /> </p>
+                <p MadCap:conditions="iTero.Lumina Pro">
+                    <img src="../Resources/Images/iTero/Orders Past Orders_NGP.png" class="border" style="width: 566px;height: 318px;" />
+                </p>
+                <p class="figureCaption" MadCap:autonum="Abbildung 3: "><a name="_Toc45443766"></a>Bereich Frühere Bestellungen - Optionen</p>
+                <ul>
+                    <li>
+                        <p><span class="strong">Auftrag anzeigen:</span> Öffnet das Fenster <span class="emphasis">Rx-Details</span>, in dem Sie das Rezept für diesen Auftrag anzeigen können.</p>
+                    </li>
+                    <li>
+                        <p><span class="strong">Viewer:</span> Öffnet das Fenster <span class="emphasis">Viewer</span>, in dem Sie das Modell anzeigen und bearbeiten können. Weitere Informationen zum Arbeiten mit dem Viewer finden Sie unter <MadCap:xref href="../5. Starting a new scan/Working with the Viewer.htm#_Ref45399340">Working with the Viewer</MadCap:xref>.</p>
+                    </li>
+                    <li>
+                        <p><span class="strong">Align Oral Health Suite:</span> Öffnet die Align Oral Health Suite und ermöglicht es Ihnen, den Scan im Kontext ausgewählter zahnmedizinischer Erkrankungen zu betrachten. Weitere Informationen erhalten Sie unter <MadCap:xref href="../3. Getting Started/Align Oral Health Suite.htm">Align Oral Health Suite</MadCap:xref>.</p>
+                    </li>
+                    <li MadCap:conditions="iTero.Not Lumina">
+                        <p><span class="strong">Add Rx</span> Opens the <span class="emphasis">New Scan</span> window and enables you to add a prescription for this order.<br /><span class="strong">Note:</span><MadCap:conditionalText MadCap:conditions="iTero.DO NOT USE"> This is applicable for Orthodontic orders only, and available for up to 21 days after the scan.</MadCap:conditionalText> This is applicable for Orthodontic orders only, and available only for a short period after the scan, depending on scanner resources. <MadCap:conditionalText MadCap:conditions="iTero.Z_techwriter">xxx has this been changed to Duplicate Scan for IB as well? xxx</MadCap:conditionalText><MadCap:conditionalText MadCap:conditions="iTero.Z_Backlog">xxx</MadCap:conditionalText></p>
+                    </li>
+                    <li MadCap:conditions="iTero.Lumina">
+                        <p><span class="strong">Duplizierter Scan:</span> Öffnet das Fenster <span class="emphasis">Neuer Scan</span> eines zuvor gescannten kieferorthopädischen oder festen restaurativen Auftrags und ermöglicht es Ihnen, ihn folgendermaßen anzupassen:</p>
+                        <ul>
+                            <li MadCap:conditions="iTero.Lumina" class="narrow">
+                                <p>Studienmodell/iRecord, Invisalign | Vivera, Appliance-Aufträge – Sie können den Scan duplizieren und ihn dann als festen restaurativen Fall senden, beispielsweise nachdem Sie nur den vorbereiteten Bereich hinzugefügt haben.</p>
+                            </li>
+                            <li class="narrow">
+                                <p class="tableTextNarrow">Fester restaurativer Auftrag – Sie können den Scan duplizieren und anschließend zusätzliche Angaben hinzufügen, beispielsweise zusätzliche Kronen usw.</p>
+                            </li>
+                        </ul>
+                        <p>Diese Option ist nur für einen kurzen Zeitraum nach dem Scan verfügbar, abhängig von den Ressourcen des Scanners.</p>
+                    </li>
+                    <li>
+                        <p>Invisalign-Benutzer können zudem die folgenden Invisalign-Funktionen auswählen:</p>
+                        <ul>
+                            <li class="narrow">
+                                <p>
+                                    <MadCap:conditionalText MadCap:conditions="iTero.Print only">Invisalign Outcome Simulator Pro, beschrieben in </MadCap:conditionalText> <MadCap:xref href="../10. iTero scanner features and tools/Invisalign Outcome Simulator Pro.htm">Invisalign Outcome Simulator Pro</MadCap:xref></p>
+                            </li>
+                            <li class="narrow">
+                                <p>
+                                    <MadCap:conditionalText MadCap:conditions="iTero.Print only">Invisalign Outcome Simulator, siehe </MadCap:conditionalText> <MadCap:xref href="../10. iTero scanner features and tools/Invisalign Outcome Simulator.htm">Invisalign Outcome Simulator</MadCap:xref></p>
+                            </li>
+                            <li class="narrow">
+                                <p>
+                                    <MadCap:conditionalText MadCap:conditions="iTero.Print only">Invisalign-Tool zur Fortschrittsbeurteilung, siehe </MadCap:conditionalText> <MadCap:xref href="../10. iTero scanner features and tools/Invisalign Progress Assessment.htm">Invisalign Progress Assessment</MadCap:xref></p>
+                            </li>
+                            <li class="narrow">
+                                <p>
+                                    <MadCap:conditionalText MadCap:conditions="iTero.Print only">Invisalign Go-Funktionen, siehe </MadCap:conditionalText> <MadCap:xref href="../10. iTero scanner features and tools/Invisalign Go system.htm">Invisalign Go system</MadCap:xref></p>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+        </ol>
+    </body>
+</html>

@@ -1,9 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <UrlList xml:space="preserve">
     <Url Source="Resources/Snippets/Notes.flsnp" />
-    <Url Source="Resources/Snippets/Lite.flsnp" />
-    <Url Source="Resources/Snippets/Continue.flsnp" />
-    <Url Source="Resources/Snippets/NIRICapture.flsnp" />
-    <Url Source="Resources/Snippets/MultiBite.flsnp" />
+    <Url Source="Resources/Snippets/NIRICaptureNG.flsnp" />
+    <Url Source="Resources/Snippets/Attachments.flsnp" />
+    <Url Source="Resources/Snippets/EmergenceProfile.flsnp" />
     <Url Source="Resources/Snippets/NewSleeve.flsnp" />
 </UrlList>

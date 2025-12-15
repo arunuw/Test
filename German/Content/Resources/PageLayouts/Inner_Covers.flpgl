@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<PageStyles>
+    <Page Name="Inner Cover" Width="800" Height="800" Padding="1in" PageSize="Letter" PaddingLeft="1.27cm" PaddingRight="1.27cm" PaddingTop="3.17cm" PaddingBottom="2.54cm" BackgroundRepeat="stretch" PageType="left">
+        <Frame X="-48px" Y="-120px" Width="816px" Height="1056px" Flow="body" Right="-48px" Bottom="-96px" />
+    </Page>
+    <Page Name="Back Cover" Width="800" Height="800" Padding="1in" PageSize="Letter" PaddingLeft="1.27cm" PaddingRight="1.27cm" PaddingTop="3.17cm" PaddingBottom="2.54cm" BackgroundRepeat="stretch" PageType="right">
+        <Frame X="-48px" Y="-120px" Width="816px" Height="1056px" Flow="body" Right="-48px" Bottom="-96px" />
+    </Page>
+</PageStyles>

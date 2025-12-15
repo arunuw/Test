@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HtmlImport
+  ImportResources="true"
+  ImportResourcesLocation="RelativeToDocument"
+  KeepSourceLinks="true"
+  SourceFolders=""
+  ImportTopics="specific"
+  ResourceFolder="file:///C:/Flare/UMs/Content/0. Front regulatory pages/"
+  LastImport="2023-11-07T14:21:11.3254823+02:00"
+  ImportTopicsLocation="Content/0. Front regulatory pages/">
+  <Files>
+    <Url
+      Source="../../../../Users/jsamuels/OneDrive - Align Technology, Inc/Desktop/Test/FM_Combined_French_NG.htm"
+      AbsoluteSource="file:///C:/Users/jsamuels/OneDrive - Align Technology, Inc/Desktop/Test/FM_Combined_French_NG.htm" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/0. Front regulatory pages/FM_Combined_French_NG.htm"
+      TimeStamp="07/11/2023 14:20:50" />
+    <Url
+      Source="../TOCs/FM_Combined_French_NG2.fltoc"
+      TimeStamp="07/11/2023 14:21:10" />
+  </GeneratedFiles>
+</HtmlImport>

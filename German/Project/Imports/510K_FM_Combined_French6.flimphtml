@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HtmlImport
+  ImportResourcesLocation="NoImport"
+  KeepSourceLinks="true"
+  SourceFolders=""
+  ImportTopics="specific"
+  LastImport="2024-11-26T13:46:25.0900840+02:00"
+  ImportTopicsLocation="Content/0. Front regulatory pages/">
+  <Files>
+    <Url
+      Source="../../../Open sleeve variable/New_UMs_26Nov/Content/0. Front regulatory pages/510K_FM_Combined_French.htm"
+      AbsoluteSource="file:///C:/Flare/Open sleeve variable/New_UMs_26Nov/Content/0. Front regulatory pages/510K_FM_Combined_French.htm" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/0. Front regulatory pages/510K_FM_Combined_French1.htm"
+      TimeStamp="26/11/2024 13:46:03" />
+    <Url
+      Source="../TOCs/510K_FM_Combined_French6.fltoc"
+      TimeStamp="26/11/2024 13:46:24" />
+  </GeneratedFiles>
+</HtmlImport>

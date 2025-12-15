@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HtmlImport
+  ImportResourcesLocation="NoImport"
+  KeepSourceLinks="true"
+  SourceFolders=""
+  ImportTopics="content"
+  LastImport="2024-11-12T17:45:59.5686932+02:00"
+  ImportTopicsLocation="Content/">
+  <Files>
+    <Url
+      Source="../../../510K_FM_Combined_French.htm"
+      AbsoluteSource="file:///C:/Flare/510K_FM_Combined_French.htm" />
+  </Files>
+  <ExcludedFiles />
+  <CollectedSourceFiles />
+  <SkippedSourceFiles />
+  <GeneratedFiles>
+    <Url
+      Source="../../Content/510K_FM_Combined_French.htm"
+      TimeStamp="12/11/2024 17:45:45" />
+    <Url
+      Source="../TOCs/510K_FM_Combined_French4.fltoc"
+      TimeStamp="12/11/2024 17:45:59" />
+  </GeneratedFiles>
+</HtmlImport>

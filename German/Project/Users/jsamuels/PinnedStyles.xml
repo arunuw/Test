@@ -1,2 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<PinnedItems xml:space="preserve" />
+<PinnedItems xml:space="preserve">
+    <PinnedItem Name="p.tableTextNarrow" />
+    <PinnedItem Name="p.tableTextAboveNarrow" />
+    <PinnedItem Name="p.tableText" />
+    <PinnedItem Name="p.bodyText" />
+</PinnedItems>
